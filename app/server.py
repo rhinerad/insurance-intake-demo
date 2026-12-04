@@ -10,6 +10,7 @@ import argparse
 import datetime as dt
 import json
 import mimetypes
+import os
 import sys
 import threading
 import webbrowser
@@ -24,7 +25,7 @@ from intake import checks, export  # noqa: E402
 
 STATIC = ROOT / "app" / "static"
 DATA = ROOT / "data"
-REVIEW = ROOT / "review"
+REVIEW = Path(os.environ.get("INTAKE_REVIEW_DIR") or ROOT / "review")
 LOCK = threading.Lock()
 
 

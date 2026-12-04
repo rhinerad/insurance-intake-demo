@@ -46,14 +46,14 @@ button, input { font: inherit; }
 
 .doc { flex: 1; display: flex; gap: 0; height: calc(100vh - 53px); min-width: 0; }
 .doc .empty { margin: auto; color: var(--muted); }
-.page { flex: 1.1; overflow: auto; background: #e9ebee; padding: 14px; position: relative; min-width: 0; }
+.page { flex: 1.5; overflow: auto; background: #e9ebee; padding: 14px; position: relative; min-width: 0; }
 .page .frame { position: relative; display: inline-block; box-shadow: 0 1px 4px rgba(0,0,0,.2); background: #fff; }
 .page img { display: block; max-width: 100%; height: auto; }
 .hl { position: absolute; border: 3px solid var(--blue); background: rgba(31,95,191,.12); border-radius: 3px; pointer-events: none; transition: all .15s; }
 .hl.unsure { border-color: var(--amber); background: rgba(240,196,106,.25); }
 .nohl { position: absolute; left: 14px; bottom: 14px; background: var(--panel); border: 1px solid var(--line); padding: 4px 10px; border-radius: 6px; font-size: 13px; color: var(--muted); }
 
-.fields { flex: 1; max-width: 560px; overflow-y: auto; background: var(--panel); border-left: 1px solid var(--line); padding: 16px 18px 40px; }
+.fields { flex: 1; max-width: 520px; overflow-y: auto; background: var(--panel); border-left: 1px solid var(--line); padding: 16px 18px 40px; }
 .fields h2 { margin: 0 0 2px; font-size: 19px; }
 .fields .sub { color: var(--muted); font-size: 13px; margin-bottom: 10px; }
 .help { background: var(--bg); border-radius: 8px; padding: 9px 12px; font-size: 13.5px; margin-bottom: 12px; }

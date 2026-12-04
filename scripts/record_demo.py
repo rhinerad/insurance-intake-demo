@@ -2,10 +2,11 @@
 
 Starts the review app on a spare port with an empty review folder (nothing of a real reviewer's work is
 touched), drives it with Playwright like a person would, and converts the video with ffmpeg.
-Needs: pip install playwright && python -m playwright install chromium; ffmpeg on PATH.
+Needs: pip install playwright, Google Chrome installed, and ffmpeg on PATH (no browser download).
 
   python scripts/record_demo.py
 """
+import base64
 import json
 import os
 import shutil
@@ -18,6 +19,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 PORT = 8659
 W, H = 1440, 900
+PACE = 1.55     # caption time multiplier: the walkthrough should run about 90 seconds
 
 
 def caption(page, text, secs=2.6):
@@ -28,7 +30,7 @@ def caption(page, text, secs=2.6):
             background:'rgba(20,24,30,.92)', color:'#fff', padding:'12px 22px', borderRadius:'10px',
             font:'600 19px Segoe UI, sans-serif', zIndex: 99, maxWidth:'80%', textAlign:'center'}); }
         c.textContent = t; }""", text)
-    page.wait_for_timeout(int(secs * 1000))
+    page.wait_for_timeout(int(secs * PACE * 1000))
 
 
 def pick_doc(queue):
@@ -52,10 +54,19 @@ def main():
     try:
         time.sleep(2)
         with sync_playwright() as p:
-            b = p.chromium.launch()
-            ctx = b.new_context(viewport={"width": W, "height": H}, record_video_dir=str(vid_dir),
-                                record_video_size={"width": W, "height": H}, accept_downloads=True)
+            b = p.chromium.launch(channel="chrome")       # the installed Chrome; no browser download
+            ctx = b.new_context(viewport={"width": W, "height": H}, accept_downloads=True)
             page = ctx.new_page()
+            # Chrome's own screencast (no extra download): a frame arrives whenever the screen changes.
+            frames = []
+            cdp = ctx.new_cdp_session(page)
+
+            def on_frame(params):
+                frames.append((time.perf_counter(), base64.b64decode(params["data"])))
+                cdp.send("Page.screencastFrameAck", {"sessionId": params["sessionId"]})
+
+            cdp.on("Page.screencastFrame", on_frame)
+            cdp.send("Page.startScreencast", {"format": "jpeg", "quality": 85, "maxWidth": W, "maxHeight": H})
             page.goto(f"http://127.0.0.1:{PORT}/")
             page.wait_for_timeout(1500)
             caption(page, "Certificates, declarations pages and applications arrive by email, scanner and phone.", 3.5)
@@ -102,13 +113,24 @@ def main():
             page.mouse.move(1290, 30)
             page.wait_for_timeout(1500)
             caption(page, "Sample data. Runs on one office PC; nothing leaves the building.", 4)
-            video = page.video.path()
+            cdp.send("Page.stopScreencast")
+            end = time.perf_counter()
             ctx.close()
             b.close()
+        # Frames to a video: each frame is shown until the next one arrived.
+        lines = []
+        for i, (t, jpg) in enumerate(frames):
+            f = vid_dir / f"f{i:05d}.jpg"
+            f.write_bytes(jpg)
+            nxt = frames[i + 1][0] if i + 1 < len(frames) else end
+            lines += [f"file '{f.as_posix()}'", f"duration {max(nxt - t, 0.04):.3f}"]
+        lines.append(f"file '{(vid_dir / f'f{len(frames) - 1:05d}.jpg').as_posix()}'")
+        (vid_dir / "list.txt").write_text(chr(10).join(lines) + chr(10), encoding="utf-8")
         docs = ROOT / "docs"
         docs.mkdir(exist_ok=True)
         ff = shutil.which("ffmpeg") or "ffmpeg"
-        subprocess.run([ff, "-y", "-loglevel", "error", "-i", video, "-c:v", "libx264", "-pix_fmt", "yuv420p",
+        subprocess.run([ff, "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(vid_dir / "list.txt"),
+                        "-vf", "fps=25,scale=trunc(iw/2)*2:trunc(ih/2)*2", "-c:v", "libx264", "-pix_fmt", "yuv420p",
                         "-crf", "26", "-preset", "slow", "-movflags", "+faststart", str(docs / "demo.mp4")], check=True)
         subprocess.run([ff, "-y", "-loglevel", "error", "-i", str(docs / "demo.mp4"), "-vf",
                         "fps=8,scale=960:-1:flags=lanczos,split[a][b];[a]palettegen=max_colors=96[p];[b][p]paletteuse=dither=bayer",

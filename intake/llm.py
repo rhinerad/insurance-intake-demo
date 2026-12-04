@@ -14,6 +14,7 @@ from . import config
 
 def chat(model, messages, temperature=0.0, num_predict=900, fmt=None, think=False, logprobs=False):
     """One Ollama chat call. Returns (text, seconds), or (text, seconds, token_logprobs) with logprobs=True."""
+    USED_MODELS.add(model)
     body = {"model": model, "messages": messages, "stream": False, "think": think,
             "options": {"temperature": temperature, "num_predict": num_predict, "seed": config.SEED,
                         "num_ctx": 8192}}
@@ -37,6 +38,8 @@ def dspy_lm(model, temperature=0.0, max_tokens=900):
     """A DSPy LM for an Ollama model. Thinking is off so every model answers the same way."""
     import dspy  # here, so the fine-tune Python (no DSPy) can still use this module
 
+    USED_MODELS.add(model)
+
     return dspy.LM("ollama_chat/" + model, api_base=config.OLLAMA_URL, api_key="", temperature=temperature,
                    max_tokens=max_tokens, cache=False, think=False, num_ctx=8192)
 
@@ -49,7 +52,16 @@ BUSY = 75     # exit code meaning "GPU busy, try later" (EX_TEMPFAIL)
 LOCK = os.environ.get("GPU_LOCK_FILE", str(config.ROOT.parent / "gpu.lock"))
 
 
+# Other lock files to respect (read only, never written), separated by ";". Set locally, e.g. in your shell.
+EXTRA_LOCKS = [x for x in os.environ.get("EXTRA_GPU_LOCKS", "").split(";") if x.strip()]
+USED_MODELS = set()
+
+
 def gpu_check(take_lock=True):
+    for extra in EXTRA_LOCKS:
+        if os.path.exists(extra):
+            print(f"Another GPU lock exists ({extra}). Try again later.", file=sys.stderr)
+            sys.exit(BUSY)
     if LOCK and os.path.exists(LOCK):
         try:
             held = json.load(open(LOCK, encoding="utf-8"))
@@ -79,7 +91,20 @@ def gpu_check(take_lock=True):
         atexit.register(_release)
 
 
+def unload_models():
+    """Ask Ollama to drop every model this job used (keep_alive 0), so the GPU is clean for the next job."""
+    for m in sorted(USED_MODELS):
+        try:
+            req = urllib.request.Request(config.OLLAMA_URL + "/api/generate",
+                                         data=json.dumps({"model": m, "keep_alive": 0}).encode(),
+                                         headers={"Content-Type": "application/json"})
+            urllib.request.urlopen(req, timeout=60).read()
+        except Exception as e:                       # best effort; never block releasing the lock
+            print(f"could not unload {m}: {e}", file=sys.stderr)
+
+
 def _release():
+    unload_models()
     try:
         if json.load(open(LOCK, encoding="utf-8")).get("pid") == os.getpid():
             os.remove(LOCK)

@@ -71,6 +71,12 @@ def main():
     report = {"base": config.STUDENT_HF, "examples": len(rows), "epochs": a.epochs, "rank": a.rank, "lr": a.lr,
               "train_loss": stats.training_loss, "runtime_s": stats.metrics.get("train_runtime"),
               "ollama_model": config.LORA_MODEL}
+    del model, trainer                     # free the GPU before the lock is released
+    import gc
+
+    import torch
+    gc.collect()
+    torch.cuda.empty_cache()
     config.RESULTS.mkdir(exist_ok=True)
     (config.RESULTS / "lora_train.json").write_text(json.dumps(report, indent=2), encoding="utf-8", newline="\n")
     print(json.dumps(report, indent=2))

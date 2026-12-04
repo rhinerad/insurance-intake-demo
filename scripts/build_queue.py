@@ -21,8 +21,7 @@ def build(system):
     preds = scoring.load(system, "test")
     if not preds:
         sys.exit(f"no test predictions for {system}; run scripts/evaluate.py {system} first")
-    val = scoring.load(system, "val")
-    t = scoring.choose_threshold(val) if val else 1.01
+    t, _ = scoring.threshold_for(system)
     recs = data.by_id()
     # One copy of each document in the in-tray (the test set has every document as digital, scan and photo):
     # rotate which quality is shown, so the tray has a mix like a real morning's mail.

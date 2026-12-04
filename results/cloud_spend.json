@@ -1,0 +1,14 @@
+{
+  "model": "claude-haiku-5-5",
+  "route": "Claude Code print mode (claude -p) on a subscription, no tools",
+  "documents": 162,
+  "input_tokens": 768157,
+  "output_tokens": 178128,
+  "usd_at_list_price": 0.1659,
+  "claude_code_reported_usd": 0.2163,
+  "price": {
+    "input": 0.1,
+    "output": 0.5,
+    "source": "Anthropic pricing page, checked 2026-12-04"
+  }
+}

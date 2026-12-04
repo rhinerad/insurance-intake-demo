@@ -1,119 +1,165 @@
-"""Step 5 (cloud column): the same pipeline on one cloud model, for the local-versus-cloud comparison.
+"""Step 5 (cloud column): the same pipeline on one cloud model, Claude Haiku 5.5, for local-versus-cloud.
 
-Runs ONLY when CLOUD_OK=1 and an Anthropic API key is set (ANTHROPIC_API_KEY in the environment or .env).
-It sends the same prompts as the local systems (the text read from each document, never the image), logs
-token counts per document, and stops before spending more than CLOUD_BUDGET_USD (default $10).
+Run through Claude Code in print mode (`claude -p`, no tools, no MCP servers, our own system prompt) on the
+owner's subscription, not through a separate API key. It sends exactly the prompts the local systems get (the
+text read from each document, never the image), test documents only, and logs the token counts Claude Code
+reports for every call. Cost per 1,000 documents is computed from those token counts at the vendor's API list
+price: every input token (including Claude Code's own scaffolding and cache writes) at the base input price,
+so it slightly overstates what a direct API call would cost.
 
-The cloud model gives no token probabilities, so its confidence comes from the other two signals only:
-is the value in the text, and is it well formed.
+The cloud model gives no token probabilities, and it is run on test documents only, so its review rule is
+fixed in advance rather than tuned: a field goes to a person if its value is not in the text or is malformed.
 
 Prices: checked on https://platform.claude.com/docs/en/about-claude/pricing on 2026-12-04.
-Output: results/predictions-cloud-<split>.jsonl and results/cloud_spend.json
+Output: results/predictions-cloud-test.jsonl and results/cloud_spend.json
 """
 import argparse
 import json
-import os
+import shutil
+import subprocess
 import sys
+import tempfile
 import time
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from intake import compare, config, data, program, reader, schema  # noqa: E402
-from scripts_common import load_dotenv  # noqa: E402
 
 # USD per million tokens, prompts under 100K tokens (every prompt here is ~1-2K tokens).
 PRICES = {"claude-haiku-5-5": {"input": 0.10, "output": 0.50,
                                "source": "Anthropic pricing page, checked 2026-12-04"}}
 
 
-def call(client, model, msgs, max_tokens=1500):
+SCRATCH = Path(tempfile.gettempdir()) / "intake-cloud-cwd"     # run outside the repo: no project settings
+
+
+def call(model, msgs, max_tokens=None):
+    """One call through Claude Code. Returns (text, seconds, usage)."""
     system = "\n\n".join(m["content"] for m in msgs if m["role"] == "system")
-    rest = [{"role": m["role"], "content": m["content"]} for m in msgs if m["role"] != "system"]
+    user = "\n\n".join(m["content"] for m in msgs if m["role"] != "system")
+    SCRATCH.mkdir(exist_ok=True)
+    # The system prompt goes in a file: on Windows `claude` is a .cmd wrapper that cuts arguments at a line break.
+    with tempfile.NamedTemporaryFile("w", suffix=".txt", dir=SCRATCH, delete=False, encoding="utf-8") as fh:
+        fh.write(system)
+    cmd = [shutil.which("claude") or "claude", "-p", "--model", model, "--tools", "", "--strict-mcp-config",
+           "--system-prompt-file", fh.name, "--output-format", "json", "--no-session-persistence"]
     t0 = time.perf_counter()
-    r = client.messages.create(model=model, max_tokens=max_tokens, system=system, messages=rest,
-                               output_config={"effort": "low"})
+    for attempt in range(3):
+        r = subprocess.run(cmd, input=user, capture_output=True, text=True, encoding="utf-8", cwd=SCRATCH,
+                           timeout=300)
+        try:
+            out = json.loads(r.stdout)
+            if not out.get("is_error"):
+                break
+        except ValueError:
+            out = {"is_error": True}
+        time.sleep(5 * (attempt + 1))
     secs = time.perf_counter() - t0
-    text = "".join(b.text for b in r.content if b.type == "text")
-    return text, secs, {"input_tokens": r.usage.input_tokens, "output_tokens": r.usage.output_tokens}
+    Path(fh.name).unlink(missing_ok=True)
+    if out.get("is_error"):
+        print(f"   cloud call failed: {(r.stderr or r.stdout)[:200]!r}", flush=True)
+    u = out.get("usage") or {}
+    usage = {"input_tokens": u.get("input_tokens", 0) + u.get("cache_creation_input_tokens", 0)
+             + u.get("cache_read_input_tokens", 0), "output_tokens": u.get("output_tokens", 0),
+             "claude_code_cost_usd": out.get("total_cost_usd", 0.0)}
+    return out.get("result", "") if not out.get("is_error") else "", secs, usage
+
+
+def run_one(model, r):
+    text = reader.text_for(r)
+    usage = {"input_tokens": 0, "output_tokens": 0, "claude_code_cost_usd": 0.0}
+    secs = 0.0
+
+    def add(u):
+        for k in usage:
+            usage[k] += u[k]
+
+    csig = program.classify_signature()
+    out, s, u = call(model, program.messages_for(csig, text))
+    secs += s
+    add(u)
+    try:
+        got = program.adapter().parse(csig, out)["doc_type"]
+    except Exception:
+        got = out
+    dtype = next((t for t in schema.DOC_TYPES if t in (got or "").lower()), "certificate")
+    fields = {f: {"value": "", "token_conf": 0.0, "grounded": True, "well_formed": True} for f in r["gold"]}
+    parsed_ok = True
+    if dtype == r["doc_type"]:
+        sig = program.extract_signature(dtype)
+        out, s, u = call(model, program.messages_for(sig, text))
+        secs += s
+        add(u)
+        try:
+            parsed = program.adapter().parse(sig, out)
+        except Exception:
+            parsed_ok = False
+            parsed = {n: out[a:b].strip() for n, (a, b) in program._field_spans(out, schema.fields(dtype)).items()}
+        for f in schema.fields(dtype):
+            v = str(parsed.get(f) or "").strip()
+            fields[f] = {"value": v, "token_conf": None if out else 0.0,     # a failed call is never "confident"
+                         "grounded": program.grounded(dtype, f, v, text),
+                         "well_formed": compare.well_formed(dtype, f, v)}
+    for f, fv in fields.items():
+        fv["conf"] = program.confidence(fv)
+        fv["correct"] = compare.correct(r["doc_type"], f, r["gold"][f], fv["value"])
+    return {"id": r["id"], "source": r["source"], "doc_type": r["doc_type"], "predicted_type": dtype,
+            "quality": r["quality"], "layout": r["layout"], "unseen": r["unseen_layout"],
+            "reader": reader.chosen_reader(r), "class_conf": None, "parsed": parsed_ok, "seconds": round(secs, 3),
+            "read_seconds": (reader.load(r, reader.chosen_reader(r)) or {}).get("seconds"), "fields": fields,
+            "usage": usage}
 
 
 def main():
-    load_dotenv()
     ap = argparse.ArgumentParser()
-    ap.add_argument("--splits", default="val,test")
+    ap.add_argument("--workers", type=int, default=4)
     a = ap.parse_args()
     model = config.CLOUD_MODEL
-    if os.environ.get("CLOUD_OK") != "1" or not os.environ.get("ANTHROPIC_API_KEY"):
-        sys.exit("Cloud column skipped: set CLOUD_OK=1 and ANTHROPIC_API_KEY (see .env.example) to run it.")
+    if not shutil.which("claude"):
+        sys.exit("Cloud column skipped: the `claude` command (Claude Code) is not installed.")
     if model not in PRICES:
         sys.exit(f"No checked price for {model}; add it to PRICES from the vendor's pricing page first.")
-    import anthropic
-
-    client = anthropic.Anthropic()
     price = PRICES[model]
-    spend_path = config.RESULTS / "cloud_spend.json"
-    spend = json.loads(spend_path.read_text()) if spend_path.exists() else {"input_tokens": 0, "output_tokens": 0,
-                                                                            "usd": 0.0, "documents": 0}
-    for split in a.splits.split(","):
-        out_path = config.RESULTS / f"predictions-cloud-{split}.jsonl"
-        done = {json.loads(x)["id"] for x in open(out_path, encoding="utf-8")} if out_path.exists() else set()
-        with open(out_path, "a", encoding="utf-8", newline="\n") as fout:
-            for r in data.load(split):
-                if r["id"] in done:
-                    continue
-                if spend["usd"] >= config.CLOUD_BUDGET_USD:
-                    sys.exit(f"Stopped: cloud spend ${spend['usd']:.2f} reached the ${config.CLOUD_BUDGET_USD} budget.")
-                text = reader.text_for(r)
-                usage, secs = {"input_tokens": 0, "output_tokens": 0}, 0.0
-                csig = program.classify_signature()
-                out, s, u = call(client, model, program.messages_for(csig, text), 300)
-                secs += s
-                for k in usage:
-                    usage[k] += u[k]
-                try:
-                    got = program.adapter().parse(csig, out)["doc_type"]
-                except Exception:
-                    got = out
-                dtype = next((t for t in schema.DOC_TYPES if t in (got or "").lower()), "certificate")
-                fields = {}
-                if dtype == r["doc_type"]:
-                    sig = program.extract_signature(dtype)
-                    out, s, u = call(client, model, program.messages_for(sig, text))
-                    secs += s
-                    for k in usage:
-                        usage[k] += u[k]
-                    try:
-                        parsed = program.adapter().parse(sig, out)
-                    except Exception:
-                        parsed = {n: out[a_:b_].strip() for n, (a_, b_) in
-                                  program._field_spans(out, schema.fields(dtype)).items()}
-                    for f in schema.fields(dtype):
-                        v = str(parsed.get(f) or "").strip()
-                        fields[f] = {"value": v, "token_conf": None,
-                                     "grounded": program.grounded(dtype, f, v, text),
-                                     "well_formed": compare.well_formed(dtype, f, v)}
-                else:
-                    fields = {f: {"value": "", "token_conf": 0.0, "grounded": True, "well_formed": True}
-                              for f in r["gold"]}
-                for f, fv in fields.items():
-                    fv["conf"] = program.confidence(fv)
-                    fv["correct"] = compare.correct(r["doc_type"], f, r["gold"][f], fv["value"])
-                cost = (usage["input_tokens"] * price["input"] + usage["output_tokens"] * price["output"]) / 1e6
-                spend = {"input_tokens": spend["input_tokens"] + usage["input_tokens"],
-                         "output_tokens": spend["output_tokens"] + usage["output_tokens"],
-                         "usd": round(spend["usd"] + cost, 6), "documents": spend["documents"] + 1,
-                         "model": model, "price": price}
-                rec = {"id": r["id"], "source": r["source"], "doc_type": r["doc_type"], "predicted_type": dtype,
-                       "quality": r["quality"], "layout": r["layout"], "unseen": r["unseen_layout"],
-                       "reader": reader.chosen_reader(r), "class_conf": None, "parsed": True,
-                       "seconds": round(secs, 3), "read_seconds": (reader.load(r, reader.chosen_reader(r)) or {}).get("seconds"),
-                       "fields": fields, "usage": usage}
-                fout.write(json.dumps(rec, ensure_ascii=False) + "\n")
-                fout.flush()
-                spend_path.write_text(json.dumps(spend, indent=2), encoding="utf-8", newline="\n")
-                print(f"{r['id']:15s} {sum(x['correct'] for x in fields.values())}/{len(fields)}  "
-                      f"${spend['usd']:.4f} so far", flush=True)
+    out_path = config.RESULTS / "predictions-cloud-test.jsonl"
+    rows = data.load("test")
+    prev = {}
+    if out_path.exists():
+        prev = {x["id"]: x for x in map(json.loads, open(out_path, encoding="utf-8"))}
+    keep = {i: x for i, x in prev.items() if x["reader"] == reader.chosen_reader(data.by_id()[i])}
+    todo = [r for r in rows if r["id"] not in keep]
+    print(f"cloud ({model} via Claude Code): {len(keep)} done, {len(todo)} to run", flush=True)
+    if not todo:
+        return
+    spend_usd = sum(_cost(x["usage"], price) for x in keep.values())
+    results = dict(keep)
+    with ThreadPoolExecutor(a.workers) as pool:
+        for i, rec in enumerate(pool.map(lambda r: run_one(model, r), todo), 1):
+            results[rec["id"]] = rec
+            spend_usd += _cost(rec["usage"], price)
+            print(f"{i:3d}/{len(todo)} {rec['id']:15s} {sum(x['correct'] for x in rec['fields'].values())}/"
+                  f"{len(rec['fields'])}  {rec['seconds']:.1f}s  ${spend_usd:.4f} at list price", flush=True)
+            if spend_usd >= config.CLOUD_BUDGET_USD:
+                print(f"Stopping: ${spend_usd:.2f} reached the ${config.CLOUD_BUDGET_USD} budget.")
+                break
+    with open(out_path, "w", encoding="utf-8", newline="\n") as f:
+        for r in rows:
+            if r["id"] in results:
+                f.write(json.dumps(results[r["id"]], ensure_ascii=False) + "\n")
+    recs = list(results.values())
+    spend = {"model": model, "route": "Claude Code print mode (claude -p) on a subscription, no tools",
+             "documents": len(recs), "input_tokens": sum(x["usage"]["input_tokens"] for x in recs),
+             "output_tokens": sum(x["usage"]["output_tokens"] for x in recs),
+             "usd_at_list_price": round(sum(_cost(x["usage"], price) for x in recs), 4),
+             "claude_code_reported_usd": round(sum(x["usage"]["claude_code_cost_usd"] for x in recs), 4),
+             "price": price}
+    (config.RESULTS / "cloud_spend.json").write_text(json.dumps(spend, indent=2), encoding="utf-8", newline="\n")
+    print(json.dumps(spend, indent=2))
+
+
+def _cost(u, price):
+    return (u["input_tokens"] * price["input"] + u["output_tokens"] * price["output"]) / 1e6
 
 
 if __name__ == "__main__":

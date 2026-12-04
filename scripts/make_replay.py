@@ -22,8 +22,7 @@ def main():
     preds = scoring.load(SYSTEM, "test")
     if not preds:
         sys.exit(f"no test predictions for {SYSTEM}")
-    val = scoring.load(SYSTEM, "val")
-    t = scoring.choose_threshold(val) if val else 1.01
+    t, _ = scoring.threshold_for(SYSTEM)
     recs = data.by_id()
     out_dir = config.RESULTS / "replay"
     if out_dir.exists():

@@ -47,14 +47,26 @@ def final_values(rec, t, gold):
     return out
 
 
+# The cloud column runs on test documents only and gives no token probabilities, so its review rule is fixed
+# in advance instead of tuned: confidence 0.9 means "value found in the text and well formed" (program.confidence).
+FIXED_THRESHOLD = {"cloud": 0.9}
+
+
+def threshold_for(system):
+    if system in FIXED_THRESHOLD:
+        return FIXED_THRESHOLD[system], "fixed rule"
+    val = load(system, "val")
+    return (choose_threshold(val), "validation") if val else (1.01, "none")
+
+
 def summarize(system, local_watts=320.0, usd_per_kwh=0.13, price=None):
-    val, test = load(system, "val"), load(system, "test")
+    test = load(system, "test")
     if not test:
         return None
-    t = choose_threshold(val) if val else 1.01
+    t, src = threshold_for(system)
     gold = {r["id"]: r for r in data.load("test")}
     pct = lambda a, b: round(100 * a / b, 1) if b else None  # noqa: E731
-    out = {"documents": len(test), "threshold": t, "threshold_from": "validation" if val else "none"}
+    out = {"documents": len(test), "threshold": t, "threshold_from": src}
     by_q = {}
     for q in ("digital", "scan", "photo"):
         rs = [r for r in test if r["quality"] == q]
@@ -109,7 +121,8 @@ def summarize(system, local_watts=320.0, usd_per_kwh=0.13, price=None):
         cost = sum(u.get("input_tokens", 0) * price["input"] + u.get("output_tokens", 0) * price["output"]
                    for u in usage) / 1e6
         out["cost_per_1000"] = round(1000 * cost / len(test), 2)
-        out["cost_basis"] = f"API list price, {price['source']}"
+        out["cost_basis"] = (f"token counts x API list price ({price['source']}); run through Claude Code, "
+                             "whose scaffolding tokens are included, so slightly high")
     else:                                           # local: electricity only, stated assumptions
         kwh = local_watts / 1000 * sum(secs) / 3600
         out["cost_per_1000"] = round(1000 * kwh * usd_per_kwh / len(test), 2)

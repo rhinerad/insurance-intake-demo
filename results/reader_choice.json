@@ -1,0 +1,99 @@
+{
+  "chosen": {
+    "scan": "vision",
+    "photo": "vision"
+  },
+  "rule": "higher values_readable on validation documents",
+  "measured": {
+    "test": {
+      "photo": {
+        "ocr": {
+          "documents": 54,
+          "values_readable": 40.8,
+          "text_similarity": 0.459,
+          "median_seconds": 1.44
+        },
+        "vision": {
+          "documents": 54,
+          "values_readable": 98.7,
+          "text_similarity": 0.957,
+          "median_seconds": 3.3
+        }
+      },
+      "scan": {
+        "ocr": {
+          "documents": 54,
+          "values_readable": 47.8,
+          "text_similarity": 0.522,
+          "median_seconds": 1.49
+        },
+        "vision": {
+          "documents": 54,
+          "values_readable": 98.5,
+          "text_similarity": 0.928,
+          "median_seconds": 3.48
+        }
+      }
+    },
+    "train": {
+      "photo": {
+        "ocr": {
+          "documents": 42,
+          "values_readable": 42.4,
+          "text_similarity": 0.527,
+          "median_seconds": 1.15
+        },
+        "vision": {
+          "documents": 42,
+          "values_readable": 99.8,
+          "text_similarity": 0.887,
+          "median_seconds": 3.49
+        }
+      },
+      "scan": {
+        "ocr": {
+          "documents": 42,
+          "values_readable": 51.5,
+          "text_similarity": 0.549,
+          "median_seconds": 1.39
+        },
+        "vision": {
+          "documents": 42,
+          "values_readable": 100.0,
+          "text_similarity": 0.865,
+          "median_seconds": 3.64
+        }
+      }
+    },
+    "val": {
+      "photo": {
+        "ocr": {
+          "documents": 24,
+          "values_readable": 47.9,
+          "text_similarity": 0.483,
+          "median_seconds": 1.31
+        },
+        "vision": {
+          "documents": 24,
+          "values_readable": 99.2,
+          "text_similarity": 0.901,
+          "median_seconds": 3.44
+        }
+      },
+      "scan": {
+        "ocr": {
+          "documents": 24,
+          "values_readable": 54.2,
+          "text_similarity": 0.448,
+          "median_seconds": 1.44
+        },
+        "vision": {
+          "documents": 24,
+          "values_readable": 98.3,
+          "text_similarity": 0.83,
+          "median_seconds": 3.65
+        }
+      }
+    }
+  }
+}

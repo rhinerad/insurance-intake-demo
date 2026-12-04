@@ -45,6 +45,7 @@ def dspy_lm(model, temperature=0.0, max_tokens=900):
 # One GPU is shared with other projects. Before a GPU job: refuse if another job holds the lock file or the
 # card is busy; otherwise take the lock for the length of the job. GPU_LOCK_FILE="" turns the lock off.
 
+BUSY = 75     # exit code meaning "GPU busy, try later" (EX_TEMPFAIL)
 LOCK = os.environ.get("GPU_LOCK_FILE", str(config.ROOT.parent / "gpu.lock"))
 
 
@@ -55,16 +56,29 @@ def gpu_check(take_lock=True):
         except (OSError, ValueError):
             held = {}
         if held.get("pid") != os.getpid() and _alive(held.get("pid")):
-            sys.exit(f"GPU lock is held ({held}). Do CPU work and try again later.")
+            print(f"GPU lock is held ({held}). Do CPU work and try again later.", file=sys.stderr)
+            sys.exit(BUSY)
     if shutil.which("nvidia-smi"):
         out = subprocess.run(["nvidia-smi", "--query-gpu=utilization.gpu,memory.used", "--format=csv,noheader,nounits"],
                              capture_output=True, text=True).stdout.strip().splitlines()
         if out:
             util, mem = (int(x) for x in out[0].split(","))
             if util > 30 and not os.environ.get("GPU_FORCE"):
-                sys.exit(f"GPU is busy ({util}% used, {mem} MiB) by another job. Try again when it is free.")
+                print(f"GPU is busy ({util}% used, {mem} MiB) by another job. Try again when it is free.",
+                      file=sys.stderr)
+                sys.exit(BUSY)
     if take_lock and LOCK:
-        with open(LOCK, "w", encoding="utf-8") as f:
+        if os.path.exists(LOCK):            # left behind by a finished job (its pid is dead, checked above)
+            try:
+                os.remove(LOCK)
+            except OSError:
+                pass
+        try:                                # exclusive create: if another job took it a moment ago, back off
+            fd = os.open(LOCK, os.O_CREAT | os.O_EXCL | os.O_WRONLY)
+        except FileExistsError:
+            print("GPU lock was just taken by another job. Try again later.", file=sys.stderr)
+            sys.exit(BUSY)
+        with os.fdopen(fd, "w", encoding="utf-8") as f:
             json.dump({"plan": 1, "project": "insurance-intake-demo", "pid": os.getpid(),
                        "started": dt.datetime.now().isoformat(timespec="seconds"), "job": " ".join(sys.argv)}, f)
         atexit.register(_release)

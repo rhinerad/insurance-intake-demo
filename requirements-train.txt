@@ -1,0 +1,6 @@
+# Fine-tune step only (NVIDIA GPU). Install Unsloth per https://docs.unsloth.ai, which pulls in these:
+unsloth
+trl
+peft
+datasets
+transformers

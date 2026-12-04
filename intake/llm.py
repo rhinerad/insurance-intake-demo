@@ -55,7 +55,7 @@ def gpu_check(take_lock=True):
             held = json.load(open(LOCK, encoding="utf-8"))
         except (OSError, ValueError):
             held = {}
-        if held.get("pid") != os.getpid() and _alive(held.get("pid")):
+        if held.get("pid") != os.getpid():        # held by someone else (even if stale): wait, never take over
             print(f"GPU lock is held ({held}). Do CPU work and try again later.", file=sys.stderr)
             sys.exit(BUSY)
     if shutil.which("nvidia-smi"):
@@ -68,12 +68,7 @@ def gpu_check(take_lock=True):
                       file=sys.stderr)
                 sys.exit(BUSY)
     if take_lock and LOCK:
-        if os.path.exists(LOCK):            # left behind by a finished job (its pid is dead, checked above)
-            try:
-                os.remove(LOCK)
-            except OSError:
-                pass
-        try:                                # exclusive create: if another job took it a moment ago, back off
+        try:                                # exclusive create; an existing lock is never overwritten or removed
             fd = os.open(LOCK, os.O_CREAT | os.O_EXCL | os.O_WRONLY)
         except FileExistsError:
             print("GPU lock was just taken by another job. Try again later.", file=sys.stderr)

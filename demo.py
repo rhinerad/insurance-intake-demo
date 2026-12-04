@@ -29,6 +29,7 @@ def main():
     instr = program.load_instructions(a.system)
     val = scoring.load(a.system, "val")
     t = scoring.choose_threshold(val) if val else 0.9
+    llm.gpu_check()                       # the GPU is shared: take the lock (released when this exits)
     t0 = time.perf_counter()
     llm.chat(model, [{"role": "user", "content": "hi"}], num_predict=1)
     print(f"Model {model} loaded ({time.perf_counter() - t0:.1f} s). Unsure below confidence {t}.")

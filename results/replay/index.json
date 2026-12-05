@@ -6,68 +6,68 @@
  "note": "Real outputs recorded from the pipeline on held-out SAMPLE documents.",
  "documents": [
   {
-   "id": "appl08-digital",
+   "id": "appl03-digital",
    "doc_type": "application",
    "type_label": "New-business application",
    "quality": "digital",
-   "image": "appl08-digital.png",
+   "image": "appl03-digital.png",
    "why_chosen": "went straight through: nothing flagged, every field right",
-   "seconds": 0.71,
+   "seconds": 0.74,
    "reader": "pdf",
    "fields": [
     {
      "field": "applicant_name",
      "label": "Applicant",
-     "model_value": "Wildrye Print Shop",
-     "confidence": 0.9994,
+     "model_value": "Bellwether Daycare LLC",
+     "confidence": 0.9991,
      "unsure": false,
      "model_was_right": true,
-     "after_review": "Wildrye Print Shop",
+     "after_review": "Bellwether Daycare LLC",
      "box": [
       69,
       157,
-      189,
+      226,
       177
      ]
     },
     {
      "field": "business_type",
      "label": "Business type",
-     "model_value": "Commercial printing",
-     "confidence": 0.9947,
+     "model_value": "Child day care center",
+     "confidence": 0.979,
      "unsure": false,
      "model_was_right": true,
-     "after_review": "Commercial printing",
+     "after_review": "Child day care center",
      "box": [
       69,
       261,
-      198,
+      206,
       281
      ]
     },
     {
      "field": "mailing_address",
      "label": "Mailing address",
-     "model_value": "5647 Cedar Hollow Ln, Harlow Springs, TN 37999",
-     "confidence": 0.9979,
+     "model_value": "1254 Maple Ridge Dr, Harlow Springs, TN 37999",
+     "confidence": 0.999,
      "unsure": false,
      "model_was_right": true,
-     "after_review": "5647 Cedar Hollow Ln, Harlow Springs, TN 37999",
+     "after_review": "1254 Maple Ridge Dr, Harlow Springs, TN 37999",
      "box": [
       69,
       209,
-      391,
+      385,
       229
      ]
     },
     {
      "field": "years_in_business",
      "label": "Years in business",
-     "model_value": "20",
-     "confidence": 0.9998,
+     "model_value": "17",
+     "confidence": 0.9997,
      "unsure": false,
      "model_was_right": true,
-     "after_review": "20",
+     "after_review": "17",
      "box": [
       372,
       261,
@@ -78,11 +78,11 @@
     {
      "field": "number_of_employees",
      "label": "Employees",
-     "model_value": "12",
+     "model_value": "25",
      "confidence": 1.0,
      "unsure": false,
      "model_was_right": true,
-     "after_review": "12",
+     "after_review": "25",
      "box": [
       589,
       261,
@@ -93,68 +93,63 @@
     {
      "field": "annual_revenue",
      "label": "Annual revenue",
-     "model_value": "195000",
-     "confidence": 0.9984,
+     "model_value": "1060000",
+     "confidence": 0.9996,
      "unsure": false,
      "model_was_right": true,
-     "after_review": "195000",
+     "after_review": "1060000",
      "box": [
       69,
       313,
-      130,
+      142,
       333
      ]
     },
     {
      "field": "requested_effective_date",
      "label": "Requested start",
-     "model_value": "2027-01-09",
-     "confidence": 0.9999,
+     "model_value": "2027-01-20",
+     "confidence": 0.9974,
      "unsure": false,
      "model_was_right": true,
-     "after_review": "2027-01-09",
+     "after_review": "2027-01-20",
      "box": [
       589,
       157,
-      663,
+      645,
       177
      ]
     },
     {
      "field": "requested_coverages",
      "label": "Coverages requested",
-     "model_value": "general liability; workers compensation",
-     "confidence": 0.9825,
+     "model_value": "general liability; commercial property",
+     "confidence": 0.9568,
      "unsure": false,
      "model_was_right": true,
-     "after_review": "general liability; workers compensation",
+     "after_review": "general liability; commercial property",
      "box": [
       73,
-      429,
-      237,
-      448
+      451,
+      222,
+      469
      ]
     },
     {
      "field": "prior_carrier",
      "label": "Prior carrier",
-     "model_value": "Pennywhistle Mutual Insurance",
-     "confidence": 0.9998,
+     "model_value": "none",
+     "confidence": 0.9864,
      "unsure": false,
      "model_was_right": true,
-     "after_review": "Pennywhistle Mutual Insurance",
-     "box": [
-      65,
-      546,
-      390,
-      565
-     ]
+     "after_review": "none",
+     "box": null
     },
     {
      "field": "prior_losses",
      "label": "Losses in last 5 years",
      "model_value": "yes",
-     "confidence": 0.9987,
+     "confidence": 0.9998,
      "unsure": false,
      "model_was_right": true,
      "after_review": "yes",
@@ -168,30 +163,30 @@
     {
      "field": "contact_name",
      "label": "Contact",
-     "model_value": "Wes Lowe",
-     "confidence": 0.9999,
+     "model_value": "Grace Ibarra",
+     "confidence": 0.9998,
      "unsure": false,
      "model_was_right": true,
-     "after_review": "Wes Lowe",
+     "after_review": "Grace Ibarra",
      "box": [
       372,
       313,
-      552,
+      565,
       333
      ]
     },
     {
      "field": "contact_phone",
      "label": "Contact phone",
-     "model_value": "(865) 555-0151",
-     "confidence": 0.9974,
+     "model_value": "(615) 555-0112",
+     "confidence": 0.9989,
      "unsure": false,
      "model_was_right": true,
-     "after_review": "(865) 555-0151",
+     "after_review": "(615) 555-0112",
      "box": [
       372,
       313,
-      552,
+      565,
       333
      ]
     }
@@ -201,188 +196,188 @@
    "warnings": []
   },
   {
-   "id": "appl38-digital",
+   "id": "appl17-digital",
    "doc_type": "application",
    "type_label": "New-business application",
    "quality": "digital",
-   "image": "appl38-digital.png",
+   "image": "appl17-digital.png",
    "why_chosen": "the model got a field wrong; it was flagged as unsure and a person fixed it",
-   "seconds": 0.71,
+   "seconds": 0.7,
    "reader": "pdf",
    "fields": [
     {
      "field": "applicant_name",
      "label": "Applicant",
-     "model_value": "Rook Hill Law Office",
-     "confidence": 0.9996,
+     "model_value": "Ember & Oak Cabinetry",
+     "confidence": 0.9173,
      "unsure": false,
      "model_was_right": true,
-     "after_review": "Rook Hill Law Office",
+     "after_review": "Ember & Oak Cabinetry",
      "box": [
       65,
-      90,
-      870,
-      110
+      119,
+      325,
+      139
      ]
     },
     {
      "field": "business_type",
      "label": "Business type",
-     "model_value": "Law office",
-     "confidence": 0.6964,
+     "model_value": "Cabinet maker",
+     "confidence": 0.995,
      "unsure": false,
      "model_was_right": true,
-     "after_review": "Law office",
+     "after_review": "Cabinet maker",
      "box": [
       65,
-      90,
-      870,
-      110
+      162,
+      351,
+      182
      ]
     },
     {
      "field": "mailing_address",
      "label": "Mailing address",
-     "model_value": "119 Lakeview Ct, Millbrook, TN 37996",
-     "confidence": 0.9661,
+     "model_value": "5631 Tanyard Rd, Oakmont Falls, TN 37995",
+     "confidence": 0.998,
      "unsure": false,
      "model_was_right": true,
-     "after_review": "119 Lakeview Ct, Millbrook, TN 37996",
+     "after_review": "5631 Tanyard Rd, Oakmont Falls, TN 37995",
      "box": [
       65,
-      132,
-      286,
-      152
+      140,
+      460,
+      160
      ]
     },
     {
      "field": "years_in_business",
      "label": "Years in business",
-     "model_value": "28",
-     "confidence": 0.0659,
+     "model_value": "18",
+     "confidence": 0.1572,
      "unsure": true,
      "model_was_right": false,
-     "after_review": "29",
-     "box": null
+     "after_review": "17",
+     "box": [
+      65,
+      357,
+      214,
+      377
+     ]
     },
     {
      "field": "number_of_employees",
      "label": "Employees",
-     "model_value": "1",
+     "model_value": "18",
      "confidence": 0.9996,
      "unsure": false,
      "model_was_right": true,
-     "after_review": "1",
+     "after_review": "18",
      "box": [
       65,
-      233,
-      403,
-      253
+      357,
+      214,
+      377
      ]
     },
     {
      "field": "annual_revenue",
      "label": "Annual revenue",
-     "model_value": "1230000",
-     "confidence": 0.9643,
+     "model_value": "265000",
+     "confidence": 0.9995,
      "unsure": false,
      "model_was_right": true,
-     "after_review": "1230000",
+     "after_review": "265000",
      "box": [
       65,
-      111,
-      870,
-      131
+      227,
+      302,
+      247
      ]
     },
     {
      "field": "requested_effective_date",
      "label": "Requested start",
-     "model_value": "2027-01-06",
-     "confidence": 0.9548,
+     "model_value": "2026-12-22",
+     "confidence": 0.992,
      "unsure": false,
      "model_was_right": true,
-     "after_review": "2027-01-06",
+     "after_review": "2026-12-22",
      "box": [
       65,
-      90,
-      870,
-      110
+      270,
+      257,
+      290
      ]
     },
     {
      "field": "requested_coverages",
      "label": "Coverages requested",
-     "model_value": "general liability; workers compensation; umbrella",
-     "confidence": 0.6626,
+     "model_value": "general liability",
+     "confidence": 0.9996,
      "unsure": false,
      "model_was_right": true,
-     "after_review": "general liability; workers compensation; umbrella",
+     "after_review": "general liability",
      "box": [
       65,
-      90,
-      870,
-      110
+      249,
+      283,
+      269
      ]
     },
     {
      "field": "prior_carrier",
      "label": "Prior carrier",
-     "model_value": "Granite Hollow Casualty",
-     "confidence": 0.9852,
+     "model_value": "none",
+     "confidence": 0.9702,
      "unsure": false,
      "model_was_right": true,
-     "after_review": "Granite Hollow Casualty",
-     "box": [
-      65,
-      161,
-      534,
-      181
-     ]
+     "after_review": "none",
+     "box": null
     },
     {
      "field": "prior_losses",
      "label": "Losses in last 5 years",
      "model_value": "no",
-     "confidence": 0.9996,
+     "confidence": 0.9997,
      "unsure": false,
      "model_was_right": true,
      "after_review": "no",
      "box": [
       65,
-      161,
-      534,
-      181
+      409,
+      191,
+      429
      ]
     },
     {
      "field": "contact_name",
      "label": "Contact",
-     "model_value": "Dana Alder",
+     "model_value": "Priya Castillo",
      "confidence": 1.0,
      "unsure": false,
      "model_was_right": true,
-     "after_review": "Dana Alder",
+     "after_review": "Priya Castillo",
      "box": [
       65,
-      191,
-      322,
-      210
+      335,
+      238,
+      355
      ]
     },
     {
      "field": "contact_phone",
      "label": "Contact phone",
-     "model_value": "(615) 555-0130",
+     "model_value": "(865) 555-0187",
      "confidence": 1.0,
      "unsure": false,
      "model_was_right": true,
-     "after_review": "(615) 555-0130",
+     "after_review": "(865) 555-0187",
      "box": [
       65,
-      191,
-      322,
-      210
+      357,
+      214,
+      377
      ]
     }
    ],

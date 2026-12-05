@@ -1,11 +1,16 @@
 {
   "title": "Insurance document intake",
   "description": "Certificates, declarations pages and applications (digital, scanned or photographed) read into the tracking sheet, with unsure fields sent to a person and expiry and low-limit warnings.",
-  "headline": "92% of documents needed no human touch; 28 wrong fields got past review in 162 test documents",
-  "headline_number": 92.0,
-  "headline_unit": "% of documents needed no human touch",
-  "safety_number": 28,
-  "safety_unit": "wrong fields past review in 162 documents",
+  "headline": "98.6% of fields right before review. Set strictly, 0 wrong fields got past review in 162 test documents, with a person checking 53% of fields",
+  "headline_number": 98.6,
+  "headline_unit": "% of fields right before review",
+  "safety_number": 0,
+  "safety_unit": "wrong fields past review in 162 documents at the strict setting (53% of fields checked by a person)",
+  "loose_setting": {
+    "no_touch": 92.0,
+    "escaped_errors": 16,
+    "fields_sent_to_review": 0.7
+  },
   "system": "Fine-tuned small local (LoRA)",
   "image": "docs/scoreboard.png",
   "recording": "docs/demo.gif",

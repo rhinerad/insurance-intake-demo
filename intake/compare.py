@@ -89,7 +89,7 @@ def code(v):
 
 def correct(doc_type, field, gold, got):
     k = schema.kind(doc_type, field)
-    if gold in ("", None):
+    if gold in ("", None) or is_empty(gold):         # e.g. prior carrier "none": any way of saying empty is right
         return is_empty(got)
     if is_empty(got):
         return False

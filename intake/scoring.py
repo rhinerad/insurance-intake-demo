@@ -7,7 +7,7 @@ review, a field is wrong only if it was wrong AND confident (an error that got p
 import json
 import statistics
 
-from . import checks, config, data
+from . import checks, compare, config, data
 
 FLAG_KINDS = ["expiring_soon", "expired", "low_limit", "no_additional_insured", "bad_dates"]
 
@@ -16,7 +16,16 @@ def load(system, split):
     p = config.RESULTS / f"predictions-{system}-{split}.jsonl"
     if not p.exists():
         return None
-    return [json.loads(x) for x in open(p, encoding="utf-8")]
+    recs = [json.loads(x) for x in open(p, encoding="utf-8")]
+    # Right or wrong is decided here, from the saved answer and the right answer, with the current comparer, so
+    # one scorer applies to every system and split. A document read as the wrong type is wrong in every field.
+    gold = {r["id"]: r for r in data.load(split)}
+    for r in recs:
+        g = gold[r["id"]]
+        for f, fv in r["fields"].items():
+            fv["correct"] = (r["predicted_type"] == r["doc_type"]
+                             and compare.correct(r["doc_type"], f, g["gold"][f], fv["value"]))
+    return recs
 
 
 def doc_conf_ok(rec, t):
@@ -57,6 +66,61 @@ def threshold_for(system):
         return FIXED_THRESHOLD[system], "fixed rule"
     val = load(system, "val")
     return (choose_threshold(val), "validation") if val else (1.01, "none")
+
+
+def review_stats(preds, t, always_check=()):
+    """What a review setting means for a set of documents: share of fields and of documents a person looks at,
+    and the wrong fields that pass unflagged. always_check: field kinds sent to a person whatever the confidence."""
+    from . import schema
+    nf = sum(len(r["fields"]) for r in preds)
+    reviewed = escaped = touched = 0
+    for r in preds:
+        ok, hit = doc_conf_ok(r, t), False
+        for f, fv in r["fields"].items():
+            if not ok or fv["conf"] < t or schema.kind(r["doc_type"], f) in always_check:
+                reviewed, hit = reviewed + 1, True
+            elif not fv["correct"]:
+                escaped += 1
+        touched += hit
+    n = len(preds)
+    return {"fields_sent_to_review": round(100 * reviewed / nf, 1), "docs_touched": round(100 * touched / n, 1),
+            "escaped_errors": escaped, "escaped_per_100_docs": round(100 * escaped / n, 1)}
+
+
+STRICT_RULE = "no wrong field past review on the validation documents"
+
+
+def choose_threshold_strict(val_preds, floor=0.0):
+    """The strict setting: the lowest threshold with no error past review on validation. With 72 validation
+    documents a target such as "2 per 100 documents" allows one error, which the loose setting already meets, so
+    zero is the only stricter target the validation set can tell apart. 1.01 = every field goes to a person."""
+    for t in sorted({fv["conf"] for r in val_preds for fv in r["fields"].values()} | {1.01}):
+        if t >= floor and review_stats(val_preds, t)["escaped_errors"] == 0:
+            return t
+    return 1.01
+
+
+def strict_threshold_for(system):
+    if system in FIXED_THRESHOLD:
+        return None                     # no validation runs: nothing to choose a stricter setting on
+    val = load(system, "val")
+    return choose_threshold_strict(val, floor=choose_threshold(val)) if val else None   # never looser
+
+
+TRADEOFF_THRESHOLDS = [0.5, 0.7, 0.9, 0.95, 0.98, 0.99, 0.999]
+ALWAYS_CHECK = ("date", "money", "code")      # dates, limits and policy numbers: the "always check" list
+
+
+def tradeoff(system):
+    """Fields reviewed against errors past review on the test documents, at a range of thresholds: for reading
+    the trade-off only. No setting is chosen from this."""
+    test = load(system, "test")
+    if not test:
+        return None
+    t, _ = threshold_for(system)
+    rows = [{"threshold": x, **review_stats(test, x)} for x in TRADEOFF_THRESHOLDS]
+    return {"rows": rows, "always_check": {"kinds": list(ALWAYS_CHECK), "threshold": t,
+                                           **review_stats(test, t, ALWAYS_CHECK)}}
 
 
 def accepted_wrong_pct(preds, t):
@@ -100,6 +164,8 @@ def summarize(system, local_watts=320.0, usd_per_kwh=0.13, price=None):
     val = load(system, "val")
     out["accepted_wrong_pct_val"] = accepted_wrong_pct(val, t) if val else None
     out["documents_val"] = len(val) if val else None
+    ts = strict_threshold_for(system)
+    out["strict"] = ({"threshold": ts, "rule": STRICT_RULE, **review_stats(test, ts)} if ts is not None else None)
     reviewed = sum(1 for r in test for fv in r["fields"].values() if fv["conf"] < t or not doc_conf_ok(r, t))
     out["fields_sent_to_review"] = pct(reviewed, nf)
     out["fields_reviewed_per_doc"] = round(reviewed / len(test), 2)

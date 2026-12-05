@@ -22,13 +22,23 @@ def values():
         for k in ("no_touch", "all_right", "field_accuracy", "escaped_errors", "escaped_per_100_docs",
                   "fields_sent_to_review", "median_seconds", "cost_per_1000", "documents", "threshold",
                   "unseen_layout_all_right", "classified_right", "fields_reviewed_per_doc",
-                  "accepted_wrong_pct", "accepted_wrong_pct_val", "documents_val"):
+                  "accepted_wrong_pct", "accepted_wrong_pct_val", "documents_val", "docs_with_escaped_error"):
             if b.get(k) is not None:
                 v[f"{s}.{k}"] = b[k]
         for q, x in b["all_right_by_quality"].items():
             v[f"{s}.all_right.{q}"] = x
         for q, x in b["no_touch_by_quality"].items():
             v[f"{s}.no_touch.{q}"] = x
+        for k, x in (b.get("strict") or {}).items():
+            v[f"{s}.strict.{k}"] = x
+        tr = (sb.get("tradeoff") or {}).get(s)
+        if tr:
+            for row in tr["rows"]:
+                for k, x in row.items():
+                    v[f"{s}.trade.{row['threshold']}.{k}"] = x
+            for k, x in tr["always_check"].items():
+                if not isinstance(x, list):
+                    v[f"{s}.always.{k}"] = x
         for k, x in b["warnings"].items():
             if k != "per_kind":
                 v[f"{s}.warnings.{k}"] = x
@@ -58,7 +68,7 @@ def values():
 
 def fmt(x):
     if isinstance(x, float):
-        return f"{x:,.2f}" if abs(x) < 10 and x != int(x) else f"{x:,.1f}".rstrip("0").rstrip(".")
+        return (f"{x:,.2f}" if abs(x) < 10 else f"{x:,.1f}").rstrip("0").rstrip(".")
     return f"{x:,}" if isinstance(x, int) else str(x)
 
 

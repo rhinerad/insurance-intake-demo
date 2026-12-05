@@ -29,6 +29,10 @@ def test_empty_and_sets():
     assert not compare.correct("application", "requested_coverages", "general liability; umbrella",
                                "general liability")
     assert compare.correct("application", "contact_phone", "(865) 555-0142", "865-555-0142")
+    # a right answer of "none" is an empty value: any way of saying empty is right, a name is not
+    assert compare.correct("application", "prior_carrier", "none", "none")
+    assert compare.correct("application", "prior_carrier", "none", "")
+    assert not compare.correct("application", "prior_carrier", "none", "Stonecrop Mutual Insurance")
 
 
 def test_names_ignore_punctuation_not_spelling():

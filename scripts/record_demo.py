@@ -82,7 +82,9 @@ def main():
                 page.click(f'.f[data-f="{f["field"]}"]')
                 page.wait_for_timeout(1400)
             unsure = [f for f in doc["fields"] if f["unsure"]]
-            caption(page, f"{len(unsure)} field(s) it was not sure about are amber. Check each one against the page.", 3.5)
+            caption(page, ("The one field it was not sure about is amber. Check it against the page." if len(unsure) == 1
+                           else f"The {len(unsure)} fields it was not sure about are amber. Check each against the page."),
+                    3.5)
             for i, f in enumerate(unsure):
                 page.click(f'.f[data-f="{f["field"]}"]')
                 page.wait_for_timeout(1500)

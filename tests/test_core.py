@@ -61,6 +61,30 @@ def test_locate():
     assert locate.find("certificate", "insured", "Nothing Like It", boxes) is None
 
 
+def test_answer_parser_reads_both_forms():
+    from intake import program, schema
+
+    sig = program.extract_signature("certificate")
+    names = schema.fields("certificate")
+    want = {n: "" for n in names}
+    want.update(insured='Acme "A" Roofing', gl_aggregate="$2,000,000", additional_insured="yes")
+    # The DSPy field-block form.
+    blocks = "".join(f"[[ ## {n} ## ]]\n{v}\n\n" for n, v in want.items()) + "[[ ## completed ## ]]"
+    vals, ok, spans = program.parse_answer(sig, blocks, names)
+    assert ok and spans is None
+    assert vals["insured"] == 'Acme "A" Roofing' and vals["gl_aggregate"] == "$2,000,000"
+    # The same answer as JSON in a code fence (what tuned instructions led the small model to write).
+    js = "```json\n" + json.dumps(want, indent=2) + "\n```"
+    vals, ok, spans = program.parse_answer(sig, js, names)
+    assert ok and vals == want
+    assert js[slice(*spans["gl_aggregate"])] == "$2,000,000"
+    conf = program.token_confidence(js, [(c, -0.01) for c in js], names, spans)
+    assert conf["insured"] == round(2.718281828 ** -0.01, 4) and conf["auto_carrier"] is None
+    # Neither form: not parsed, nothing invented.
+    vals, ok, _ = program.parse_answer(sig, "I could not read this document.", names)
+    assert not ok and vals == {}
+
+
 def test_server_review_flow(tmp_path, monkeypatch):
     sys.path.insert(0, str(ROOT / "app"))
     import server

@@ -92,11 +92,7 @@ def run_one(model, r):
         out, s, u = call(model, program.messages_for(sig, text))
         secs += s
         add(u)
-        try:
-            parsed = program.adapter().parse(sig, out)
-        except Exception:
-            parsed_ok = False
-            parsed = {n: out[a:b].strip() for n, (a, b) in program._field_spans(out, schema.fields(dtype)).items()}
+        parsed, parsed_ok, _ = program.parse_answer(sig, out, schema.fields(dtype))   # same parser as local
         for f in schema.fields(dtype):
             v = str(parsed.get(f) or "").strip()
             fields[f] = {"value": v, "token_conf": None if out else 0.0,     # a failed call is never "confident"

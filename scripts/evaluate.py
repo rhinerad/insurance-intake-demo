@@ -37,7 +37,7 @@ def score_record(r, out, reader_name):
             "quality": r["quality"], "layout": r["layout"], "unseen": r["unseen_layout"], "reader": reader_name,
             "class_conf": out["class_conf"], "parsed": out["parsed"], "seconds": out["seconds"],
             "read_seconds": (reader.load(r, reader_name) or {}).get("seconds"), "fields": fields,
-            "usage": out.get("usage")}
+            "usage": out.get("usage"), "raw": out.get("raw")}       # raw answer kept so it can be re-parsed
 
 
 def run(system, split):

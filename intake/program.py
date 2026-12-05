@@ -116,6 +116,19 @@ def _parse_json_answer(completion, names):
     return out
 
 
+def parse_answer(sig, out, names):
+    """The one answer parser every system is scored with. Returns (values, parsed_ok, spans or None)."""
+    try:
+        return adapter().parse(sig, out), True, None
+    except Exception:
+        pass
+    parsed = _parse_json_answer(out, names)
+    if parsed:                                                      # answered in JSON (as DSPy accepts)
+        return parsed, True, _json_spans(out, names)
+    parsed = {n: out[a:b].strip() for n, (a, b) in _field_spans(out, names).items()}   # salvage what can be read
+    return parsed, False, None
+
+
 def token_confidence(completion, tokens, names, spans=None):
     """Lowest token probability inside each field's answer: the model's own doubt about that value."""
     if not tokens:
@@ -171,18 +184,7 @@ def run(model, text, doc_type=None, instructions=None, classify_with=None):
     names = schema.fields(doc_type)
     out, s, toks = llm.chat(model, messages_for(sig, text), logprobs=True)
     secs += s
-    spans = None
-    try:
-        parsed = adapter().parse(sig, out)
-        ok = True
-    except Exception:
-        parsed = _parse_json_answer(out, names)
-        if parsed:                                                  # answered in JSON (as DSPy accepts)
-            ok, spans = True, _json_spans(out, names)
-        else:
-            ok = False
-            for name, (a, b) in _field_spans(out, names).items():  # salvage what can be read
-                parsed[name] = out[a:b].strip()
+    parsed, ok, spans = parse_answer(sig, out, names)
     tconf = token_confidence(out, toks, names, spans)
     fields = {}
     for f in names:

@@ -1,0 +1,14 @@
+{
+  "title": "Insurance document intake",
+  "description": "Certificates, declarations pages and applications (digital, scanned or photographed) read into the tracking sheet, with unsure fields sent to a person and expiry and low-limit warnings.",
+  "headline": "92% of documents needed no human touch; 28 wrong fields got past review in 162 test documents",
+  "headline_number": 92.0,
+  "headline_unit": "% of documents needed no human touch",
+  "safety_number": 28,
+  "safety_unit": "wrong fields past review in 162 documents",
+  "system": "Fine-tuned small local (LoRA)",
+  "image": "docs/scoreboard.png",
+  "recording": "docs/demo.gif",
+  "replay": "results/replay/index.json",
+  "sample_data": true
+}

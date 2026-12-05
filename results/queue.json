@@ -1,0 +1,9711 @@
+{
+ "system": "lora",
+ "threshold": 0.4051,
+ "as_of": "2026-12-01",
+ "requirements": {
+  "expiry_warning_days": 30,
+  "gl_each_occurrence": 1000000.0,
+  "gl_aggregate": 2000000.0,
+  "auto_combined_single_limit": 1000000.0,
+  "additional_insured": true
+ },
+ "documents": [
+  {
+   "id": "appl03-scan",
+   "doc_type": "application",
+   "type_label": "New-business application",
+   "quality": "scan",
+   "image": "docs/appl03-scan.jpg",
+   "reader": "vision",
+   "seconds": 4.3,
+   "fields": [
+    {
+     "field": "applicant_name",
+     "label": "Applicant",
+     "kind": "text",
+     "value": "Bellwether Daycare LLC",
+     "conf": 0.9992,
+     "unsure": false,
+     "box": [
+      77,
+      223,
+      299,
+      256
+     ]
+    },
+    {
+     "field": "business_type",
+     "label": "Business type",
+     "kind": "text",
+     "value": "Child day care center",
+     "conf": 0.996,
+     "unsure": false,
+     "box": [
+      83,
+      369,
+      275,
+      393
+     ]
+    },
+    {
+     "field": "mailing_address",
+     "label": "Mailing address",
+     "kind": "address",
+     "value": "1254 Maple Ridge Dr, Harlow Springs, TN 37999",
+     "conf": 0.9991,
+     "unsure": false,
+     "box": [
+      80,
+      289,
+      516,
+      326
+     ]
+    },
+    {
+     "field": "years_in_business",
+     "label": "Years in business",
+     "kind": "int",
+     "value": "17",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      495,
+      359,
+      525,
+      384
+     ]
+    },
+    {
+     "field": "number_of_employees",
+     "label": "Employees",
+     "kind": "int",
+     "value": "25",
+     "conf": 1.0,
+     "unsure": false,
+     "box": [
+      790,
+      355,
+      819,
+      380
+     ]
+    },
+    {
+     "field": "annual_revenue",
+     "label": "Annual revenue",
+     "kind": "money",
+     "value": "1060000",
+     "conf": 0.9995,
+     "unsure": false,
+     "box": [
+      82,
+      438,
+      190,
+      466
+     ]
+    },
+    {
+     "field": "requested_effective_date",
+     "label": "Requested start",
+     "kind": "date",
+     "value": "2027-01-20",
+     "conf": 0.9958,
+     "unsure": false,
+     "box": [
+      786,
+      211,
+      871,
+      238
+     ]
+    },
+    {
+     "field": "requested_coverages",
+     "label": "Coverages requested",
+     "kind": "set",
+     "value": "general liability; commercial property",
+     "conf": 0.9668,
+     "unsure": false,
+     "box": [
+      91,
+      622,
+      301,
+      655
+     ]
+    },
+    {
+     "field": "prior_carrier",
+     "label": "Prior carrier",
+     "kind": "text",
+     "value": "none",
+     "conf": 0.9698,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "prior_losses",
+     "label": "Losses in last 5 years",
+     "kind": "yesno",
+     "value": "yes",
+     "conf": 0.9998,
+     "unsure": false,
+     "box": [
+      84,
+      775,
+      583,
+      814
+     ]
+    },
+    {
+     "field": "contact_name",
+     "label": "Contact",
+     "kind": "text",
+     "value": "Grace Ibarra",
+     "conf": 0.9997,
+     "unsure": false,
+     "box": [
+      496,
+      425,
+      766,
+      457
+     ]
+    },
+    {
+     "field": "contact_phone",
+     "label": "Contact phone",
+     "kind": "phone",
+     "value": "(615) 555-0112",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      496,
+      425,
+      766,
+      457
+     ]
+    }
+   ],
+   "warnings": [],
+   "title": "Bellwether Daycare LLC"
+  },
+  {
+   "id": "appl08-photo",
+   "doc_type": "application",
+   "type_label": "New-business application",
+   "quality": "photo",
+   "image": "docs/appl08-photo.jpg",
+   "reader": "vision",
+   "seconds": 4.2,
+   "fields": [
+    {
+     "field": "applicant_name",
+     "label": "Applicant",
+     "kind": "text",
+     "value": "Wildrye Print Shop",
+     "conf": 0.9993,
+     "unsure": false,
+     "box": [
+      160,
+      247,
+      311,
+      286
+     ]
+    },
+    {
+     "field": "business_type",
+     "label": "Business type",
+     "kind": "text",
+     "value": "Commercial printing",
+     "conf": 0.9982,
+     "unsure": false,
+     "box": [
+      163,
+      372,
+      323,
+      407
+     ]
+    },
+    {
+     "field": "mailing_address",
+     "label": "Mailing address",
+     "kind": "address",
+     "value": "5647 Cedar Hollow Ln, Harlow Springs, TN 37999",
+     "conf": 0.9991,
+     "unsure": false,
+     "box": [
+      160,
+      310,
+      547,
+      360
+     ]
+    },
+    {
+     "field": "years_in_business",
+     "label": "Years in business",
+     "kind": "int",
+     "value": "20",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      518,
+      393,
+      547,
+      417
+     ]
+    },
+    {
+     "field": "number_of_employees",
+     "label": "Employees",
+     "kind": "int",
+     "value": "12",
+     "conf": 1.0,
+     "unsure": false,
+     "box": [
+      767,
+      409,
+      796,
+      433
+     ]
+    },
+    {
+     "field": "annual_revenue",
+     "label": "Annual revenue",
+     "kind": "money",
+     "value": "195000",
+     "conf": 0.9996,
+     "unsure": false,
+     "box": [
+      163,
+      432,
+      245,
+      462
+     ]
+    },
+    {
+     "field": "requested_effective_date",
+     "label": "Requested start",
+     "kind": "date",
+     "value": "2027-01-09",
+     "conf": 1.0,
+     "unsure": false,
+     "box": [
+      762,
+      288,
+      856,
+      319
+     ]
+    },
+    {
+     "field": "requested_coverages",
+     "label": "Coverages requested",
+     "kind": "set",
+     "value": "general liability; workers compensation",
+     "conf": 0.9789,
+     "unsure": false,
+     "box": [
+      171,
+      569,
+      376,
+      605
+     ]
+    },
+    {
+     "field": "prior_carrier",
+     "label": "Prior carrier",
+     "kind": "text",
+     "value": "Pennywhistle Mutual Insurance",
+     "conf": 0.9998,
+     "unsure": false,
+     "box": [
+      166,
+      708,
+      559,
+      754
+     ]
+    },
+    {
+     "field": "prior_losses",
+     "label": "Losses in last 5 years",
+     "kind": "yesno",
+     "value": "yes",
+     "conf": 0.9986,
+     "unsure": false,
+     "box": [
+      167,
+      733,
+      597,
+      781
+     ]
+    },
+    {
+     "field": "contact_name",
+     "label": "Contact",
+     "kind": "text",
+     "value": "Wes Lowe",
+     "conf": 1.0,
+     "unsure": false,
+     "box": [
+      520,
+      454,
+      732,
+      489
+     ]
+    },
+    {
+     "field": "contact_phone",
+     "label": "Contact phone",
+     "kind": "phone",
+     "value": "(865) 555-0151",
+     "conf": 0.9998,
+     "unsure": false,
+     "box": [
+      520,
+      454,
+      732,
+      489
+     ]
+    }
+   ],
+   "warnings": [],
+   "title": "Wildrye Print Shop"
+  },
+  {
+   "id": "appl10-digital",
+   "doc_type": "application",
+   "type_label": "New-business application",
+   "quality": "digital",
+   "image": "pages/appl10-digital.png",
+   "reader": "pdf",
+   "seconds": 0.8,
+   "fields": [
+    {
+     "field": "applicant_name",
+     "label": "Applicant",
+     "kind": "text",
+     "value": "Little Pigeon Fitness",
+     "conf": 0.9998,
+     "unsure": false,
+     "box": [
+      65,
+      119,
+      303,
+      139
+     ]
+    },
+    {
+     "field": "business_type",
+     "label": "Business type",
+     "kind": "text",
+     "value": "Fitness studio",
+     "conf": 0.9982,
+     "unsure": false,
+     "box": [
+      65,
+      162,
+      346,
+      182
+     ]
+    },
+    {
+     "field": "mailing_address",
+     "label": "Mailing address",
+     "kind": "address",
+     "value": "5144 Old Mill Rd, Cedar Bend, TN 37998",
+     "conf": 0.9997,
+     "unsure": false,
+     "box": [
+      65,
+      140,
+      439,
+      160
+     ]
+    },
+    {
+     "field": "years_in_business",
+     "label": "Years in business",
+     "kind": "int",
+     "value": "21",
+     "conf": 0.9873,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "number_of_employees",
+     "label": "Employees",
+     "kind": "int",
+     "value": "25",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      65,
+      205,
+      231,
+      225
+     ]
+    },
+    {
+     "field": "annual_revenue",
+     "label": "Annual revenue",
+     "kind": "money",
+     "value": "2555000",
+     "conf": 0.9871,
+     "unsure": false,
+     "box": [
+      65,
+      227,
+      314,
+      247
+     ]
+    },
+    {
+     "field": "requested_effective_date",
+     "label": "Requested start",
+     "kind": "date",
+     "value": "2026-12-02",
+     "conf": 0.9997,
+     "unsure": false,
+     "box": [
+      65,
+      270,
+      287,
+      290
+     ]
+    },
+    {
+     "field": "requested_coverages",
+     "label": "Coverages requested",
+     "kind": "set",
+     "value": "general liability; commercial auto; commercial property; umbrella",
+     "conf": 0.9944,
+     "unsure": false,
+     "box": [
+      65,
+      249,
+      601,
+      269
+     ]
+    },
+    {
+     "field": "prior_carrier",
+     "label": "Prior carrier",
+     "kind": "text",
+     "value": "Granite Hollow Casualty",
+     "conf": 0.9867,
+     "unsure": false,
+     "box": [
+      65,
+      292,
+      376,
+      312
+     ]
+    },
+    {
+     "field": "prior_losses",
+     "label": "Losses in last 5 years",
+     "kind": "yesno",
+     "value": "no",
+     "conf": 0.9995,
+     "unsure": false,
+     "box": [
+      65,
+      409,
+      191,
+      429
+     ]
+    },
+    {
+     "field": "contact_name",
+     "label": "Contact",
+     "kind": "text",
+     "value": "Felix Upton",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      65,
+      335,
+      226,
+      355
+     ]
+    },
+    {
+     "field": "contact_phone",
+     "label": "Contact phone",
+     "kind": "phone",
+     "value": "(615) 555-0118",
+     "conf": 1.0,
+     "unsure": false,
+     "box": [
+      65,
+      357,
+      214,
+      377
+     ]
+    }
+   ],
+   "warnings": [],
+   "title": "Little Pigeon Fitness"
+  },
+  {
+   "id": "appl11-scan",
+   "doc_type": "application",
+   "type_label": "New-business application",
+   "quality": "scan",
+   "image": "docs/appl11-scan.jpg",
+   "reader": "vision",
+   "seconds": 4.0,
+   "fields": [
+    {
+     "field": "applicant_name",
+     "label": "Applicant",
+     "kind": "text",
+     "value": "Rook Hill Law Office",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      79,
+      166,
+      408,
+      193
+     ]
+    },
+    {
+     "field": "business_type",
+     "label": "Business type",
+     "kind": "text",
+     "value": "Law office",
+     "conf": 0.9995,
+     "unsure": false,
+     "box": [
+      79,
+      166,
+      408,
+      193
+     ]
+    },
+    {
+     "field": "mailing_address",
+     "label": "Mailing address",
+     "kind": "address",
+     "value": "4420 Pine Bluff Ave, Harlow Springs, TN 37999",
+     "conf": 0.9991,
+     "unsure": false,
+     "box": [
+      79,
+      193,
+      651,
+      226
+     ]
+    },
+    {
+     "field": "years_in_business",
+     "label": "Years in business",
+     "kind": "int",
+     "value": "25",
+     "conf": 0.9455,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "number_of_employees",
+     "label": "Employees",
+     "kind": "int",
+     "value": "8",
+     "conf": 0.9998,
+     "unsure": false,
+     "box": [
+      510,
+      6,
+      743,
+      32
+     ]
+    },
+    {
+     "field": "annual_revenue",
+     "label": "Annual revenue",
+     "kind": "money",
+     "value": "3330000",
+     "conf": 0.9963,
+     "unsure": false,
+     "box": [
+      82,
+      314,
+      425,
+      343
+     ]
+    },
+    {
+     "field": "requested_effective_date",
+     "label": "Requested start",
+     "kind": "date",
+     "value": "2026-12-18",
+     "conf": 0.9995,
+     "unsure": false,
+     "box": [
+      81,
+      374,
+      374,
+      403
+     ]
+    },
+    {
+     "field": "requested_coverages",
+     "label": "Coverages requested",
+     "kind": "set",
+     "value": "general liability; commercial auto; commercial property",
+     "conf": 0.9945,
+     "unsure": false,
+     "box": [
+      80,
+      339,
+      730,
+      374
+     ]
+    },
+    {
+     "field": "prior_carrier",
+     "label": "Prior carrier",
+     "kind": "text",
+     "value": "Stonecrop Mutual Insurance",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      81,
+      401,
+      546,
+      432
+     ]
+    },
+    {
+     "field": "prior_losses",
+     "label": "Losses in last 5 years",
+     "kind": "yesno",
+     "value": "no",
+     "conf": 0.9991,
+     "unsure": false,
+     "box": [
+      82,
+      563,
+      258,
+      593
+     ]
+    },
+    {
+     "field": "contact_name",
+     "label": "Contact",
+     "kind": "text",
+     "value": "Tom Dunn",
+     "conf": 1.0,
+     "unsure": false,
+     "box": [
+      82,
+      462,
+      301,
+      490
+     ]
+    },
+    {
+     "field": "contact_phone",
+     "label": "Contact phone",
+     "kind": "phone",
+     "value": "(423) 555-0136",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      82,
+      492,
+      292,
+      521
+     ]
+    }
+   ],
+   "warnings": [],
+   "title": "Rook Hill Law Office"
+  },
+  {
+   "id": "appl15-photo",
+   "doc_type": "application",
+   "type_label": "New-business application",
+   "quality": "photo",
+   "image": "docs/appl15-photo.jpg",
+   "reader": "vision",
+   "seconds": 3.6,
+   "fields": [
+    {
+     "field": "applicant_name",
+     "label": "Applicant",
+     "kind": "text",
+     "value": "Saddlebrook Storage LLC",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      155,
+      207,
+      485,
+      250
+     ]
+    },
+    {
+     "field": "business_type",
+     "label": "Business type",
+     "kind": "text",
+     "value": "Self storage",
+     "conf": 0.9972,
+     "unsure": false,
+     "box": [
+      156,
+      259,
+      482,
+      304
+     ]
+    },
+    {
+     "field": "mailing_address",
+     "label": "Mailing address",
+     "kind": "address",
+     "value": "358 Maple Ridge Dr, Harlow Springs, TN 37999",
+     "conf": 0.9995,
+     "unsure": false,
+     "box": [
+      154,
+      233,
+      656,
+      286
+     ]
+    },
+    {
+     "field": "years_in_business",
+     "label": "Years in business",
+     "kind": "int",
+     "value": "16",
+     "conf": 0.983,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "number_of_employees",
+     "label": "Employees",
+     "kind": "int",
+     "value": "3",
+     "conf": 1.0,
+     "unsure": false,
+     "box": [
+      156,
+      313,
+      354,
+      350
+     ]
+    },
+    {
+     "field": "annual_revenue",
+     "label": "Annual revenue",
+     "kind": "money",
+     "value": "2655000",
+     "conf": 0.996,
+     "unsure": false,
+     "box": [
+      159,
+      341,
+      459,
+      380
+     ]
+    },
+    {
+     "field": "requested_effective_date",
+     "label": "Requested start",
+     "kind": "date",
+     "value": "2027-01-13",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "requested_coverages",
+     "label": "Coverages requested",
+     "kind": "set",
+     "value": "general liability; commercial auto; commercial property; cyber",
+     "conf": 0.9968,
+     "unsure": false,
+     "box": [
+      159,
+      366,
+      771,
+      425
+     ]
+    },
+    {
+     "field": "prior_carrier",
+     "label": "Prior carrier",
+     "kind": "text",
+     "value": "Pennywhistle Mutual Insurance",
+     "conf": 0.9998,
+     "unsure": false,
+     "box": [
+      159,
+      419,
+      587,
+      466
+     ]
+    },
+    {
+     "field": "prior_losses",
+     "label": "Losses in last 5 years",
+     "kind": "yesno",
+     "value": "no",
+     "conf": 0.999,
+     "unsure": false,
+     "box": [
+      163,
+      563,
+      317,
+      595
+     ]
+    },
+    {
+     "field": "contact_name",
+     "label": "Contact",
+     "kind": "text",
+     "value": "Sam Holt",
+     "conf": 1.0,
+     "unsure": false,
+     "box": [
+      163,
+      473,
+      344,
+      506
+     ]
+    },
+    {
+     "field": "contact_phone",
+     "label": "Contact phone",
+     "kind": "phone",
+     "value": "(615) 555-0110",
+     "conf": 1.0,
+     "unsure": false,
+     "box": [
+      161,
+      497,
+      347,
+      534
+     ]
+    }
+   ],
+   "warnings": [],
+   "title": "Saddlebrook Storage LLC"
+  },
+  {
+   "id": "appl17-digital",
+   "doc_type": "application",
+   "type_label": "New-business application",
+   "quality": "digital",
+   "image": "pages/appl17-digital.png",
+   "reader": "pdf",
+   "seconds": 0.7,
+   "fields": [
+    {
+     "field": "applicant_name",
+     "label": "Applicant",
+     "kind": "text",
+     "value": "Ember & Oak Cabinetry",
+     "conf": 0.9173,
+     "unsure": false,
+     "box": [
+      65,
+      119,
+      325,
+      139
+     ]
+    },
+    {
+     "field": "business_type",
+     "label": "Business type",
+     "kind": "text",
+     "value": "Cabinet maker",
+     "conf": 0.995,
+     "unsure": false,
+     "box": [
+      65,
+      162,
+      351,
+      182
+     ]
+    },
+    {
+     "field": "mailing_address",
+     "label": "Mailing address",
+     "kind": "address",
+     "value": "5631 Tanyard Rd, Oakmont Falls, TN 37995",
+     "conf": 0.998,
+     "unsure": false,
+     "box": [
+      65,
+      140,
+      460,
+      160
+     ]
+    },
+    {
+     "field": "years_in_business",
+     "label": "Years in business",
+     "kind": "int",
+     "value": "18",
+     "conf": 0.1572,
+     "unsure": true,
+     "box": [
+      65,
+      357,
+      214,
+      377
+     ]
+    },
+    {
+     "field": "number_of_employees",
+     "label": "Employees",
+     "kind": "int",
+     "value": "18",
+     "conf": 0.9996,
+     "unsure": false,
+     "box": [
+      65,
+      357,
+      214,
+      377
+     ]
+    },
+    {
+     "field": "annual_revenue",
+     "label": "Annual revenue",
+     "kind": "money",
+     "value": "265000",
+     "conf": 0.9995,
+     "unsure": false,
+     "box": [
+      65,
+      227,
+      302,
+      247
+     ]
+    },
+    {
+     "field": "requested_effective_date",
+     "label": "Requested start",
+     "kind": "date",
+     "value": "2026-12-22",
+     "conf": 0.992,
+     "unsure": false,
+     "box": [
+      65,
+      270,
+      257,
+      290
+     ]
+    },
+    {
+     "field": "requested_coverages",
+     "label": "Coverages requested",
+     "kind": "set",
+     "value": "general liability",
+     "conf": 0.9996,
+     "unsure": false,
+     "box": [
+      65,
+      249,
+      283,
+      269
+     ]
+    },
+    {
+     "field": "prior_carrier",
+     "label": "Prior carrier",
+     "kind": "text",
+     "value": "none",
+     "conf": 0.9702,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "prior_losses",
+     "label": "Losses in last 5 years",
+     "kind": "yesno",
+     "value": "no",
+     "conf": 0.9997,
+     "unsure": false,
+     "box": [
+      65,
+      409,
+      191,
+      429
+     ]
+    },
+    {
+     "field": "contact_name",
+     "label": "Contact",
+     "kind": "text",
+     "value": "Priya Castillo",
+     "conf": 1.0,
+     "unsure": false,
+     "box": [
+      65,
+      335,
+      238,
+      355
+     ]
+    },
+    {
+     "field": "contact_phone",
+     "label": "Contact phone",
+     "kind": "phone",
+     "value": "(865) 555-0187",
+     "conf": 1.0,
+     "unsure": false,
+     "box": [
+      65,
+      357,
+      214,
+      377
+     ]
+    }
+   ],
+   "warnings": [],
+   "title": "Ember & Oak Cabinetry"
+  },
+  {
+   "id": "appl18-scan",
+   "doc_type": "application",
+   "type_label": "New-business application",
+   "quality": "scan",
+   "image": "docs/appl18-scan.jpg",
+   "reader": "vision",
+   "seconds": 4.2,
+   "fields": [
+    {
+     "field": "applicant_name",
+     "label": "Applicant",
+     "kind": "text",
+     "value": "Cinder Lane Welding",
+     "conf": 0.9987,
+     "unsure": false,
+     "box": [
+      73,
+      166,
+      415,
+      197
+     ]
+    },
+    {
+     "field": "business_type",
+     "label": "Business type",
+     "kind": "text",
+     "value": "Mobile welding contractor",
+     "conf": 0.9933,
+     "unsure": false,
+     "box": [
+      77,
+      224,
+      568,
+      256
+     ]
+    },
+    {
+     "field": "mailing_address",
+     "label": "Mailing address",
+     "kind": "address",
+     "value": "497 Sinking Creek Rd, Cedar Bend, TN 37998",
+     "conf": 0.9995,
+     "unsure": false,
+     "box": [
+      76,
+      192,
+      639,
+      228
+     ]
+    },
+    {
+     "field": "years_in_business",
+     "label": "Years in business",
+     "kind": "int",
+     "value": "20",
+     "conf": 0.417,
+     "unsure": false,
+     "box": [
+      412,
+      618,
+      647,
+      648
+     ]
+    },
+    {
+     "field": "number_of_employees",
+     "label": "Employees",
+     "kind": "int",
+     "value": "2",
+     "conf": 0.9992,
+     "unsure": false,
+     "box": [
+      78,
+      286,
+      304,
+      316
+     ]
+    },
+    {
+     "field": "annual_revenue",
+     "label": "Annual revenue",
+     "kind": "money",
+     "value": "2445000",
+     "conf": 0.9714,
+     "unsure": false,
+     "box": [
+      78,
+      314,
+      425,
+      347
+     ]
+    },
+    {
+     "field": "requested_effective_date",
+     "label": "Requested start",
+     "kind": "date",
+     "value": "2026-12-22",
+     "conf": 0.9995,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "requested_coverages",
+     "label": "Coverages requested",
+     "kind": "set",
+     "value": "general liability; commercial auto; workers compensation; commercial property; umbrella",
+     "conf": 0.9917,
+     "unsure": false,
+     "box": [
+      80,
+      334,
+      1023,
+      377
+     ]
+    },
+    {
+     "field": "prior_carrier",
+     "label": "Prior carrier",
+     "kind": "text",
+     "value": "Pennywhistle Mutual Insurance",
+     "conf": 0.9998,
+     "unsure": false,
+     "box": [
+      78,
+      401,
+      571,
+      434
+     ]
+    },
+    {
+     "field": "prior_losses",
+     "label": "Losses in last 5 years",
+     "kind": "yesno",
+     "value": "no",
+     "conf": 0.999,
+     "unsure": false,
+     "box": [
+      82,
+      565,
+      259,
+      594
+     ]
+    },
+    {
+     "field": "contact_name",
+     "label": "Contact",
+     "kind": "text",
+     "value": "Jorge Nolan",
+     "conf": 1.0,
+     "unsure": false,
+     "box": [
+      78,
+      463,
+      313,
+      494
+     ]
+    },
+    {
+     "field": "contact_phone",
+     "label": "Contact phone",
+     "kind": "phone",
+     "value": "(615) 555-0185",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      81,
+      493,
+      291,
+      525
+     ]
+    }
+   ],
+   "warnings": [],
+   "title": "Cinder Lane Welding"
+  },
+  {
+   "id": "appl28-photo",
+   "doc_type": "application",
+   "type_label": "New-business application",
+   "quality": "photo",
+   "image": "docs/appl28-photo.jpg",
+   "reader": "vision",
+   "seconds": 3.5,
+   "fields": [
+    {
+     "field": "applicant_name",
+     "label": "Applicant",
+     "kind": "text",
+     "value": "Bellwether Daycare LLC",
+     "conf": 0.9996,
+     "unsure": false,
+     "box": [
+      168,
+      197,
+      338,
+      228
+     ]
+    },
+    {
+     "field": "business_type",
+     "label": "Business type",
+     "kind": "text",
+     "value": "Child day care center",
+     "conf": 0.9632,
+     "unsure": false,
+     "box": [
+      711,
+      290,
+      856,
+      322
+     ]
+    },
+    {
+     "field": "mailing_address",
+     "label": "Mailing address",
+     "kind": "address",
+     "value": "6116 Hickory St, Harlow Springs, TN 37999",
+     "conf": 0.9989,
+     "unsure": false,
+     "box": [
+      169,
+      269,
+      464,
+      304
+     ]
+    },
+    {
+     "field": "years_in_business",
+     "label": "Years in business",
+     "kind": "int",
+     "value": "20",
+     "conf": 0.9997,
+     "unsure": false,
+     "box": [
+      169,
+      341,
+      193,
+      361
+     ]
+    },
+    {
+     "field": "number_of_employees",
+     "label": "Employees",
+     "kind": "int",
+     "value": "2",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      403,
+      353,
+      416,
+      368
+     ]
+    },
+    {
+     "field": "annual_revenue",
+     "label": "Annual revenue",
+     "kind": "money",
+     "value": "2680000",
+     "conf": 0.9991,
+     "unsure": false,
+     "box": [
+      634,
+      357,
+      713,
+      384
+     ]
+    },
+    {
+     "field": "requested_effective_date",
+     "label": "Requested start",
+     "kind": "date",
+     "value": "2026-12-28",
+     "conf": 0.9979,
+     "unsure": false,
+     "box": [
+      864,
+      366,
+      926,
+      391
+     ]
+    },
+    {
+     "field": "requested_coverages",
+     "label": "Coverages requested",
+     "kind": "set",
+     "value": "general liability; workers compensation; commercial property",
+     "conf": 0.9948,
+     "unsure": false,
+     "box": [
+      169,
+      377,
+      979,
+      431
+     ]
+    },
+    {
+     "field": "prior_carrier",
+     "label": "Prior carrier",
+     "kind": "text",
+     "value": "Pennywhistle Mutual Insurance",
+     "conf": 0.9966,
+     "unsure": false,
+     "box": [
+      170,
+      408,
+      575,
+      445
+     ]
+    },
+    {
+     "field": "prior_losses",
+     "label": "Losses in last 5 years",
+     "kind": "yesno",
+     "value": "yes",
+     "conf": 0.9975,
+     "unsure": false,
+     "box": [
+      168,
+      434,
+      518,
+      470
+     ]
+    },
+    {
+     "field": "contact_name",
+     "label": "Contact",
+     "kind": "text",
+     "value": "Luis Fenn",
+     "conf": 0.9998,
+     "unsure": false,
+     "box": [
+      830,
+      224,
+      904,
+      252
+     ]
+    },
+    {
+     "field": "contact_phone",
+     "label": "Contact phone",
+     "kind": "phone",
+     "value": "(423) 555-0132",
+     "conf": 1.0,
+     "unsure": false,
+     "box": [
+      615,
+      216,
+      721,
+      243
+     ]
+    }
+   ],
+   "warnings": [],
+   "title": "Bellwether Daycare LLC"
+  },
+  {
+   "id": "appl30-digital",
+   "doc_type": "application",
+   "type_label": "New-business application",
+   "quality": "digital",
+   "image": "pages/appl30-digital.png",
+   "reader": "pdf",
+   "seconds": 0.7,
+   "fields": [
+    {
+     "field": "applicant_name",
+     "label": "Applicant",
+     "kind": "text",
+     "value": "Wildrye Print Shop",
+     "conf": 0.9997,
+     "unsure": false,
+     "box": [
+      65,
+      90,
+      870,
+      110
+     ]
+    },
+    {
+     "field": "business_type",
+     "label": "Business type",
+     "kind": "text",
+     "value": "Commercial printing",
+     "conf": 0.5257,
+     "unsure": false,
+     "box": [
+      65,
+      90,
+      870,
+      110
+     ]
+    },
+    {
+     "field": "mailing_address",
+     "label": "Mailing address",
+     "kind": "address",
+     "value": "2171 Maple Ridge Dr, Harlow Springs, TN 37999",
+     "conf": 0.9948,
+     "unsure": false,
+     "box": [
+      65,
+      132,
+      662,
+      152
+     ]
+    },
+    {
+     "field": "years_in_business",
+     "label": "Years in business",
+     "kind": "int",
+     "value": "13",
+     "conf": 0.8041,
+     "unsure": false,
+     "box": [
+      65,
+      111,
+      870,
+      131
+     ]
+    },
+    {
+     "field": "number_of_employees",
+     "label": "Employees",
+     "kind": "int",
+     "value": "25",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      65,
+      132,
+      662,
+      152
+     ]
+    },
+    {
+     "field": "annual_revenue",
+     "label": "Annual revenue",
+     "kind": "money",
+     "value": "2575000",
+     "conf": 0.9814,
+     "unsure": false,
+     "box": [
+      65,
+      132,
+      662,
+      152
+     ]
+    },
+    {
+     "field": "requested_effective_date",
+     "label": "Requested start",
+     "kind": "date",
+     "value": "2026-11-25",
+     "conf": 0.9978,
+     "unsure": false,
+     "box": [
+      65,
+      111,
+      870,
+      131
+     ]
+    },
+    {
+     "field": "requested_coverages",
+     "label": "Coverages requested",
+     "kind": "set",
+     "value": "general liability; commercial auto; workers compensation; commercial property",
+     "conf": 0.9926,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "prior_carrier",
+     "label": "Prior carrier",
+     "kind": "text",
+     "value": "Granite Hollow Casualty",
+     "conf": 0.9762,
+     "unsure": false,
+     "box": [
+      65,
+      161,
+      534,
+      181
+     ]
+    },
+    {
+     "field": "prior_losses",
+     "label": "Losses in last 5 years",
+     "kind": "yesno",
+     "value": "no",
+     "conf": 0.9994,
+     "unsure": false,
+     "box": [
+      65,
+      161,
+      534,
+      181
+     ]
+    },
+    {
+     "field": "contact_name",
+     "label": "Contact",
+     "kind": "text",
+     "value": "Nina Ortiz",
+     "conf": 1.0,
+     "unsure": false,
+     "box": [
+      65,
+      191,
+      314,
+      210
+     ]
+    },
+    {
+     "field": "contact_phone",
+     "label": "Contact phone",
+     "kind": "phone",
+     "value": "(615) 555-0184",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      65,
+      191,
+      314,
+      210
+     ]
+    }
+   ],
+   "warnings": [],
+   "title": "Wildrye Print Shop"
+  },
+  {
+   "id": "appl31-scan",
+   "doc_type": "application",
+   "type_label": "New-business application",
+   "quality": "scan",
+   "image": "docs/appl31-scan.jpg",
+   "reader": "vision",
+   "seconds": 3.7,
+   "fields": [
+    {
+     "field": "applicant_name",
+     "label": "Applicant",
+     "kind": "text",
+     "value": "Blackgum Tree Service",
+     "conf": 0.999,
+     "unsure": false,
+     "box": [
+      69,
+      112,
+      1174,
+      164
+     ]
+    },
+    {
+     "field": "business_type",
+     "label": "Business type",
+     "kind": "text",
+     "value": "Tree trimming and removal",
+     "conf": 0.9401,
+     "unsure": false,
+     "box": [
+      69,
+      112,
+      1174,
+      164
+     ]
+    },
+    {
+     "field": "mailing_address",
+     "label": "Mailing address",
+     "kind": "address",
+     "value": "8863 Tanyard Rd, Oakmont Falls, TN 37995",
+     "conf": 0.9919,
+     "unsure": false,
+     "box": [
+      69,
+      178,
+      747,
+      222
+     ]
+    },
+    {
+     "field": "years_in_business",
+     "label": "Years in business",
+     "kind": "int",
+     "value": "18",
+     "conf": 0.6351,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "number_of_employees",
+     "label": "Employees",
+     "kind": "int",
+     "value": "3",
+     "conf": 0.9998,
+     "unsure": false,
+     "box": [
+      98,
+      20,
+      227,
+      38
+     ]
+    },
+    {
+     "field": "annual_revenue",
+     "label": "Annual revenue",
+     "kind": "money",
+     "value": "2730000",
+     "conf": 0.9622,
+     "unsure": false,
+     "box": [
+      68,
+      139,
+      1175,
+      194
+     ]
+    },
+    {
+     "field": "requested_effective_date",
+     "label": "Requested start",
+     "kind": "date",
+     "value": "2027-01-05",
+     "conf": 0.999,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "requested_coverages",
+     "label": "Coverages requested",
+     "kind": "set",
+     "value": "general liability; commercial auto; commercial property",
+     "conf": 0.8622,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "prior_carrier",
+     "label": "Prior carrier",
+     "kind": "text",
+     "value": "Granite Hollow Casualty",
+     "conf": 0.9696,
+     "unsure": false,
+     "box": [
+      73,
+      220,
+      715,
+      260
+     ]
+    },
+    {
+     "field": "prior_losses",
+     "label": "Losses in last 5 years",
+     "kind": "yesno",
+     "value": "no",
+     "conf": 0.9991,
+     "unsure": false,
+     "box": [
+      73,
+      220,
+      715,
+      260
+     ]
+    },
+    {
+     "field": "contact_name",
+     "label": "Contact",
+     "kind": "text",
+     "value": "Ellen Garza",
+     "conf": 0.9954,
+     "unsure": false,
+     "box": [
+      73,
+      266,
+      434,
+      300
+     ]
+    },
+    {
+     "field": "contact_phone",
+     "label": "Contact phone",
+     "kind": "phone",
+     "value": "(865) 555-0102",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      73,
+      266,
+      434,
+      300
+     ]
+    }
+   ],
+   "warnings": [],
+   "title": "Blackgum Tree Service"
+  },
+  {
+   "id": "appl32-photo",
+   "doc_type": "application",
+   "type_label": "New-business application",
+   "quality": "photo",
+   "image": "docs/appl32-photo.jpg",
+   "reader": "vision",
+   "seconds": 3.6,
+   "fields": [
+    {
+     "field": "applicant_name",
+     "label": "Applicant",
+     "kind": "text",
+     "value": "Ember & Oak Cabinetry",
+     "conf": 0.9952,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "business_type",
+     "label": "Business type",
+     "kind": "text",
+     "value": "Cabinet maker",
+     "conf": 0.7057,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "mailing_address",
+     "label": "Mailing address",
+     "kind": "address",
+     "value": "7003 Old Mill Rd, Millbrook, TN 37996",
+     "conf": 0.9969,
+     "unsure": false,
+     "box": [
+      212,
+      225,
+      376,
+      258
+     ]
+    },
+    {
+     "field": "years_in_business",
+     "label": "Years in business",
+     "kind": "int",
+     "value": "14",
+     "conf": 0.7803,
+     "unsure": false,
+     "box": [
+      208,
+      311,
+      528,
+      351
+     ]
+    },
+    {
+     "field": "number_of_employees",
+     "label": "Employees",
+     "kind": "int",
+     "value": "12",
+     "conf": 0.9998,
+     "unsure": false,
+     "box": [
+      214,
+      204,
+      1153,
+      276
+     ]
+    },
+    {
+     "field": "annual_revenue",
+     "label": "Annual revenue",
+     "kind": "money",
+     "value": "1305000",
+     "conf": 0.9525,
+     "unsure": false,
+     "box": [
+      214,
+      204,
+      1153,
+      276
+     ]
+    },
+    {
+     "field": "requested_effective_date",
+     "label": "Requested start",
+     "kind": "date",
+     "value": "2027-01-17",
+     "conf": 0.9969,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "requested_coverages",
+     "label": "Coverages requested",
+     "kind": "set",
+     "value": "general liability",
+     "conf": 0.9977,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "prior_carrier",
+     "label": "Prior carrier",
+     "kind": "text",
+     "value": "Granite Hollow Casualty",
+     "conf": 0.9748,
+     "unsure": false,
+     "box": [
+      211,
+      257,
+      1153,
+      330
+     ]
+    },
+    {
+     "field": "prior_losses",
+     "label": "Losses in last 5 years",
+     "kind": "yesno",
+     "value": "yes",
+     "conf": 0.9228,
+     "unsure": false,
+     "box": [
+      211,
+      257,
+      1153,
+      330
+     ]
+    },
+    {
+     "field": "contact_name",
+     "label": "Contact",
+     "kind": "text",
+     "value": "Derek Sutter",
+     "conf": 0.9998,
+     "unsure": false,
+     "box": [
+      208,
+      311,
+      528,
+      351
+     ]
+    },
+    {
+     "field": "contact_phone",
+     "label": "Contact phone",
+     "kind": "phone",
+     "value": "(615) 555-0146",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      208,
+      311,
+      528,
+      351
+     ]
+    }
+   ],
+   "warnings": [],
+   "title": "Ember & Oak Cabinetry"
+  },
+  {
+   "id": "appl33-digital",
+   "doc_type": "application",
+   "type_label": "New-business application",
+   "quality": "digital",
+   "image": "pages/appl33-digital.png",
+   "reader": "pdf",
+   "seconds": 0.7,
+   "fields": [
+    {
+     "field": "applicant_name",
+     "label": "Applicant",
+     "kind": "text",
+     "value": "Peppergrass Catering",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      65,
+      90,
+      870,
+      110
+     ]
+    },
+    {
+     "field": "business_type",
+     "label": "Business type",
+     "kind": "text",
+     "value": "event catering",
+     "conf": 0.6979,
+     "unsure": false,
+     "box": [
+      65,
+      90,
+      870,
+      110
+     ]
+    },
+    {
+     "field": "mailing_address",
+     "label": "Mailing address",
+     "kind": "address",
+     "value": "2235 Old Mill Rd, Oakmont Falls, TN 37995",
+     "conf": 0.892,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "years_in_business",
+     "label": "Years in business",
+     "kind": "int",
+     "value": "12",
+     "conf": 0.9454,
+     "unsure": false,
+     "box": [
+      65,
+      111,
+      870,
+      131
+     ]
+    },
+    {
+     "field": "number_of_employees",
+     "label": "Employees",
+     "kind": "int",
+     "value": "40",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      65,
+      111,
+      870,
+      131
+     ]
+    },
+    {
+     "field": "annual_revenue",
+     "label": "Annual revenue",
+     "kind": "money",
+     "value": "120000",
+     "conf": 0.9934,
+     "unsure": false,
+     "box": [
+      65,
+      111,
+      870,
+      131
+     ]
+    },
+    {
+     "field": "requested_effective_date",
+     "label": "Requested start",
+     "kind": "date",
+     "value": "2027-01-12",
+     "conf": 0.995,
+     "unsure": false,
+     "box": [
+      65,
+      90,
+      870,
+      110
+     ]
+    },
+    {
+     "field": "requested_coverages",
+     "label": "Coverages requested",
+     "kind": "set",
+     "value": "general liability",
+     "conf": 0.9991,
+     "unsure": false,
+     "box": [
+      65,
+      90,
+      870,
+      110
+     ]
+    },
+    {
+     "field": "prior_carrier",
+     "label": "Prior carrier",
+     "kind": "text",
+     "value": "none",
+     "conf": 0.9993,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "prior_losses",
+     "label": "Losses in last 5 years",
+     "kind": "yesno",
+     "value": "no",
+     "conf": 0.9995,
+     "unsure": false,
+     "box": [
+      65,
+      161,
+      488,
+      181
+     ]
+    },
+    {
+     "field": "contact_name",
+     "label": "Contact",
+     "kind": "text",
+     "value": "Jorge Nolan",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      65,
+      191,
+      328,
+      210
+     ]
+    },
+    {
+     "field": "contact_phone",
+     "label": "Contact phone",
+     "kind": "phone",
+     "value": "(423) 555-0131",
+     "conf": 0.9998,
+     "unsure": false,
+     "box": [
+      65,
+      191,
+      328,
+      210
+     ]
+    }
+   ],
+   "warnings": [],
+   "title": "Peppergrass Catering"
+  },
+  {
+   "id": "appl34-scan",
+   "doc_type": "application",
+   "type_label": "New-business application",
+   "quality": "scan",
+   "image": "docs/appl34-scan.jpg",
+   "reader": "vision",
+   "seconds": 3.4,
+   "fields": [
+    {
+     "field": "applicant_name",
+     "label": "Applicant",
+     "kind": "text",
+     "value": "Cinder Lane Welding",
+     "conf": 0.9997,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "business_type",
+     "label": "Business type",
+     "kind": "text",
+     "value": "Mobile welding contractor",
+     "conf": 0.4128,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "mailing_address",
+     "label": "Mailing address",
+     "kind": "address",
+     "value": "5543 Cedar Hollow Ln, Cedar Bend, TN 37998",
+     "conf": 0.9754,
+     "unsure": false,
+     "box": [
+      96,
+      172,
+      589,
+      205
+     ]
+    },
+    {
+     "field": "years_in_business",
+     "label": "Years in business",
+     "kind": "int",
+     "value": "22",
+     "conf": 0.956,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "number_of_employees",
+     "label": "Employees",
+     "kind": "int",
+     "value": "12",
+     "conf": 1.0,
+     "unsure": false,
+     "box": [
+      833,
+      241,
+      1041,
+      281
+     ]
+    },
+    {
+     "field": "annual_revenue",
+     "label": "Annual revenue",
+     "kind": "money",
+     "value": "3965000",
+     "conf": 0.9885,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "requested_effective_date",
+     "label": "Requested start",
+     "kind": "date",
+     "value": "2026-12-12",
+     "conf": 0.9994,
+     "unsure": false,
+     "box": [
+      96,
+      142,
+      1202,
+      190
+     ]
+    },
+    {
+     "field": "requested_coverages",
+     "label": "Coverages requested",
+     "kind": "set",
+     "value": "general liability; workers compensation",
+     "conf": 0.9199,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "prior_carrier",
+     "label": "Prior carrier",
+     "kind": "text",
+     "value": "Pennywhistle Mutual Insurance",
+     "conf": 0.9997,
+     "unsure": false,
+     "box": [
+      97,
+      211,
+      802,
+      251
+     ]
+    },
+    {
+     "field": "prior_losses",
+     "label": "Losses in last 5 years",
+     "kind": "yesno",
+     "value": "no",
+     "conf": 0.9993,
+     "unsure": false,
+     "box": [
+      97,
+      211,
+      802,
+      251
+     ]
+    },
+    {
+     "field": "contact_name",
+     "label": "Contact",
+     "kind": "text",
+     "value": "Omar Jessup",
+     "conf": 0.9995,
+     "unsure": false,
+     "box": [
+      96,
+      252,
+      468,
+      285
+     ]
+    },
+    {
+     "field": "contact_phone",
+     "label": "Contact phone",
+     "kind": "phone",
+     "value": "(423) 555-0160",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      96,
+      252,
+      468,
+      285
+     ]
+    }
+   ],
+   "warnings": [],
+   "title": "Cinder Lane Welding"
+  },
+  {
+   "id": "appl35-photo",
+   "doc_type": "application",
+   "type_label": "New-business application",
+   "quality": "photo",
+   "image": "docs/appl35-photo.jpg",
+   "reader": "vision",
+   "seconds": 3.1,
+   "fields": [
+    {
+     "field": "applicant_name",
+     "label": "Applicant",
+     "kind": "text",
+     "value": "Hollowell Tax & Bookkeeping",
+     "conf": 0.9997,
+     "unsure": false,
+     "box": [
+      173,
+      199,
+      1085,
+      256
+     ]
+    },
+    {
+     "field": "business_type",
+     "label": "Business type",
+     "kind": "text",
+     "value": "Tax preparation office",
+     "conf": 0.7433,
+     "unsure": false,
+     "box": [
+      173,
+      199,
+      1085,
+      256
+     ]
+    },
+    {
+     "field": "mailing_address",
+     "label": "Mailing address",
+     "kind": "address",
+     "value": "2791 Sinking Creek Rd, Harlow Springs, TN 37999",
+     "conf": 0.996,
+     "unsure": false,
+     "box": [
+      174,
+      248,
+      515,
+      283
+     ]
+    },
+    {
+     "field": "years_in_business",
+     "label": "Years in business",
+     "kind": "int",
+     "value": "4",
+     "conf": 0.969,
+     "unsure": false,
+     "box": [
+      174,
+      316,
+      487,
+      349
+     ]
+    },
+    {
+     "field": "number_of_employees",
+     "label": "Employees",
+     "kind": "int",
+     "value": "6",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      452,
+      372,
+      647,
+      401
+     ]
+    },
+    {
+     "field": "annual_revenue",
+     "label": "Annual revenue",
+     "kind": "money",
+     "value": "2780000",
+     "conf": 0.9777,
+     "unsure": false,
+     "box": [
+      173,
+      223,
+      1087,
+      279
+     ]
+    },
+    {
+     "field": "requested_effective_date",
+     "label": "Requested start",
+     "kind": "date",
+     "value": "2026-11-24",
+     "conf": 0.9978,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "requested_coverages",
+     "label": "Coverages requested",
+     "kind": "set",
+     "value": "general liability",
+     "conf": 0.9979,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "prior_carrier",
+     "label": "Prior carrier",
+     "kind": "text",
+     "value": "Granite Hollow Casualty",
+     "conf": 0.9773,
+     "unsure": false,
+     "box": [
+      174,
+      282,
+      712,
+      322
+     ]
+    },
+    {
+     "field": "prior_losses",
+     "label": "Losses in last 5 years",
+     "kind": "yesno",
+     "value": "no",
+     "conf": 0.9997,
+     "unsure": false,
+     "box": [
+      174,
+      282,
+      712,
+      322
+     ]
+    },
+    {
+     "field": "contact_name",
+     "label": "Contact",
+     "kind": "text",
+     "value": "Priya Castillo",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      174,
+      316,
+      487,
+      349
+     ]
+    },
+    {
+     "field": "contact_phone",
+     "label": "Contact phone",
+     "kind": "phone",
+     "value": "(615) 555-0174",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      174,
+      316,
+      487,
+      349
+     ]
+    }
+   ],
+   "warnings": [],
+   "title": "Hollowell Tax & Bookkeeping"
+  },
+  {
+   "id": "appl36-digital",
+   "doc_type": "application",
+   "type_label": "New-business application",
+   "quality": "digital",
+   "image": "pages/appl36-digital.png",
+   "reader": "pdf",
+   "seconds": 0.7,
+   "fields": [
+    {
+     "field": "applicant_name",
+     "label": "Applicant",
+     "kind": "text",
+     "value": "Ember & Oak Cabinetry",
+     "conf": 0.9985,
+     "unsure": false,
+     "box": [
+      65,
+      90,
+      870,
+      110
+     ]
+    },
+    {
+     "field": "business_type",
+     "label": "Business type",
+     "kind": "text",
+     "value": "cabinet maker",
+     "conf": 0.5348,
+     "unsure": false,
+     "box": [
+      65,
+      90,
+      870,
+      110
+     ]
+    },
+    {
+     "field": "mailing_address",
+     "label": "Mailing address",
+     "kind": "address",
+     "value": "2809 Maple Ridge Dr, Millbrook, TN 37996",
+     "conf": 0.9987,
+     "unsure": false,
+     "box": [
+      65,
+      132,
+      487,
+      152
+     ]
+    },
+    {
+     "field": "years_in_business",
+     "label": "Years in business",
+     "kind": "int",
+     "value": "14",
+     "conf": 0.8818,
+     "unsure": false,
+     "box": [
+      65,
+      191,
+      322,
+      210
+     ]
+    },
+    {
+     "field": "number_of_employees",
+     "label": "Employees",
+     "kind": "int",
+     "value": "8",
+     "conf": 0.9997,
+     "unsure": false,
+     "box": [
+      65,
+      132,
+      487,
+      152
+     ]
+    },
+    {
+     "field": "annual_revenue",
+     "label": "Annual revenue",
+     "kind": "money",
+     "value": "520000",
+     "conf": 0.999,
+     "unsure": false,
+     "box": [
+      65,
+      111,
+      870,
+      131
+     ]
+    },
+    {
+     "field": "requested_effective_date",
+     "label": "Requested start",
+     "kind": "date",
+     "value": "2026-12-12",
+     "conf": 0.9982,
+     "unsure": false,
+     "box": [
+      65,
+      111,
+      870,
+      131
+     ]
+    },
+    {
+     "field": "requested_coverages",
+     "label": "Coverages requested",
+     "kind": "set",
+     "value": "general liability; commercial auto; commercial property; umbrella",
+     "conf": 0.9446,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "prior_carrier",
+     "label": "Prior carrier",
+     "kind": "text",
+     "value": "none",
+     "conf": 0.999,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "prior_losses",
+     "label": "Losses in last 5 years",
+     "kind": "yesno",
+     "value": "no",
+     "conf": 0.9997,
+     "unsure": false,
+     "box": [
+      65,
+      161,
+      488,
+      181
+     ]
+    },
+    {
+     "field": "contact_name",
+     "label": "Contact",
+     "kind": "text",
+     "value": "Dana Alder",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      65,
+      191,
+      322,
+      210
+     ]
+    },
+    {
+     "field": "contact_phone",
+     "label": "Contact phone",
+     "kind": "phone",
+     "value": "(615) 555-0140",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      65,
+      191,
+      322,
+      210
+     ]
+    }
+   ],
+   "warnings": [],
+   "title": "Ember & Oak Cabinetry"
+  },
+  {
+   "id": "appl37-scan",
+   "doc_type": "application",
+   "type_label": "New-business application",
+   "quality": "scan",
+   "image": "docs/appl37-scan.jpg",
+   "reader": "vision",
+   "seconds": 3.3,
+   "fields": [
+    {
+     "field": "applicant_name",
+     "label": "Applicant",
+     "kind": "text",
+     "value": "Little Pigeon Fitness",
+     "conf": 0.9984,
+     "unsure": false,
+     "box": [
+      97,
+      112,
+      1203,
+      163
+     ]
+    },
+    {
+     "field": "business_type",
+     "label": "Business type",
+     "kind": "text",
+     "value": "Fitness studio",
+     "conf": 0.7511,
+     "unsure": false,
+     "box": [
+      97,
+      112,
+      1203,
+      163
+     ]
+    },
+    {
+     "field": "mailing_address",
+     "label": "Mailing address",
+     "kind": "address",
+     "value": "8918 Old Mill Rd, Harlow Springs, TN 37999",
+     "conf": 0.9981,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "years_in_business",
+     "label": "Years in business",
+     "kind": "int",
+     "value": "2",
+     "conf": 0.881,
+     "unsure": false,
+     "box": [
+      754,
+      443,
+      1056,
+      502
+     ]
+    },
+    {
+     "field": "number_of_employees",
+     "label": "Employees",
+     "kind": "int",
+     "value": "2",
+     "conf": 0.9998,
+     "unsure": false,
+     "box": [
+      754,
+      443,
+      1056,
+      502
+     ]
+    },
+    {
+     "field": "annual_revenue",
+     "label": "Annual revenue",
+     "kind": "money",
+     "value": "1000000",
+     "conf": 0.9978,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "requested_effective_date",
+     "label": "Requested start",
+     "kind": "date",
+     "value": "2027-01-17",
+     "conf": 0.9997,
+     "unsure": false,
+     "box": [
+      97,
+      112,
+      1203,
+      163
+     ]
+    },
+    {
+     "field": "requested_coverages",
+     "label": "Coverages requested",
+     "kind": "set",
+     "value": "general liability",
+     "conf": 0.9992,
+     "unsure": false,
+     "box": [
+      97,
+      112,
+      1203,
+      163
+     ]
+    },
+    {
+     "field": "prior_carrier",
+     "label": "Prior carrier",
+     "kind": "text",
+     "value": "Stonecrop Mutual Insurance",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      98,
+      210,
+      777,
+      251
+     ]
+    },
+    {
+     "field": "prior_losses",
+     "label": "Losses in last 5 years",
+     "kind": "yesno",
+     "value": "no",
+     "conf": 0.9996,
+     "unsure": false,
+     "box": [
+      98,
+      210,
+      777,
+      251
+     ]
+    },
+    {
+     "field": "contact_name",
+     "label": "Contact",
+     "kind": "text",
+     "value": "Jorge Nolan",
+     "conf": 1.0,
+     "unsure": false,
+     "box": [
+      97,
+      250,
+      460,
+      285
+     ]
+    },
+    {
+     "field": "contact_phone",
+     "label": "Contact phone",
+     "kind": "phone",
+     "value": "(423) 555-0140",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      97,
+      250,
+      460,
+      285
+     ]
+    }
+   ],
+   "warnings": [],
+   "title": "Little Pigeon Fitness"
+  },
+  {
+   "id": "appl38-photo",
+   "doc_type": "application",
+   "type_label": "New-business application",
+   "quality": "photo",
+   "image": "docs/appl38-photo.jpg",
+   "reader": "vision",
+   "seconds": 3.3,
+   "fields": [
+    {
+     "field": "applicant_name",
+     "label": "Applicant",
+     "kind": "text",
+     "value": "Rook Hill Law Office",
+     "conf": 0.9994,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "business_type",
+     "label": "Business type",
+     "kind": "text",
+     "value": "Law office",
+     "conf": 0.6715,
+     "unsure": false,
+     "box": [
+      232,
+      182,
+      1157,
+      251
+     ]
+    },
+    {
+     "field": "mailing_address",
+     "label": "Mailing address",
+     "kind": "address",
+     "value": "119 Lakeview Ct, Millbrook, TN 37996",
+     "conf": 0.9769,
+     "unsure": false,
+     "box": [
+      230,
+      232,
+      492,
+      266
+     ]
+    },
+    {
+     "field": "years_in_business",
+     "label": "Years in business",
+     "kind": "int",
+     "value": "29",
+     "conf": 0.7564,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "number_of_employees",
+     "label": "Employees",
+     "kind": "int",
+     "value": "1",
+     "conf": 0.9998,
+     "unsure": false,
+     "box": [
+      508,
+      361,
+      625,
+      390
+     ]
+    },
+    {
+     "field": "annual_revenue",
+     "label": "Annual revenue",
+     "kind": "money",
+     "value": "1230000",
+     "conf": 0.9634,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "requested_effective_date",
+     "label": "Requested start",
+     "kind": "date",
+     "value": "2027-01-06",
+     "conf": 0.9711,
+     "unsure": false,
+     "box": [
+      232,
+      182,
+      1157,
+      251
+     ]
+    },
+    {
+     "field": "requested_coverages",
+     "label": "Coverages requested",
+     "kind": "set",
+     "value": "general liability; workers compensation; umbrella",
+     "conf": 0.6515,
+     "unsure": false,
+     "box": [
+      232,
+      182,
+      1157,
+      251
+     ]
+    },
+    {
+     "field": "prior_carrier",
+     "label": "Prior carrier",
+     "kind": "text",
+     "value": "Granite Hollow Casualty",
+     "conf": 0.9814,
+     "unsure": false,
+     "box": [
+      231,
+      265,
+      774,
+      314
+     ]
+    },
+    {
+     "field": "prior_losses",
+     "label": "Losses in last 5 years",
+     "kind": "yesno",
+     "value": "no",
+     "conf": 0.9997,
+     "unsure": false,
+     "box": [
+      231,
+      265,
+      774,
+      314
+     ]
+    },
+    {
+     "field": "contact_name",
+     "label": "Contact",
+     "kind": "text",
+     "value": "Dana Alder",
+     "conf": 1.0,
+     "unsure": false,
+     "box": [
+      230,
+      300,
+      532,
+      338
+     ]
+    },
+    {
+     "field": "contact_phone",
+     "label": "Contact phone",
+     "kind": "phone",
+     "value": "(615) 555-0130",
+     "conf": 1.0,
+     "unsure": false,
+     "box": [
+      230,
+      300,
+      532,
+      338
+     ]
+    }
+   ],
+   "warnings": [],
+   "title": "Rook Hill Law Office"
+  },
+  {
+   "id": "appl39-digital",
+   "doc_type": "application",
+   "type_label": "New-business application",
+   "quality": "digital",
+   "image": "pages/appl39-digital.png",
+   "reader": "pdf",
+   "seconds": 0.7,
+   "fields": [
+    {
+     "field": "applicant_name",
+     "label": "Applicant",
+     "kind": "text",
+     "value": "Sweetgum Bakery",
+     "conf": 0.9996,
+     "unsure": false,
+     "box": [
+      65,
+      90,
+      870,
+      110
+     ]
+    },
+    {
+     "field": "business_type",
+     "label": "Business type",
+     "kind": "text",
+     "value": "Retail bakery",
+     "conf": 0.7847,
+     "unsure": false,
+     "box": [
+      65,
+      90,
+      870,
+      110
+     ]
+    },
+    {
+     "field": "mailing_address",
+     "label": "Mailing address",
+     "kind": "address",
+     "value": "1350 Old Mill Rd, Millbrook, TN 37996",
+     "conf": 0.998,
+     "unsure": false,
+     "box": [
+      65,
+      132,
+      366,
+      152
+     ]
+    },
+    {
+     "field": "years_in_business",
+     "label": "Years in business",
+     "kind": "int",
+     "value": "13",
+     "conf": 0.9642,
+     "unsure": false,
+     "box": [
+      65,
+      191,
+      311,
+      210
+     ]
+    },
+    {
+     "field": "number_of_employees",
+     "label": "Employees",
+     "kind": "int",
+     "value": "40",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      65,
+      111,
+      870,
+      131
+     ]
+    },
+    {
+     "field": "annual_revenue",
+     "label": "Annual revenue",
+     "kind": "money",
+     "value": "2125000",
+     "conf": 0.9332,
+     "unsure": false,
+     "box": [
+      65,
+      111,
+      870,
+      131
+     ]
+    },
+    {
+     "field": "requested_effective_date",
+     "label": "Requested start",
+     "kind": "date",
+     "value": "2027-01-22",
+     "conf": 0.9986,
+     "unsure": false,
+     "box": [
+      65,
+      111,
+      870,
+      131
+     ]
+    },
+    {
+     "field": "requested_coverages",
+     "label": "Coverages requested",
+     "kind": "set",
+     "value": "general liability; commercial auto; workers compensation",
+     "conf": 0.9891,
+     "unsure": false,
+     "box": [
+      65,
+      90,
+      870,
+      110
+     ]
+    },
+    {
+     "field": "prior_carrier",
+     "label": "Prior carrier",
+     "kind": "text",
+     "value": "Granite Hollow Casualty",
+     "conf": 0.9792,
+     "unsure": false,
+     "box": [
+      65,
+      161,
+      534,
+      181
+     ]
+    },
+    {
+     "field": "prior_losses",
+     "label": "Losses in last 5 years",
+     "kind": "yesno",
+     "value": "no",
+     "conf": 0.9995,
+     "unsure": false,
+     "box": [
+      65,
+      161,
+      534,
+      181
+     ]
+    },
+    {
+     "field": "contact_name",
+     "label": "Contact",
+     "kind": "text",
+     "value": "Beth Kerr",
+     "conf": 0.9996,
+     "unsure": false,
+     "box": [
+      65,
+      191,
+      311,
+      210
+     ]
+    },
+    {
+     "field": "contact_phone",
+     "label": "Contact phone",
+     "kind": "phone",
+     "value": "(865) 555-0133",
+     "conf": 0.9998,
+     "unsure": false,
+     "box": [
+      65,
+      191,
+      311,
+      210
+     ]
+    }
+   ],
+   "warnings": [],
+   "title": "Sweetgum Bakery"
+  },
+  {
+   "id": "cert01-scan",
+   "doc_type": "certificate",
+   "type_label": "Certificate of insurance",
+   "quality": "scan",
+   "image": "docs/cert01-scan.jpg",
+   "reader": "vision",
+   "seconds": 5.3,
+   "fields": [
+    {
+     "field": "insured",
+     "label": "Insured",
+     "kind": "text",
+     "value": "Kettlebottom Paving",
+     "conf": 0.9991,
+     "unsure": false,
+     "box": [
+      630,
+      171,
+      814,
+      198
+     ]
+    },
+    {
+     "field": "certificate_holder",
+     "label": "Certificate holder",
+     "kind": "text",
+     "value": "Brightkettle Coffee Co.",
+     "conf": 0.9966,
+     "unsure": false,
+     "box": [
+      90,
+      727,
+      292,
+      758
+     ]
+    },
+    {
+     "field": "producer",
+     "label": "Producer (issuing agency)",
+     "kind": "text",
+     "value": "Marlow & Finch Insurance Agency",
+     "conf": 1.0,
+     "unsure": false,
+     "box": [
+      75,
+      180,
+      381,
+      213
+     ]
+    },
+    {
+     "field": "gl_carrier",
+     "label": "GL carrier",
+     "kind": "text",
+     "value": "Stonecrop Mutual Insurance",
+     "conf": 0.9997,
+     "unsure": false,
+     "box": [
+      299,
+      352,
+      501,
+      380
+     ]
+    },
+    {
+     "field": "gl_policy_number",
+     "label": "GL policy number",
+     "kind": "code",
+     "value": "SMI-BOP-5632122",
+     "conf": 0.9992,
+     "unsure": false,
+     "box": [
+      570,
+      346,
+      709,
+      372
+     ]
+    },
+    {
+     "field": "gl_effective_date",
+     "label": "GL effective",
+     "kind": "date",
+     "value": "2026-09-12",
+     "conf": 0.966,
+     "unsure": false,
+     "box": [
+      744,
+      343,
+      833,
+      369
+     ]
+    },
+    {
+     "field": "gl_expiration_date",
+     "label": "GL expires",
+     "kind": "date",
+     "value": "2027-09-12",
+     "conf": 0.9998,
+     "unsure": false,
+     "box": [
+      875,
+      339,
+      962,
+      365
+     ]
+    },
+    {
+     "field": "gl_each_occurrence",
+     "label": "GL each occurrence",
+     "kind": "money",
+     "value": "300000",
+     "conf": 0.9992,
+     "unsure": false,
+     "box": [
+      84,
+      451,
+      644,
+      490
+     ]
+    },
+    {
+     "field": "gl_aggregate",
+     "label": "GL aggregate",
+     "kind": "money",
+     "value": "600000",
+     "conf": 1.0,
+     "unsure": false,
+     "box": [
+      84,
+      451,
+      644,
+      490
+     ]
+    },
+    {
+     "field": "auto_carrier",
+     "label": "Auto carrier",
+     "kind": "text",
+     "value": "Ironbridge Casualty Company",
+     "conf": 0.9994,
+     "unsure": false,
+     "box": [
+      298,
+      387,
+      513,
+      417
+     ]
+    },
+    {
+     "field": "auto_policy_number",
+     "label": "Auto policy number",
+     "kind": "code",
+     "value": "IBC-GL-3307924",
+     "conf": 0.998,
+     "unsure": false,
+     "box": [
+      568,
+      381,
+      696,
+      408
+     ]
+    },
+    {
+     "field": "auto_expiration_date",
+     "label": "Auto expires",
+     "kind": "date",
+     "value": "2027-10-27",
+     "conf": 0.9013,
+     "unsure": false,
+     "box": [
+      877,
+      374,
+      962,
+      400
+     ]
+    },
+    {
+     "field": "auto_combined_single_limit",
+     "label": "Auto combined single limit",
+     "kind": "money",
+     "value": "300000",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      84,
+      451,
+      644,
+      490
+     ]
+    },
+    {
+     "field": "additional_insured",
+     "label": "Additional insured",
+     "kind": "yesno",
+     "value": "yes",
+     "conf": 0.9998,
+     "unsure": false,
+     "box": [
+      84,
+      559,
+      315,
+      584
+     ]
+    }
+   ],
+   "warnings": [
+    {
+     "check": "low_limit",
+     "message": "GL each occurrence $300,000 is below the required $1,000,000",
+     "fields": [
+      "gl_each_occurrence"
+     ]
+    },
+    {
+     "check": "low_limit",
+     "message": "GL aggregate $600,000 is below the required $2,000,000",
+     "fields": [
+      "gl_aggregate"
+     ]
+    },
+    {
+     "check": "low_limit",
+     "message": "Auto combined single limit $300,000 is below the required $1,000,000",
+     "fields": [
+      "auto_combined_single_limit"
+     ]
+    }
+   ],
+   "title": "Kettlebottom Paving"
+  },
+  {
+   "id": "cert02-photo",
+   "doc_type": "certificate",
+   "type_label": "Certificate of insurance",
+   "quality": "photo",
+   "image": "docs/cert02-photo.jpg",
+   "reader": "vision",
+   "seconds": 4.3,
+   "fields": [
+    {
+     "field": "insured",
+     "label": "Insured",
+     "kind": "text",
+     "value": "Ladderback Painting Co.",
+     "conf": 0.9982,
+     "unsure": false,
+     "box": [
+      700,
+      215,
+      878,
+      248
+     ]
+    },
+    {
+     "field": "certificate_holder",
+     "label": "Certificate holder",
+     "kind": "text",
+     "value": "Millrace Electric Inc.",
+     "conf": 0.9996,
+     "unsure": false,
+     "box": [
+      230,
+      588,
+      383,
+      618
+     ]
+    },
+    {
+     "field": "producer",
+     "label": "Producer (issuing agency)",
+     "kind": "text",
+     "value": "Ninebark Risk Advisors",
+     "conf": 0.9998,
+     "unsure": false,
+     "box": [
+      252,
+      189,
+      427,
+      223
+     ]
+    },
+    {
+     "field": "gl_carrier",
+     "label": "GL carrier",
+     "kind": "text",
+     "value": "Granite Hollow Casualty",
+     "conf": 0.9993,
+     "unsure": false,
+     "box": [
+      424,
+      339,
+      569,
+      372
+     ]
+    },
+    {
+     "field": "gl_policy_number",
+     "label": "GL policy number",
+     "kind": "code",
+     "value": "GHC 538 88 5393",
+     "conf": 0.9846,
+     "unsure": false,
+     "box": [
+      646,
+      352,
+      755,
+      380
+     ]
+    },
+    {
+     "field": "gl_effective_date",
+     "label": "GL effective",
+     "kind": "date",
+     "value": "2025-12-19",
+     "conf": 0.9991,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "gl_expiration_date",
+     "label": "GL expires",
+     "kind": "date",
+     "value": "2026-12-19",
+     "conf": 0.8919,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "gl_each_occurrence",
+     "label": "GL each occurrence",
+     "kind": "money",
+     "value": "2000000",
+     "conf": 0.989,
+     "unsure": false,
+     "box": [
+      243,
+      387,
+      725,
+      435
+     ]
+    },
+    {
+     "field": "gl_aggregate",
+     "label": "GL aggregate",
+     "kind": "money",
+     "value": "4000000",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      243,
+      387,
+      725,
+      435
+     ]
+    },
+    {
+     "field": "auto_carrier",
+     "label": "Auto carrier",
+     "kind": "text",
+     "value": "Ironbridge Casualty Company",
+     "conf": 0.9989,
+     "unsure": false,
+     "box": [
+      423,
+      370,
+      599,
+      403
+     ]
+    },
+    {
+     "field": "auto_policy_number",
+     "label": "Auto policy number",
+     "kind": "code",
+     "value": "IBC-GL-3633875",
+     "conf": 0.9987,
+     "unsure": false,
+     "box": [
+      645,
+      381,
+      748,
+      407
+     ]
+    },
+    {
+     "field": "auto_expiration_date",
+     "label": "Auto expires",
+     "kind": "date",
+     "value": "2026-10-20",
+     "conf": 0.9761,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "auto_combined_single_limit",
+     "label": "Auto combined single limit",
+     "kind": "money",
+     "value": "300000",
+     "conf": 0.9998,
+     "unsure": false,
+     "box": [
+      242,
+      412,
+      568,
+      452
+     ]
+    },
+    {
+     "field": "additional_insured",
+     "label": "Additional insured",
+     "kind": "yesno",
+     "value": "yes",
+     "conf": 0.9997,
+     "unsure": false,
+     "box": [
+      237,
+      445,
+      431,
+      476
+     ]
+    }
+   ],
+   "warnings": [
+    {
+     "check": "expiring_soon",
+     "message": "General liability expires 2026-12-19 (in 18 days)",
+     "fields": [
+      "gl_expiration_date"
+     ]
+    },
+    {
+     "check": "expired",
+     "message": "Auto expired 2026-10-20 (42 days ago)",
+     "fields": [
+      "auto_expiration_date"
+     ]
+    },
+    {
+     "check": "low_limit",
+     "message": "Auto combined single limit $300,000 is below the required $1,000,000",
+     "fields": [
+      "auto_combined_single_limit"
+     ]
+    }
+   ],
+   "title": "Ladderback Painting Co."
+  },
+  {
+   "id": "cert03-digital",
+   "doc_type": "certificate",
+   "type_label": "Certificate of insurance",
+   "quality": "digital",
+   "image": "pages/cert03-digital.png",
+   "reader": "pdf",
+   "seconds": 0.9,
+   "fields": [
+    {
+     "field": "insured",
+     "label": "Insured",
+     "kind": "text",
+     "value": "Quarrystone Masonry",
+     "conf": 0.999,
+     "unsure": false,
+     "box": [
+      476,
+      127,
+      616,
+      147
+     ]
+    },
+    {
+     "field": "certificate_holder",
+     "label": "Certificate holder",
+     "kind": "text",
+     "value": "Foxglove Veterinary Clinic",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      69,
+      525,
+      238,
+      545
+     ]
+    },
+    {
+     "field": "producer",
+     "label": "Producer (issuing agency)",
+     "kind": "text",
+     "value": "Marlow & Finch Insurance Agency",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      69,
+      127,
+      289,
+      147
+     ]
+    },
+    {
+     "field": "gl_carrier",
+     "label": "GL carrier",
+     "kind": "text",
+     "value": "Ironbridge Casualty Company",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      230,
+      255,
+      381,
+      271
+     ]
+    },
+    {
+     "field": "gl_policy_number",
+     "label": "GL policy number",
+     "kind": "code",
+     "value": "IBC-GL-4862057",
+     "conf": 0.9997,
+     "unsure": false,
+     "box": [
+      429,
+      255,
+      515,
+      271
+     ]
+    },
+    {
+     "field": "gl_effective_date",
+     "label": "GL effective",
+     "kind": "date",
+     "value": "2026-03-13",
+     "conf": 0.9993,
+     "unsure": false,
+     "box": [
+      559,
+      255,
+      626,
+      271
+     ]
+    },
+    {
+     "field": "gl_expiration_date",
+     "label": "GL expires",
+     "kind": "date",
+     "value": "2027-03-13",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      654,
+      255,
+      721,
+      271
+     ]
+    },
+    {
+     "field": "gl_each_occurrence",
+     "label": "GL each occurrence",
+     "kind": "money",
+     "value": "1000000",
+     "conf": 0.9939,
+     "unsure": false,
+     "box": [
+      72,
+      330,
+      496,
+      347
+     ]
+    },
+    {
+     "field": "gl_aggregate",
+     "label": "GL aggregate",
+     "kind": "money",
+     "value": "2000000",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      72,
+      330,
+      496,
+      347
+     ]
+    },
+    {
+     "field": "auto_carrier",
+     "label": "Auto carrier",
+     "kind": "text",
+     "value": "Pennywhistle Mutual Insurance",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      230,
+      281,
+      388,
+      297
+     ]
+    },
+    {
+     "field": "auto_policy_number",
+     "label": "Auto policy number",
+     "kind": "code",
+     "value": "PMI-A-9868282",
+     "conf": 0.8915,
+     "unsure": false,
+     "box": [
+      429,
+      281,
+      509,
+      297
+     ]
+    },
+    {
+     "field": "auto_expiration_date",
+     "label": "Auto expires",
+     "kind": "date",
+     "value": "2027-03-13",
+     "conf": 0.9995,
+     "unsure": false,
+     "box": [
+      654,
+      255,
+      721,
+      271
+     ]
+    },
+    {
+     "field": "auto_combined_single_limit",
+     "label": "Auto combined single limit",
+     "kind": "money",
+     "value": "1000000",
+     "conf": 1.0,
+     "unsure": false,
+     "box": [
+      72,
+      330,
+      496,
+      347
+     ]
+    },
+    {
+     "field": "additional_insured",
+     "label": "Additional insured",
+     "kind": "yesno",
+     "value": "yes",
+     "conf": 0.9997,
+     "unsure": false,
+     "box": [
+      69,
+      404,
+      234,
+      418
+     ]
+    }
+   ],
+   "warnings": [],
+   "title": "Quarrystone Masonry"
+  },
+  {
+   "id": "cert04-scan",
+   "doc_type": "certificate",
+   "type_label": "Certificate of insurance",
+   "quality": "scan",
+   "image": "docs/cert04-scan.jpg",
+   "reader": "vision",
+   "seconds": 4.4,
+   "fields": [
+    {
+     "field": "insured",
+     "label": "Insured",
+     "kind": "text",
+     "value": "Fernbrook Landscaping",
+     "conf": 0.9986,
+     "unsure": false,
+     "box": [
+      651,
+      173,
+      866,
+      203
+     ]
+    },
+    {
+     "field": "certificate_holder",
+     "label": "Certificate holder",
+     "kind": "text",
+     "value": "Oakmont Falls Diner",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      94,
+      648,
+      280,
+      675
+     ]
+    },
+    {
+     "field": "producer",
+     "label": "Producer (issuing agency)",
+     "kind": "text",
+     "value": "Larkspur & Vey Agency",
+     "conf": 0.9997,
+     "unsure": false,
+     "box": [
+      97,
+      168,
+      310,
+      199
+     ]
+    },
+    {
+     "field": "gl_carrier",
+     "label": "GL carrier",
+     "kind": "text",
+     "value": "Stonecrop Mutual Insurance",
+     "conf": 0.9989,
+     "unsure": false,
+     "box": [
+      315,
+      344,
+      517,
+      372
+     ]
+    },
+    {
+     "field": "gl_policy_number",
+     "label": "GL policy number",
+     "kind": "code",
+     "value": "SMI-BOP-1672326",
+     "conf": 0.9988,
+     "unsure": false,
+     "box": [
+      586,
+      347,
+      725,
+      372
+     ]
+    },
+    {
+     "field": "gl_effective_date",
+     "label": "GL effective",
+     "kind": "date",
+     "value": "2026-03-04",
+     "conf": 0.9881,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "gl_expiration_date",
+     "label": "GL expires",
+     "kind": "date",
+     "value": "2027-03-04",
+     "conf": 0.9994,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "gl_each_occurrence",
+     "label": "GL each occurrence",
+     "kind": "money",
+     "value": "1000000",
+     "conf": 0.9946,
+     "unsure": false,
+     "box": [
+      100,
+      410,
+      682,
+      439
+     ]
+    },
+    {
+     "field": "gl_aggregate",
+     "label": "GL aggregate",
+     "kind": "money",
+     "value": "1000000",
+     "conf": 1.0,
+     "unsure": false,
+     "box": [
+      100,
+      410,
+      682,
+      439
+     ]
+    },
+    {
+     "field": "auto_carrier",
+     "label": "Auto carrier",
+     "kind": "text",
+     "value": "Pennywhistle Mutual Insurance",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      314,
+      380,
+      537,
+      406
+     ]
+    },
+    {
+     "field": "auto_policy_number",
+     "label": "Auto policy number",
+     "kind": "code",
+     "value": "PMI-A-8656355",
+     "conf": 0.9622,
+     "unsure": false,
+     "box": [
+      586,
+      382,
+      701,
+      407
+     ]
+    },
+    {
+     "field": "auto_expiration_date",
+     "label": "Auto expires",
+     "kind": "date",
+     "value": "2026-03-04",
+     "conf": 0.9549,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "auto_combined_single_limit",
+     "label": "Auto combined single limit",
+     "kind": "money",
+     "value": "1000000",
+     "conf": 1.0,
+     "unsure": false,
+     "box": [
+      100,
+      410,
+      682,
+      439
+     ]
+    },
+    {
+     "field": "additional_insured",
+     "label": "Additional insured",
+     "kind": "yesno",
+     "value": "yes",
+     "conf": 0.9998,
+     "unsure": false,
+     "box": [
+      95,
+      481,
+      325,
+      503
+     ]
+    }
+   ],
+   "warnings": [
+    {
+     "check": "expired",
+     "message": "Auto expired 2026-03-04 (272 days ago)",
+     "fields": [
+      "auto_expiration_date"
+     ]
+    },
+    {
+     "check": "low_limit",
+     "message": "GL aggregate $1,000,000 is below the required $2,000,000",
+     "fields": [
+      "gl_aggregate"
+     ]
+    }
+   ],
+   "title": "Fernbrook Landscaping"
+  },
+  {
+   "id": "cert10-photo",
+   "doc_type": "certificate",
+   "type_label": "Certificate of insurance",
+   "quality": "photo",
+   "image": "docs/cert10-photo.jpg",
+   "reader": "vision",
+   "seconds": 4.4,
+   "fields": [
+    {
+     "field": "insured",
+     "label": "Insured",
+     "kind": "text",
+     "value": "Bluejay Pest Control",
+     "conf": 0.9991,
+     "unsure": false,
+     "box": [
+      219,
+      313,
+      519,
+      342
+     ]
+    },
+    {
+     "field": "certificate_holder",
+     "label": "Certificate holder",
+     "kind": "text",
+     "value": "Brightkettle Coffee Co.",
+     "conf": 0.9997,
+     "unsure": false,
+     "box": [
+      216,
+      362,
+      791,
+      395
+     ]
+    },
+    {
+     "field": "producer",
+     "label": "Producer (issuing agency)",
+     "kind": "text",
+     "value": "Thistledown Insurance Group",
+     "conf": 0.9109,
+     "unsure": false,
+     "box": [
+      231,
+      170,
+      561,
+      206
+     ]
+    },
+    {
+     "field": "gl_carrier",
+     "label": "GL carrier",
+     "kind": "text",
+     "value": "Granite Hollow Casualty",
+     "conf": 0.995,
+     "unsure": false,
+     "box": [
+      224,
+      422,
+      709,
+      453
+     ]
+    },
+    {
+     "field": "gl_policy_number",
+     "label": "GL policy number",
+     "kind": "code",
+     "value": "GHC 557 21 0141",
+     "conf": 0.9986,
+     "unsure": false,
+     "box": [
+      224,
+      422,
+      709,
+      453
+     ]
+    },
+    {
+     "field": "gl_effective_date",
+     "label": "GL effective",
+     "kind": "date",
+     "value": "2026-02-10",
+     "conf": 0.9996,
+     "unsure": false,
+     "box": [
+      222,
+      446,
+      520,
+      473
+     ]
+    },
+    {
+     "field": "gl_expiration_date",
+     "label": "GL expires",
+     "kind": "date",
+     "value": "2027-02-10",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      222,
+      446,
+      520,
+      473
+     ]
+    },
+    {
+     "field": "gl_each_occurrence",
+     "label": "GL each occurrence",
+     "kind": "money",
+     "value": "1000000",
+     "conf": 0.9791,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "gl_aggregate",
+     "label": "GL aggregate",
+     "kind": "money",
+     "value": "2000000",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      220,
+      470,
+      713,
+      502
+     ]
+    },
+    {
+     "field": "auto_carrier",
+     "label": "Auto carrier",
+     "kind": "text",
+     "value": "Granite Hollow Casualty",
+     "conf": 0.9993,
+     "unsure": false,
+     "box": [
+      224,
+      422,
+      709,
+      453
+     ]
+    },
+    {
+     "field": "auto_policy_number",
+     "label": "Auto policy number",
+     "kind": "code",
+     "value": "GHC 561 83 6546",
+     "conf": 0.9975,
+     "unsure": false,
+     "box": [
+      217,
+      520,
+      704,
+      550
+     ]
+    },
+    {
+     "field": "auto_expiration_date",
+     "label": "Auto expires",
+     "kind": "date",
+     "value": "2026-12-12",
+     "conf": 0.9993,
+     "unsure": false,
+     "box": [
+      215,
+      546,
+      513,
+      573
+     ]
+    },
+    {
+     "field": "auto_combined_single_limit",
+     "label": "Auto combined single limit",
+     "kind": "money",
+     "value": "1000000",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "additional_insured",
+     "label": "Additional insured",
+     "kind": "yesno",
+     "value": "yes",
+     "conf": 0.9977,
+     "unsure": false,
+     "box": [
+      198,
+      604,
+      696,
+      635
+     ]
+    }
+   ],
+   "warnings": [
+    {
+     "check": "expiring_soon",
+     "message": "Auto expires 2026-12-12 (in 11 days)",
+     "fields": [
+      "auto_expiration_date"
+     ]
+    }
+   ],
+   "title": "Bluejay Pest Control"
+  },
+  {
+   "id": "cert12-digital",
+   "doc_type": "certificate",
+   "type_label": "Certificate of insurance",
+   "quality": "digital",
+   "image": "pages/cert12-digital.png",
+   "reader": "pdf",
+   "seconds": 0.9,
+   "fields": [
+    {
+     "field": "insured",
+     "label": "Insured",
+     "kind": "text",
+     "value": "Quarrystone Masonry",
+     "conf": 0.9998,
+     "unsure": false,
+     "box": [
+      65,
+      179,
+      324,
+      200
+     ]
+    },
+    {
+     "field": "certificate_holder",
+     "label": "Certificate holder",
+     "kind": "text",
+     "value": "Cedar Bend Apartments LLC",
+     "conf": 0.9991,
+     "unsure": false,
+     "box": [
+      65,
+      223,
+      545,
+      242
+     ]
+    },
+    {
+     "field": "producer",
+     "label": "Producer (issuing agency)",
+     "kind": "text",
+     "value": "Larkspur & Vey Agency",
+     "conf": 0.9975,
+     "unsure": false,
+     "box": [
+      65,
+      52,
+      288,
+      79
+     ]
+    },
+    {
+     "field": "gl_carrier",
+     "label": "GL carrier",
+     "kind": "text",
+     "value": "Granite Hollow Casualty",
+     "conf": 0.9973,
+     "unsure": false,
+     "box": [
+      76,
+      275,
+      290,
+      294
+     ]
+    },
+    {
+     "field": "gl_policy_number",
+     "label": "GL policy number",
+     "kind": "code",
+     "value": "GHC 652 94 1307",
+     "conf": 0.9988,
+     "unsure": false,
+     "box": [
+      306,
+      275,
+      486,
+      294
+     ]
+    },
+    {
+     "field": "gl_effective_date",
+     "label": "GL effective",
+     "kind": "date",
+     "value": "2025-12-13",
+     "conf": 0.9997,
+     "unsure": false,
+     "box": [
+      76,
+      297,
+      323,
+      316
+     ]
+    },
+    {
+     "field": "gl_expiration_date",
+     "label": "GL expires",
+     "kind": "date",
+     "value": "2026-12-13",
+     "conf": 1.0,
+     "unsure": false,
+     "box": [
+      76,
+      297,
+      323,
+      316
+     ]
+    },
+    {
+     "field": "gl_each_occurrence",
+     "label": "GL each occurrence",
+     "kind": "money",
+     "value": "1000000",
+     "conf": 0.9962,
+     "unsure": false,
+     "box": [
+      76,
+      318,
+      491,
+      337
+     ]
+    },
+    {
+     "field": "gl_aggregate",
+     "label": "GL aggregate",
+     "kind": "money",
+     "value": "2000000",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      76,
+      318,
+      491,
+      337
+     ]
+    },
+    {
+     "field": "auto_carrier",
+     "label": "Auto carrier",
+     "kind": "text",
+     "value": "Granite Hollow Casualty",
+     "conf": 0.9996,
+     "unsure": false,
+     "box": [
+      76,
+      275,
+      290,
+      294
+     ]
+    },
+    {
+     "field": "auto_policy_number",
+     "label": "Auto policy number",
+     "kind": "code",
+     "value": "GHC 871 61 6828",
+     "conf": 0.9996,
+     "unsure": false,
+     "box": [
+      306,
+      362,
+      486,
+      381
+     ]
+    },
+    {
+     "field": "auto_expiration_date",
+     "label": "Auto expires",
+     "kind": "date",
+     "value": "2026-10-14",
+     "conf": 0.9997,
+     "unsure": false,
+     "box": [
+      76,
+      383,
+      323,
+      402
+     ]
+    },
+    {
+     "field": "auto_combined_single_limit",
+     "label": "Auto combined single limit",
+     "kind": "money",
+     "value": "500000",
+     "conf": 0.9998,
+     "unsure": false,
+     "box": [
+      76,
+      405,
+      312,
+      424
+     ]
+    },
+    {
+     "field": "additional_insured",
+     "label": "Additional insured",
+     "kind": "yesno",
+     "value": "yes",
+     "conf": 0.9963,
+     "unsure": false,
+     "box": [
+      65,
+      521,
+      484,
+      541
+     ]
+    }
+   ],
+   "warnings": [
+    {
+     "check": "expiring_soon",
+     "message": "General liability expires 2026-12-13 (in 12 days)",
+     "fields": [
+      "gl_expiration_date"
+     ]
+    },
+    {
+     "check": "expired",
+     "message": "Auto expired 2026-10-14 (48 days ago)",
+     "fields": [
+      "auto_expiration_date"
+     ]
+    },
+    {
+     "check": "low_limit",
+     "message": "Auto combined single limit $500,000 is below the required $1,000,000",
+     "fields": [
+      "auto_combined_single_limit"
+     ]
+    }
+   ],
+   "title": "Quarrystone Masonry"
+  },
+  {
+   "id": "cert17-scan",
+   "doc_type": "certificate",
+   "type_label": "Certificate of insurance",
+   "quality": "scan",
+   "image": "docs/cert17-scan.jpg",
+   "reader": "vision",
+   "seconds": 6.1,
+   "fields": [
+    {
+     "field": "insured",
+     "label": "Insured",
+     "kind": "text",
+     "value": "Gullwing Drywall Inc.",
+     "conf": 0.9996,
+     "unsure": false,
+     "box": [
+      91,
+      240,
+      440,
+      272
+     ]
+    },
+    {
+     "field": "certificate_holder",
+     "label": "Certificate holder",
+     "kind": "text",
+     "value": "Brightkettle Coffee Co.",
+     "conf": 0.9998,
+     "unsure": false,
+     "box": [
+      91,
+      301,
+      799,
+      332
+     ]
+    },
+    {
+     "field": "producer",
+     "label": "Producer (issuing agency)",
+     "kind": "text",
+     "value": "Ninebark Risk Advisors",
+     "conf": 0.9973,
+     "unsure": false,
+     "box": [
+      92,
+      69,
+      402,
+      103
+     ]
+    },
+    {
+     "field": "gl_carrier",
+     "label": "GL carrier",
+     "kind": "text",
+     "value": "Granite Hollow Casualty",
+     "conf": 0.996,
+     "unsure": false,
+     "box": [
+      106,
+      371,
+      669,
+      402
+     ]
+    },
+    {
+     "field": "gl_policy_number",
+     "label": "GL policy number",
+     "kind": "code",
+     "value": "GHC 559 87 4906",
+     "conf": 0.9996,
+     "unsure": false,
+     "box": [
+      106,
+      371,
+      669,
+      402
+     ]
+    },
+    {
+     "field": "gl_effective_date",
+     "label": "GL effective",
+     "kind": "date",
+     "value": "2026-03-09",
+     "conf": 0.9988,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "gl_expiration_date",
+     "label": "GL expires",
+     "kind": "date",
+     "value": "2027-03-09",
+     "conf": 0.9998,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "gl_each_occurrence",
+     "label": "GL each occurrence",
+     "kind": "money",
+     "value": "1000000",
+     "conf": 0.9862,
+     "unsure": false,
+     "box": [
+      104,
+      430,
+      675,
+      461
+     ]
+    },
+    {
+     "field": "gl_aggregate",
+     "label": "GL aggregate",
+     "kind": "money",
+     "value": "2000000",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      102,
+      666,
+      604,
+      698
+     ]
+    },
+    {
+     "field": "auto_carrier",
+     "label": "Auto carrier",
+     "kind": "text",
+     "value": "Pennywhistle Mutual Insurance",
+     "conf": 0.9983,
+     "unsure": false,
+     "box": [
+      101,
+      490,
+      707,
+      520
+     ]
+    },
+    {
+     "field": "auto_policy_number",
+     "label": "Auto policy number",
+     "kind": "code",
+     "value": "PMI-A-0681570",
+     "conf": 0.9964,
+     "unsure": false,
+     "box": [
+      101,
+      490,
+      707,
+      520
+     ]
+    },
+    {
+     "field": "auto_expiration_date",
+     "label": "Auto expires",
+     "kind": "date",
+     "value": "2027-03-09",
+     "conf": 0.9998,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "auto_combined_single_limit",
+     "label": "Auto combined single limit",
+     "kind": "money",
+     "value": "1000000",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      104,
+      430,
+      675,
+      461
+     ]
+    },
+    {
+     "field": "additional_insured",
+     "label": "Additional insured",
+     "kind": "yesno",
+     "value": "yes",
+     "conf": 0.9987,
+     "unsure": false,
+     "box": [
+      86,
+      825,
+      663,
+      857
+     ]
+    }
+   ],
+   "warnings": [],
+   "title": "Gullwing Drywall Inc."
+  },
+  {
+   "id": "cert20-photo",
+   "doc_type": "certificate",
+   "type_label": "Certificate of insurance",
+   "quality": "photo",
+   "image": "docs/cert20-photo.jpg",
+   "reader": "vision",
+   "seconds": 4.7,
+   "fields": [
+    {
+     "field": "insured",
+     "label": "Insured",
+     "kind": "text",
+     "value": "Fernbrook Landscaping",
+     "conf": 0.9987,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "certificate_holder",
+     "label": "Certificate holder",
+     "kind": "text",
+     "value": "Millrace Electric Inc.",
+     "conf": 0.9986,
+     "unsure": false,
+     "box": [
+      164,
+      261,
+      802,
+      298
+     ]
+    },
+    {
+     "field": "producer",
+     "label": "Producer (issuing agency)",
+     "kind": "text",
+     "value": "Ninebark Risk Advisors",
+     "conf": 0.9985,
+     "unsure": false,
+     "box": [
+      164,
+      189,
+      674,
+      225
+     ]
+    },
+    {
+     "field": "gl_carrier",
+     "label": "GL carrier",
+     "kind": "text",
+     "value": "Bluewick Specialty Insurance",
+     "conf": 0.9997,
+     "unsure": false,
+     "box": [
+      335,
+      341,
+      518,
+      368
+     ]
+    },
+    {
+     "field": "gl_policy_number",
+     "label": "GL policy number",
+     "kind": "code",
+     "value": "BWS-XS-457769",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      569,
+      345,
+      677,
+      372
+     ]
+    },
+    {
+     "field": "gl_effective_date",
+     "label": "GL effective",
+     "kind": "date",
+     "value": "2026-08-07",
+     "conf": 0.9997,
+     "unsure": false,
+     "box": [
+      726,
+      350,
+      801,
+      372
+     ]
+    },
+    {
+     "field": "gl_expiration_date",
+     "label": "GL expires",
+     "kind": "date",
+     "value": "2027-08-07",
+     "conf": 1.0,
+     "unsure": false,
+     "box": [
+      830,
+      352,
+      904,
+      375
+     ]
+    },
+    {
+     "field": "gl_each_occurrence",
+     "label": "GL each occurrence",
+     "kind": "money",
+     "value": "300000",
+     "conf": 0.9996,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "gl_aggregate",
+     "label": "GL aggregate",
+     "kind": "money",
+     "value": "600000",
+     "conf": 1.0,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "auto_carrier",
+     "label": "Auto carrier",
+     "kind": "text",
+     "value": "",
+     "conf": 0.9,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "auto_policy_number",
+     "label": "Auto policy number",
+     "kind": "code",
+     "value": "",
+     "conf": 0.9,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "auto_expiration_date",
+     "label": "Auto expires",
+     "kind": "date",
+     "value": "",
+     "conf": 0.9,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "auto_combined_single_limit",
+     "label": "Auto combined single limit",
+     "kind": "money",
+     "value": "",
+     "conf": 0.9,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "additional_insured",
+     "label": "Additional insured",
+     "kind": "yesno",
+     "value": "yes",
+     "conf": 0.9989,
+     "unsure": false,
+     "box": [
+      170,
+      414,
+      505,
+      445
+     ]
+    }
+   ],
+   "warnings": [
+    {
+     "check": "low_limit",
+     "message": "GL each occurrence $300,000 is below the required $1,000,000",
+     "fields": [
+      "gl_each_occurrence"
+     ]
+    },
+    {
+     "check": "low_limit",
+     "message": "GL aggregate $600,000 is below the required $2,000,000",
+     "fields": [
+      "gl_aggregate"
+     ]
+    }
+   ],
+   "title": "Fernbrook Landscaping"
+  },
+  {
+   "id": "cert30-digital",
+   "doc_type": "certificate",
+   "type_label": "Certificate of insurance",
+   "quality": "digital",
+   "image": "pages/cert30-digital.png",
+   "reader": "pdf",
+   "seconds": 0.9,
+   "fields": [
+    {
+     "field": "insured",
+     "label": "Insured",
+     "kind": "text",
+     "value": "Bluejay Pest Control",
+     "conf": 0.9992,
+     "unsure": false,
+     "box": [
+      65,
+      207,
+      404,
+      228
+     ]
+    },
+    {
+     "field": "certificate_holder",
+     "label": "Certificate holder",
+     "kind": "text",
+     "value": "Riverstone Auto Body",
+     "conf": 0.991,
+     "unsure": false,
+     "box": [
+      65,
+      151,
+      230,
+      171
+     ]
+    },
+    {
+     "field": "producer",
+     "label": "Producer (issuing agency)",
+     "kind": "text",
+     "value": "Larkspur & Vey Agency",
+     "conf": 0.9984,
+     "unsure": false,
+     "box": [
+      65,
+      53,
+      271,
+      78
+     ]
+    },
+    {
+     "field": "gl_carrier",
+     "label": "GL carrier",
+     "kind": "text",
+     "value": "Bluewick Specialty Insurance",
+     "conf": 0.9982,
+     "unsure": false,
+     "box": [
+      65,
+      371,
+      870,
+      391
+     ]
+    },
+    {
+     "field": "gl_policy_number",
+     "label": "GL policy number",
+     "kind": "code",
+     "value": "BWS-XS-931559",
+     "conf": 0.9879,
+     "unsure": false,
+     "box": [
+      65,
+      288,
+      870,
+      308
+     ]
+    },
+    {
+     "field": "gl_effective_date",
+     "label": "GL effective",
+     "kind": "date",
+     "value": "2026-01-04",
+     "conf": 0.9957,
+     "unsure": false,
+     "box": [
+      65,
+      288,
+      870,
+      308
+     ]
+    },
+    {
+     "field": "gl_expiration_date",
+     "label": "GL expires",
+     "kind": "date",
+     "value": "2027-01-04",
+     "conf": 0.4989,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "gl_each_occurrence",
+     "label": "GL each occurrence",
+     "kind": "money",
+     "value": "300000",
+     "conf": 0.9988,
+     "unsure": false,
+     "box": [
+      65,
+      308,
+      476,
+      328
+     ]
+    },
+    {
+     "field": "gl_aggregate",
+     "label": "GL aggregate",
+     "kind": "money",
+     "value": "600000",
+     "conf": 1.0,
+     "unsure": false,
+     "box": [
+      65,
+      308,
+      476,
+      328
+     ]
+    },
+    {
+     "field": "auto_carrier",
+     "label": "Auto carrier",
+     "kind": "text",
+     "value": "Granite Hollow Casualty",
+     "conf": 0.9958,
+     "unsure": false,
+     "box": [
+      65,
+      329,
+      870,
+      349
+     ]
+    },
+    {
+     "field": "auto_policy_number",
+     "label": "Auto policy number",
+     "kind": "code",
+     "value": "GHC 353 60 0049",
+     "conf": 0.9919,
+     "unsure": false,
+     "box": [
+      65,
+      329,
+      870,
+      349
+     ]
+    },
+    {
+     "field": "auto_expiration_date",
+     "label": "Auto expires",
+     "kind": "date",
+     "value": "2027-01-04",
+     "conf": 0.4996,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "auto_combined_single_limit",
+     "label": "Auto combined single limit",
+     "kind": "money",
+     "value": "300000",
+     "conf": 1.0,
+     "unsure": false,
+     "box": [
+      65,
+      308,
+      476,
+      328
+     ]
+    },
+    {
+     "field": "additional_insured",
+     "label": "Additional insured",
+     "kind": "yesno",
+     "value": "no",
+     "conf": 0.9985,
+     "unsure": false,
+     "box": [
+      65,
+      463,
+      405,
+      482
+     ]
+    }
+   ],
+   "warnings": [
+    {
+     "check": "low_limit",
+     "message": "GL each occurrence $300,000 is below the required $1,000,000",
+     "fields": [
+      "gl_each_occurrence"
+     ]
+    },
+    {
+     "check": "low_limit",
+     "message": "GL aggregate $600,000 is below the required $2,000,000",
+     "fields": [
+      "gl_aggregate"
+     ]
+    },
+    {
+     "check": "low_limit",
+     "message": "Auto combined single limit $300,000 is below the required $1,000,000",
+     "fields": [
+      "auto_combined_single_limit"
+     ]
+    },
+    {
+     "check": "no_additional_insured",
+     "message": "Additional insured is not provided",
+     "fields": [
+      "additional_insured"
+     ]
+    }
+   ],
+   "title": "Bluejay Pest Control"
+  },
+  {
+   "id": "cert31-scan",
+   "doc_type": "certificate",
+   "type_label": "Certificate of insurance",
+   "quality": "scan",
+   "image": "docs/cert31-scan.jpg",
+   "reader": "vision",
+   "seconds": 4.0,
+   "fields": [
+    {
+     "field": "insured",
+     "label": "Insured",
+     "kind": "text",
+     "value": "Redfern Plumbing LLC",
+     "conf": 0.9998,
+     "unsure": false,
+     "box": [
+      101,
+      266,
+      590,
+      310
+     ]
+    },
+    {
+     "field": "certificate_holder",
+     "label": "Certificate holder",
+     "kind": "text",
+     "value": "You are an additional insured under the general liability policy, as your contract requires.",
+     "conf": 0.1453,
+     "unsure": true,
+     "box": [
+      95,
+      446,
+      875,
+      497
+     ]
+    },
+    {
+     "field": "producer",
+     "label": "Producer (issuing agency)",
+     "kind": "text",
+     "value": "Thistledown Insurance Group",
+     "conf": 0.7912,
+     "unsure": false,
+     "box": [
+      105,
+      59,
+      464,
+      101
+     ]
+    },
+    {
+     "field": "gl_carrier",
+     "label": "GL carrier",
+     "kind": "text",
+     "value": "Stonecrop Mutual Insurance",
+     "conf": 0.9998,
+     "unsure": false,
+     "box": [
+      96,
+      377,
+      1204,
+      437
+     ]
+    },
+    {
+     "field": "gl_policy_number",
+     "label": "GL policy number",
+     "kind": "code",
+     "value": "SMI-BOP-0480461",
+     "conf": 0.9971,
+     "unsure": false,
+     "box": [
+      96,
+      377,
+      1204,
+      437
+     ]
+    },
+    {
+     "field": "gl_effective_date",
+     "label": "GL effective",
+     "kind": "date",
+     "value": "2026-01-31",
+     "conf": 0.9942,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "gl_expiration_date",
+     "label": "GL expires",
+     "kind": "date",
+     "value": "2027-01-31",
+     "conf": 0.9993,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "gl_each_occurrence",
+     "label": "GL each occurrence",
+     "kind": "money",
+     "value": "1000000",
+     "conf": 0.9978,
+     "unsure": false,
+     "box": [
+      95,
+      407,
+      644,
+      450
+     ]
+    },
+    {
+     "field": "gl_aggregate",
+     "label": "GL aggregate",
+     "kind": "money",
+     "value": "2000000",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      95,
+      407,
+      644,
+      450
+     ]
+    },
+    {
+     "field": "auto_carrier",
+     "label": "Auto carrier",
+     "kind": "text",
+     "value": "",
+     "conf": 0.9,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "auto_policy_number",
+     "label": "Auto policy number",
+     "kind": "code",
+     "value": "",
+     "conf": 0.9,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "auto_expiration_date",
+     "label": "Auto expires",
+     "kind": "date",
+     "value": "",
+     "conf": 0.9,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "auto_combined_single_limit",
+     "label": "Auto combined single limit",
+     "kind": "money",
+     "value": "",
+     "conf": 0.9,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "additional_insured",
+     "label": "Additional insured",
+     "kind": "yesno",
+     "value": "yes",
+     "conf": 0.9983,
+     "unsure": false,
+     "box": [
+      95,
+      446,
+      875,
+      497
+     ]
+    }
+   ],
+   "warnings": [],
+   "title": "Redfern Plumbing LLC"
+  },
+  {
+   "id": "cert32-photo",
+   "doc_type": "certificate",
+   "type_label": "Certificate of insurance",
+   "quality": "photo",
+   "image": "docs/cert32-photo.jpg",
+   "reader": "vision",
+   "seconds": 5.1,
+   "fields": [
+    {
+     "field": "insured",
+     "label": "Insured",
+     "kind": "text",
+     "value": "Kettlebottom Paving",
+     "conf": 0.9981,
+     "unsure": false,
+     "box": [
+      217,
+      308,
+      621,
+      353
+     ]
+    },
+    {
+     "field": "certificate_holder",
+     "label": "Certificate holder",
+     "kind": "text",
+     "value": "Foxglove Veterinary Clinic",
+     "conf": 0.9975,
+     "unsure": false,
+     "box": [
+      221,
+      244,
+      454,
+      281
+     ]
+    },
+    {
+     "field": "producer",
+     "label": "Producer (issuing agency)",
+     "kind": "text",
+     "value": "Oxbow Lane Insurance Services",
+     "conf": 0.9982,
+     "unsure": false,
+     "box": [
+      225,
+      133,
+      562,
+      176
+     ]
+    },
+    {
+     "field": "gl_carrier",
+     "label": "GL carrier",
+     "kind": "text",
+     "value": "Stonecrop Mutual Insurance",
+     "conf": 0.9993,
+     "unsure": false,
+     "box": [
+      214,
+      402,
+      1151,
+      464
+     ]
+    },
+    {
+     "field": "gl_policy_number",
+     "label": "GL policy number",
+     "kind": "code",
+     "value": "SMI-BOP-4670312",
+     "conf": 0.9951,
+     "unsure": false,
+     "box": [
+      214,
+      402,
+      1151,
+      464
+     ]
+    },
+    {
+     "field": "gl_effective_date",
+     "label": "GL effective",
+     "kind": "date",
+     "value": "2025-10-30",
+     "conf": 0.9995,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "gl_expiration_date",
+     "label": "GL expires",
+     "kind": "date",
+     "value": "2026-10-30",
+     "conf": 0.9982,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "gl_each_occurrence",
+     "label": "GL each occurrence",
+     "kind": "money",
+     "value": "1000000",
+     "conf": 0.9948,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "gl_aggregate",
+     "label": "GL aggregate",
+     "kind": "money",
+     "value": "1000000",
+     "conf": 1.0,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "auto_carrier",
+     "label": "Auto carrier",
+     "kind": "text",
+     "value": "Ironbridge Casualty Company",
+     "conf": 0.9997,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "auto_policy_number",
+     "label": "Auto policy number",
+     "kind": "code",
+     "value": "IBC-GL-2562046",
+     "conf": 0.9967,
+     "unsure": false,
+     "box": [
+      210,
+      450,
+      1152,
+      512
+     ]
+    },
+    {
+     "field": "auto_expiration_date",
+     "label": "Auto expires",
+     "kind": "date",
+     "value": "2026-10-30",
+     "conf": 0.9991,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "auto_combined_single_limit",
+     "label": "Auto combined single limit",
+     "kind": "money",
+     "value": "500000",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      211,
+      476,
+      534,
+      511
+     ]
+    },
+    {
+     "field": "additional_insured",
+     "label": "Additional insured",
+     "kind": "yesno",
+     "value": "yes",
+     "conf": 0.9968,
+     "unsure": false,
+     "box": null
+    }
+   ],
+   "warnings": [
+    {
+     "check": "expired",
+     "message": "General liability expired 2026-10-30 (32 days ago)",
+     "fields": [
+      "gl_expiration_date"
+     ]
+    },
+    {
+     "check": "expired",
+     "message": "Auto expired 2026-10-30 (32 days ago)",
+     "fields": [
+      "auto_expiration_date"
+     ]
+    },
+    {
+     "check": "low_limit",
+     "message": "GL aggregate $1,000,000 is below the required $2,000,000",
+     "fields": [
+      "gl_aggregate"
+     ]
+    },
+    {
+     "check": "low_limit",
+     "message": "Auto combined single limit $500,000 is below the required $1,000,000",
+     "fields": [
+      "auto_combined_single_limit"
+     ]
+    }
+   ],
+   "title": "Kettlebottom Paving"
+  },
+  {
+   "id": "cert33-digital",
+   "doc_type": "certificate",
+   "type_label": "Certificate of insurance",
+   "quality": "digital",
+   "image": "pages/cert33-digital.png",
+   "reader": "pdf",
+   "seconds": 0.9,
+   "fields": [
+    {
+     "field": "insured",
+     "label": "Insured",
+     "kind": "text",
+     "value": "Copperhead Excavating",
+     "conf": 0.9996,
+     "unsure": false,
+     "box": [
+      65,
+      207,
+      428,
+      228
+     ]
+    },
+    {
+     "field": "certificate_holder",
+     "label": "Certificate holder",
+     "kind": "text",
+     "value": "Millrace Electric Inc.",
+     "conf": 0.7604,
+     "unsure": false,
+     "box": [
+      65,
+      151,
+      219,
+      171
+     ]
+    },
+    {
+     "field": "producer",
+     "label": "Producer (issuing agency)",
+     "kind": "text",
+     "value": "Larkspur & Vey Agency",
+     "conf": 0.9966,
+     "unsure": false,
+     "box": [
+      65,
+      53,
+      271,
+      78
+     ]
+    },
+    {
+     "field": "gl_carrier",
+     "label": "GL carrier",
+     "kind": "text",
+     "value": "Granite Hollow Casualty",
+     "conf": 0.998,
+     "unsure": false,
+     "box": [
+      65,
+      288,
+      870,
+      308
+     ]
+    },
+    {
+     "field": "gl_policy_number",
+     "label": "GL policy number",
+     "kind": "code",
+     "value": "GHC 118 58 4314",
+     "conf": 0.9871,
+     "unsure": false,
+     "box": [
+      65,
+      288,
+      870,
+      308
+     ]
+    },
+    {
+     "field": "gl_effective_date",
+     "label": "GL effective",
+     "kind": "date",
+     "value": "2027-09-05",
+     "conf": 0.4759,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "gl_expiration_date",
+     "label": "GL expires",
+     "kind": "date",
+     "value": "2027-07-17",
+     "conf": 0.9977,
+     "unsure": false,
+     "box": [
+      65,
+      288,
+      870,
+      308
+     ]
+    },
+    {
+     "field": "gl_each_occurrence",
+     "label": "GL each occurrence",
+     "kind": "money",
+     "value": "1000000",
+     "conf": 0.9886,
+     "unsure": false,
+     "box": [
+      65,
+      308,
+      460,
+      328
+     ]
+    },
+    {
+     "field": "gl_aggregate",
+     "label": "GL aggregate",
+     "kind": "money",
+     "value": "2000000",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      65,
+      308,
+      460,
+      328
+     ]
+    },
+    {
+     "field": "auto_carrier",
+     "label": "Auto carrier",
+     "kind": "text",
+     "value": "Ironbridge Casualty Company",
+     "conf": 0.9966,
+     "unsure": false,
+     "box": [
+      65,
+      329,
+      870,
+      349
+     ]
+    },
+    {
+     "field": "auto_policy_number",
+     "label": "Auto policy number",
+     "kind": "code",
+     "value": "IBC-GL-1342645",
+     "conf": 0.9926,
+     "unsure": false,
+     "box": [
+      65,
+      329,
+      870,
+      349
+     ]
+    },
+    {
+     "field": "auto_expiration_date",
+     "label": "Auto expires",
+     "kind": "date",
+     "value": "2027-05-18",
+     "conf": 0.4994,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "auto_combined_single_limit",
+     "label": "Auto combined single limit",
+     "kind": "money",
+     "value": "1000000",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      65,
+      308,
+      460,
+      328
+     ]
+    },
+    {
+     "field": "additional_insured",
+     "label": "Additional insured",
+     "kind": "yesno",
+     "value": "yes",
+     "conf": 0.9981,
+     "unsure": false,
+     "box": [
+      65,
+      421,
+      632,
+      441
+     ]
+    }
+   ],
+   "warnings": [
+    {
+     "check": "bad_dates",
+     "message": "GL policy period 2027-09-05 to 2027-07-17 is not about one year",
+     "fields": [
+      "gl_effective_date",
+      "gl_expiration_date"
+     ]
+    }
+   ],
+   "title": "Copperhead Excavating"
+  },
+  {
+   "id": "cert34-scan",
+   "doc_type": "certificate",
+   "type_label": "Certificate of insurance",
+   "quality": "scan",
+   "image": "docs/cert34-scan.jpg",
+   "reader": "vision",
+   "seconds": 5.1,
+   "fields": [
+    {
+     "field": "insured",
+     "label": "Insured",
+     "kind": "text",
+     "value": "Kettlebottom Paving",
+     "conf": 0.9993,
+     "unsure": false,
+     "box": [
+      96,
+      269,
+      564,
+      311
+     ]
+    },
+    {
+     "field": "certificate_holder",
+     "label": "Certificate holder",
+     "kind": "text",
+     "value": "Millrace Electric Inc.",
+     "conf": 0.763,
+     "unsure": false,
+     "box": [
+      98,
+      193,
+      313,
+      227
+     ]
+    },
+    {
+     "field": "producer",
+     "label": "Producer (issuing agency)",
+     "kind": "text",
+     "value": "Thistledown Insurance Group",
+     "conf": 0.8797,
+     "unsure": false,
+     "box": [
+      101,
+      63,
+      460,
+      102
+     ]
+    },
+    {
+     "field": "gl_carrier",
+     "label": "GL carrier",
+     "kind": "text",
+     "value": "Granite Hollow Casualty",
+     "conf": 0.9949,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "gl_policy_number",
+     "label": "GL policy number",
+     "kind": "code",
+     "value": "GHC 758 78 0368",
+     "conf": 0.9818,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "gl_effective_date",
+     "label": "GL effective",
+     "kind": "date",
+     "value": "2026-02-14",
+     "conf": 0.9982,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "gl_expiration_date",
+     "label": "GL expires",
+     "kind": "date",
+     "value": "2027-02-14",
+     "conf": 0.9992,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "gl_each_occurrence",
+     "label": "GL each occurrence",
+     "kind": "money",
+     "value": "500000",
+     "conf": 0.9988,
+     "unsure": false,
+     "box": [
+      93,
+      409,
+      661,
+      450
+     ]
+    },
+    {
+     "field": "gl_aggregate",
+     "label": "GL aggregate",
+     "kind": "money",
+     "value": "500000",
+     "conf": 1.0,
+     "unsure": false,
+     "box": [
+      93,
+      409,
+      661,
+      450
+     ]
+    },
+    {
+     "field": "auto_carrier",
+     "label": "Auto carrier",
+     "kind": "text",
+     "value": "Ironbridge Casualty Company",
+     "conf": 0.9932,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "auto_policy_number",
+     "label": "Auto policy number",
+     "kind": "code",
+     "value": "IBC-GL-2730842",
+     "conf": 0.9955,
+     "unsure": false,
+     "box": [
+      95,
+      437,
+      1197,
+      491
+     ]
+    },
+    {
+     "field": "auto_expiration_date",
+     "label": "Auto expires",
+     "kind": "date",
+     "value": "2027-02-14",
+     "conf": 0.9992,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "auto_combined_single_limit",
+     "label": "Auto combined single limit",
+     "kind": "money",
+     "value": "1000000",
+     "conf": 0.9994,
+     "unsure": false,
+     "box": [
+      93,
+      467,
+      568,
+      503
+     ]
+    },
+    {
+     "field": "additional_insured",
+     "label": "Additional insured",
+     "kind": "yesno",
+     "value": "yes",
+     "conf": 0.9987,
+     "unsure": false,
+     "box": [
+      89,
+      563,
+      870,
+      608
+     ]
+    }
+   ],
+   "warnings": [
+    {
+     "check": "low_limit",
+     "message": "GL each occurrence $500,000 is below the required $1,000,000",
+     "fields": [
+      "gl_each_occurrence"
+     ]
+    },
+    {
+     "check": "low_limit",
+     "message": "GL aggregate $500,000 is below the required $2,000,000",
+     "fields": [
+      "gl_aggregate"
+     ]
+    }
+   ],
+   "title": "Kettlebottom Paving"
+  },
+  {
+   "id": "cert35-photo",
+   "doc_type": "certificate",
+   "type_label": "Certificate of insurance",
+   "quality": "photo",
+   "image": "docs/cert35-photo.jpg",
+   "reader": "vision",
+   "seconds": 5.6,
+   "fields": [
+    {
+     "field": "insured",
+     "label": "Insured",
+     "kind": "text",
+     "value": "Copperhead Excavating",
+     "conf": 0.9993,
+     "unsure": false,
+     "box": [
+      149,
+      344,
+      606,
+      373
+     ]
+    },
+    {
+     "field": "certificate_holder",
+     "label": "Certificate holder",
+     "kind": "text",
+     "value": "Oakmont Falls Diner",
+     "conf": 0.9837,
+     "unsure": false,
+     "box": [
+      150,
+      277,
+      354,
+      302
+     ]
+    },
+    {
+     "field": "producer",
+     "label": "Producer (issuing agency)",
+     "kind": "text",
+     "value": "Oxbow Lane Insurance Services",
+     "conf": 0.9973,
+     "unsure": false,
+     "box": [
+      153,
+      162,
+      510,
+      193
+     ]
+    },
+    {
+     "field": "gl_carrier",
+     "label": "GL carrier",
+     "kind": "text",
+     "value": "Ironbridge Casualty Company",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      145,
+      488,
+      1137,
+      517
+     ]
+    },
+    {
+     "field": "gl_policy_number",
+     "label": "GL policy number",
+     "kind": "code",
+     "value": "IBC-GL-8505149",
+     "conf": 0.9974,
+     "unsure": false,
+     "box": [
+      146,
+      438,
+      1138,
+      469
+     ]
+    },
+    {
+     "field": "gl_effective_date",
+     "label": "GL effective",
+     "kind": "date",
+     "value": "2025-12-26",
+     "conf": 0.9994,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "gl_expiration_date",
+     "label": "GL expires",
+     "kind": "date",
+     "value": "2026-12-26",
+     "conf": 0.9967,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "gl_each_occurrence",
+     "label": "GL each occurrence",
+     "kind": "money",
+     "value": "1000000",
+     "conf": 0.9982,
+     "unsure": false,
+     "box": [
+      147,
+      464,
+      720,
+      492
+     ]
+    },
+    {
+     "field": "gl_aggregate",
+     "label": "GL aggregate",
+     "kind": "money",
+     "value": "1000000",
+     "conf": 1.0,
+     "unsure": false,
+     "box": [
+      147,
+      464,
+      720,
+      492
+     ]
+    },
+    {
+     "field": "auto_carrier",
+     "label": "Auto carrier",
+     "kind": "text",
+     "value": "Ironbridge Casualty Company",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      145,
+      488,
+      1137,
+      517
+     ]
+    },
+    {
+     "field": "auto_policy_number",
+     "label": "Auto policy number",
+     "kind": "code",
+     "value": "IBC-GL-4312006",
+     "conf": 0.9992,
+     "unsure": false,
+     "box": [
+      145,
+      488,
+      1137,
+      517
+     ]
+    },
+    {
+     "field": "auto_expiration_date",
+     "label": "Auto expires",
+     "kind": "date",
+     "value": "2026-10-27",
+     "conf": 0.9968,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "auto_combined_single_limit",
+     "label": "Auto combined single limit",
+     "kind": "money",
+     "value": "1000000",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      147,
+      464,
+      720,
+      492
+     ]
+    },
+    {
+     "field": "additional_insured",
+     "label": "Additional insured",
+     "kind": "yesno",
+     "value": "no",
+     "conf": 0.9977,
+     "unsure": false,
+     "box": [
+      145,
+      646,
+      569,
+      670
+     ]
+    }
+   ],
+   "warnings": [
+    {
+     "check": "expiring_soon",
+     "message": "General liability expires 2026-12-26 (in 25 days)",
+     "fields": [
+      "gl_expiration_date"
+     ]
+    },
+    {
+     "check": "expired",
+     "message": "Auto expired 2026-10-27 (35 days ago)",
+     "fields": [
+      "auto_expiration_date"
+     ]
+    },
+    {
+     "check": "low_limit",
+     "message": "GL aggregate $1,000,000 is below the required $2,000,000",
+     "fields": [
+      "gl_aggregate"
+     ]
+    },
+    {
+     "check": "no_additional_insured",
+     "message": "Additional insured is not provided",
+     "fields": [
+      "additional_insured"
+     ]
+    }
+   ],
+   "title": "Copperhead Excavating"
+  },
+  {
+   "id": "cert36-digital",
+   "doc_type": "certificate",
+   "type_label": "Certificate of insurance",
+   "quality": "digital",
+   "image": "pages/cert36-digital.png",
+   "reader": "pdf",
+   "seconds": 0.9,
+   "fields": [
+    {
+     "field": "insured",
+     "label": "Insured",
+     "kind": "text",
+     "value": "Quarrystone Masonry",
+     "conf": 0.9994,
+     "unsure": false,
+     "box": [
+      65,
+      207,
+      412,
+      228
+     ]
+    },
+    {
+     "field": "certificate_holder",
+     "label": "Certificate holder",
+     "kind": "text",
+     "value": "Tallow Creek Builders",
+     "conf": 0.9919,
+     "unsure": false,
+     "box": [
+      65,
+      151,
+      231,
+      171
+     ]
+    },
+    {
+     "field": "producer",
+     "label": "Producer (issuing agency)",
+     "kind": "text",
+     "value": "Oxbow Lane Insurance Services",
+     "conf": 0.9997,
+     "unsure": false,
+     "box": [
+      65,
+      53,
+      346,
+      78
+     ]
+    },
+    {
+     "field": "gl_carrier",
+     "label": "GL carrier",
+     "kind": "text",
+     "value": "Stonecrop Mutual Insurance",
+     "conf": 0.9989,
+     "unsure": false,
+     "box": [
+      65,
+      288,
+      870,
+      308
+     ]
+    },
+    {
+     "field": "gl_policy_number",
+     "label": "GL policy number",
+     "kind": "code",
+     "value": "SMI-BOP-8768269",
+     "conf": 0.9989,
+     "unsure": false,
+     "box": [
+      65,
+      288,
+      870,
+      308
+     ]
+    },
+    {
+     "field": "gl_effective_date",
+     "label": "GL effective",
+     "kind": "date",
+     "value": "2026-03-26",
+     "conf": 0.9988,
+     "unsure": false,
+     "box": [
+      65,
+      288,
+      870,
+      308
+     ]
+    },
+    {
+     "field": "gl_expiration_date",
+     "label": "GL expires",
+     "kind": "date",
+     "value": "2027-03-26",
+     "conf": 0.4999,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "gl_each_occurrence",
+     "label": "GL each occurrence",
+     "kind": "money",
+     "value": "1000000",
+     "conf": 0.9934,
+     "unsure": false,
+     "box": [
+      65,
+      308,
+      501,
+      328
+     ]
+    },
+    {
+     "field": "gl_aggregate",
+     "label": "GL aggregate",
+     "kind": "money",
+     "value": "2000000",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      65,
+      308,
+      501,
+      328
+     ]
+    },
+    {
+     "field": "auto_carrier",
+     "label": "Auto carrier",
+     "kind": "text",
+     "value": "Pennywhistle Mutual Insurance",
+     "conf": 0.9997,
+     "unsure": false,
+     "box": [
+      65,
+      329,
+      870,
+      349
+     ]
+    },
+    {
+     "field": "auto_policy_number",
+     "label": "Auto policy number",
+     "kind": "code",
+     "value": "PMI-A-9105949",
+     "conf": 0.9803,
+     "unsure": false,
+     "box": [
+      65,
+      329,
+      870,
+      349
+     ]
+    },
+    {
+     "field": "auto_expiration_date",
+     "label": "Auto expires",
+     "kind": "date",
+     "value": "2027-07-24",
+     "conf": 0.4991,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "auto_combined_single_limit",
+     "label": "Auto combined single limit",
+     "kind": "money",
+     "value": "1000000",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      65,
+      308,
+      501,
+      328
+     ]
+    },
+    {
+     "field": "additional_insured",
+     "label": "Additional insured",
+     "kind": "yesno",
+     "value": "yes",
+     "conf": 0.9976,
+     "unsure": false,
+     "box": [
+      65,
+      421,
+      632,
+      441
+     ]
+    }
+   ],
+   "warnings": [],
+   "title": "Quarrystone Masonry"
+  },
+  {
+   "id": "cert37-scan",
+   "doc_type": "certificate",
+   "type_label": "Certificate of insurance",
+   "quality": "scan",
+   "image": "docs/cert37-scan.jpg",
+   "reader": "vision",
+   "seconds": 4.9,
+   "fields": [
+    {
+     "field": "insured",
+     "label": "Insured",
+     "kind": "text",
+     "value": "Gullwing Drywall Inc.",
+     "conf": 0.999,
+     "unsure": false,
+     "box": [
+      94,
+      276,
+      564,
+      310
+     ]
+    },
+    {
+     "field": "certificate_holder",
+     "label": "Certificate holder",
+     "kind": "text",
+     "value": "Millrace Electric Inc.",
+     "conf": 0.9978,
+     "unsure": false,
+     "box": [
+      94,
+      198,
+      307,
+      228
+     ]
+    },
+    {
+     "field": "producer",
+     "label": "Producer (issuing agency)",
+     "kind": "text",
+     "value": "Larkspur & Vey Agency",
+     "conf": 0.9989,
+     "unsure": false,
+     "box": [
+      92,
+      66,
+      382,
+      105
+     ]
+    },
+    {
+     "field": "gl_carrier",
+     "label": "GL carrier",
+     "kind": "text",
+     "value": "Ironbridge Casualty Company",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      91,
+      384,
+      1196,
+      429
+     ]
+    },
+    {
+     "field": "gl_policy_number",
+     "label": "GL policy number",
+     "kind": "code",
+     "value": "IBC-GL-6305009",
+     "conf": 0.9994,
+     "unsure": false,
+     "box": [
+      91,
+      384,
+      1196,
+      429
+     ]
+    },
+    {
+     "field": "gl_effective_date",
+     "label": "GL effective",
+     "kind": "date",
+     "value": "2026-07-20",
+     "conf": 0.9969,
+     "unsure": false,
+     "box": [
+      91,
+      384,
+      1196,
+      429
+     ]
+    },
+    {
+     "field": "gl_expiration_date",
+     "label": "GL expires",
+     "kind": "date",
+     "value": "2027-07-20",
+     "conf": 0.9991,
+     "unsure": false,
+     "box": [
+      91,
+      384,
+      1196,
+      429
+     ]
+    },
+    {
+     "field": "gl_each_occurrence",
+     "label": "GL each occurrence",
+     "kind": "money",
+     "value": "1000000",
+     "conf": 0.9976,
+     "unsure": false,
+     "box": [
+      93,
+      416,
+      585,
+      448
+     ]
+    },
+    {
+     "field": "gl_aggregate",
+     "label": "GL aggregate",
+     "kind": "money",
+     "value": "2000000",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      93,
+      416,
+      585,
+      448
+     ]
+    },
+    {
+     "field": "auto_carrier",
+     "label": "Auto carrier",
+     "kind": "text",
+     "value": "",
+     "conf": 0.9,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "auto_policy_number",
+     "label": "Auto policy number",
+     "kind": "code",
+     "value": "",
+     "conf": 0.9,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "auto_expiration_date",
+     "label": "Auto expires",
+     "kind": "date",
+     "value": "",
+     "conf": 0.9,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "auto_combined_single_limit",
+     "label": "Auto combined single limit",
+     "kind": "money",
+     "value": "",
+     "conf": 0.9,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "additional_insured",
+     "label": "Additional insured",
+     "kind": "yesno",
+     "value": "no",
+     "conf": 0.9994,
+     "unsure": false,
+     "box": [
+      89,
+      511,
+      559,
+      547
+     ]
+    }
+   ],
+   "warnings": [
+    {
+     "check": "no_additional_insured",
+     "message": "Additional insured is not provided",
+     "fields": [
+      "additional_insured"
+     ]
+    }
+   ],
+   "title": "Gullwing Drywall Inc."
+  },
+  {
+   "id": "cert38-photo",
+   "doc_type": "certificate",
+   "type_label": "Certificate of insurance",
+   "quality": "photo",
+   "image": "docs/cert38-photo.jpg",
+   "reader": "vision",
+   "seconds": 5.1,
+   "fields": [
+    {
+     "field": "insured",
+     "label": "Insured",
+     "kind": "text",
+     "value": "Mossy Creek Fencing",
+     "conf": 0.9997,
+     "unsure": false,
+     "box": [
+      184,
+      341,
+      583,
+      373
+     ]
+    },
+    {
+     "field": "certificate_holder",
+     "label": "Certificate holder",
+     "kind": "text",
+     "value": "Riverstone Auto Body",
+     "conf": 0.81,
+     "unsure": false,
+     "box": [
+      183,
+      279,
+      378,
+      307
+     ]
+    },
+    {
+     "field": "producer",
+     "label": "Producer (issuing agency)",
+     "kind": "text",
+     "value": "Marlow & Finch Insurance Agency",
+     "conf": 0.9937,
+     "unsure": false,
+     "box": [
+      183,
+      172,
+      527,
+      211
+     ]
+    },
+    {
+     "field": "gl_carrier",
+     "label": "GL carrier",
+     "kind": "text",
+     "value": "Granite Hollow Casualty",
+     "conf": 0.9961,
+     "unsure": false,
+     "box": [
+      183,
+      428,
+      1103,
+      471
+     ]
+    },
+    {
+     "field": "gl_policy_number",
+     "label": "GL policy number",
+     "kind": "code",
+     "value": "GHC 276 39 8155",
+     "conf": 0.9848,
+     "unsure": false,
+     "box": [
+      183,
+      428,
+      1103,
+      471
+     ]
+    },
+    {
+     "field": "gl_effective_date",
+     "label": "GL effective",
+     "kind": "date",
+     "value": "2026-09-07",
+     "conf": 0.9885,
+     "unsure": false,
+     "box": [
+      183,
+      428,
+      1103,
+      471
+     ]
+    },
+    {
+     "field": "gl_expiration_date",
+     "label": "GL expires",
+     "kind": "date",
+     "value": "2027-09-07",
+     "conf": 0.9998,
+     "unsure": false,
+     "box": [
+      183,
+      428,
+      1103,
+      471
+     ]
+    },
+    {
+     "field": "gl_each_occurrence",
+     "label": "GL each occurrence",
+     "kind": "money",
+     "value": "1000000",
+     "conf": 0.9979,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "gl_aggregate",
+     "label": "GL aggregate",
+     "kind": "money",
+     "value": "2000000",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "auto_carrier",
+     "label": "Auto carrier",
+     "kind": "text",
+     "value": "Ironbridge Casualty Company",
+     "conf": 0.9961,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "auto_policy_number",
+     "label": "Auto policy number",
+     "kind": "code",
+     "value": "IBC-GL-8342990",
+     "conf": 0.9966,
+     "unsure": false,
+     "box": [
+      182,
+      475,
+      1103,
+      516
+     ]
+    },
+    {
+     "field": "auto_expiration_date",
+     "label": "Auto expires",
+     "kind": "date",
+     "value": "2028-01-05",
+     "conf": 0.9995,
+     "unsure": false,
+     "box": [
+      182,
+      475,
+      1103,
+      516
+     ]
+    },
+    {
+     "field": "auto_combined_single_limit",
+     "label": "Auto combined single limit",
+     "kind": "money",
+     "value": "300000",
+     "conf": 0.9998,
+     "unsure": false,
+     "box": [
+      185,
+      500,
+      426,
+      526
+     ]
+    },
+    {
+     "field": "additional_insured",
+     "label": "Additional insured",
+     "kind": "yesno",
+     "value": "yes",
+     "conf": 0.9969,
+     "unsure": false,
+     "box": [
+      184,
+      579,
+      838,
+      614
+     ]
+    }
+   ],
+   "warnings": [
+    {
+     "check": "low_limit",
+     "message": "Auto combined single limit $300,000 is below the required $1,000,000",
+     "fields": [
+      "auto_combined_single_limit"
+     ]
+    }
+   ],
+   "title": "Mossy Creek Fencing"
+  },
+  {
+   "id": "cert39-digital",
+   "doc_type": "certificate",
+   "type_label": "Certificate of insurance",
+   "quality": "digital",
+   "image": "pages/cert39-digital.png",
+   "reader": "pdf",
+   "seconds": 0.8,
+   "fields": [
+    {
+     "field": "insured",
+     "label": "Insured",
+     "kind": "text",
+     "value": "Starling Roofing LLC",
+     "conf": 0.9997,
+     "unsure": false,
+     "box": [
+      65,
+      207,
+      407,
+      228
+     ]
+    },
+    {
+     "field": "certificate_holder",
+     "label": "Certificate holder",
+     "kind": "text",
+     "value": "Riverstone Auto Body",
+     "conf": 0.9568,
+     "unsure": false,
+     "box": [
+      65,
+      151,
+      230,
+      171
+     ]
+    },
+    {
+     "field": "producer",
+     "label": "Producer (issuing agency)",
+     "kind": "text",
+     "value": "Oxbow Lane Insurance Services",
+     "conf": 0.9994,
+     "unsure": false,
+     "box": [
+      65,
+      53,
+      346,
+      78
+     ]
+    },
+    {
+     "field": "gl_carrier",
+     "label": "GL carrier",
+     "kind": "text",
+     "value": "Stonecrop Mutual Insurance",
+     "conf": 0.9996,
+     "unsure": false,
+     "box": [
+      65,
+      288,
+      870,
+      308
+     ]
+    },
+    {
+     "field": "gl_policy_number",
+     "label": "GL policy number",
+     "kind": "code",
+     "value": "SMI-BOP-6942912",
+     "conf": 0.9977,
+     "unsure": false,
+     "box": [
+      65,
+      288,
+      870,
+      308
+     ]
+    },
+    {
+     "field": "gl_effective_date",
+     "label": "GL effective",
+     "kind": "date",
+     "value": "2026-06-28",
+     "conf": 0.9993,
+     "unsure": false,
+     "box": [
+      65,
+      288,
+      870,
+      308
+     ]
+    },
+    {
+     "field": "gl_expiration_date",
+     "label": "GL expires",
+     "kind": "date",
+     "value": "2027-06-28",
+     "conf": 0.9997,
+     "unsure": false,
+     "box": [
+      65,
+      288,
+      870,
+      308
+     ]
+    },
+    {
+     "field": "gl_each_occurrence",
+     "label": "GL each occurrence",
+     "kind": "money",
+     "value": "1000000",
+     "conf": 0.9926,
+     "unsure": false,
+     "box": [
+      65,
+      308,
+      460,
+      328
+     ]
+    },
+    {
+     "field": "gl_aggregate",
+     "label": "GL aggregate",
+     "kind": "money",
+     "value": "2000000",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      65,
+      308,
+      460,
+      328
+     ]
+    },
+    {
+     "field": "auto_carrier",
+     "label": "Auto carrier",
+     "kind": "text",
+     "value": "",
+     "conf": 0.9,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "auto_policy_number",
+     "label": "Auto policy number",
+     "kind": "code",
+     "value": "",
+     "conf": 0.9,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "auto_expiration_date",
+     "label": "Auto expires",
+     "kind": "date",
+     "value": "",
+     "conf": 0.9,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "auto_combined_single_limit",
+     "label": "Auto combined single limit",
+     "kind": "money",
+     "value": "",
+     "conf": 0.9,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "additional_insured",
+     "label": "Additional insured",
+     "kind": "yesno",
+     "value": "yes",
+     "conf": 0.9996,
+     "unsure": false,
+     "box": [
+      65,
+      421,
+      632,
+      441
+     ]
+    }
+   ],
+   "warnings": [],
+   "title": "Starling Roofing LLC"
+  },
+  {
+   "id": "decl01-scan",
+   "doc_type": "declarations",
+   "type_label": "Policy declarations page",
+   "quality": "scan",
+   "image": "docs/decl01-scan.jpg",
+   "reader": "vision",
+   "seconds": 3.9,
+   "fields": [
+    {
+     "field": "named_insured",
+     "label": "Named insured",
+     "kind": "text",
+     "value": "Cedar Bend Apartments LLC",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      94,
+      210,
+      353,
+      235
+     ]
+    },
+    {
+     "field": "mailing_address",
+     "label": "Mailing address",
+     "kind": "address",
+     "value": "603 Pine Bluff Ave, Cedar Bend, TN 37998",
+     "conf": 0.999,
+     "unsure": false,
+     "box": [
+      95,
+      238,
+      473,
+      258
+     ]
+    },
+    {
+     "field": "carrier",
+     "label": "Carrier",
+     "kind": "text",
+     "value": "Stonecrop Mutual Insurance",
+     "conf": 0.9823,
+     "unsure": false,
+     "box": [
+      88,
+      75,
+      457,
+      106
+     ]
+    },
+    {
+     "field": "policy_number",
+     "label": "Policy number",
+     "kind": "code",
+     "value": "SMI-BOP-5039666",
+     "conf": 0.9995,
+     "unsure": false,
+     "box": [
+      648,
+      211,
+      821,
+      234
+     ]
+    },
+    {
+     "field": "policy_type",
+     "label": "Policy type",
+     "kind": "enum",
+     "value": "businessowners",
+     "conf": 0.9919,
+     "unsure": false,
+     "box": [
+      364,
+      146,
+      914,
+      175
+     ]
+    },
+    {
+     "field": "effective_date",
+     "label": "Effective",
+     "kind": "date",
+     "value": "2026-12-06",
+     "conf": 0.9714,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "expiration_date",
+     "label": "Expires",
+     "kind": "date",
+     "value": "2027-12-06",
+     "conf": 0.9936,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "total_premium",
+     "label": "Total premium",
+     "kind": "money",
+     "value": "4731.67",
+     "conf": 0.9989,
+     "unsure": false,
+     "box": [
+      793,
+      837,
+      881,
+      864
+     ]
+    },
+    {
+     "field": "property_limit",
+     "label": "Property limit",
+     "kind": "money",
+     "value": "520000",
+     "conf": 0.9997,
+     "unsure": false,
+     "box": [
+      794,
+      572,
+      876,
+      596
+     ]
+    },
+    {
+     "field": "liability_limit",
+     "label": "Liability limit",
+     "kind": "money",
+     "value": "2000000",
+     "conf": 0.9922,
+     "unsure": false,
+     "box": [
+      794,
+      644,
+      889,
+      667
+     ]
+    },
+    {
+     "field": "deductible",
+     "label": "Deductible",
+     "kind": "money",
+     "value": "5000",
+     "conf": 0.9981,
+     "unsure": false,
+     "box": [
+      793,
+      713,
+      856,
+      741
+     ]
+    }
+   ],
+   "warnings": [],
+   "title": "Cedar Bend Apartments LLC"
+  },
+  {
+   "id": "decl02-photo",
+   "doc_type": "declarations",
+   "type_label": "Policy declarations page",
+   "quality": "photo",
+   "image": "docs/decl02-photo.jpg",
+   "reader": "vision",
+   "seconds": 4.1,
+   "fields": [
+    {
+     "field": "named_insured",
+     "label": "Named insured",
+     "kind": "text",
+     "value": "Riverstone Auto Body",
+     "conf": 0.9968,
+     "unsure": false,
+     "box": [
+      240,
+      275,
+      399,
+      299
+     ]
+    },
+    {
+     "field": "mailing_address",
+     "label": "Mailing address",
+     "kind": "address",
+     "value": "3399 Furnace Hill Ln, Cedar Bend, TN 37998",
+     "conf": 0.9967,
+     "unsure": false,
+     "box": [
+      238,
+      292,
+      567,
+      320
+     ]
+    },
+    {
+     "field": "carrier",
+     "label": "Carrier",
+     "kind": "text",
+     "value": "Stonecrop Mutual Insurance",
+     "conf": 0.9849,
+     "unsure": false,
+     "box": [
+      246,
+      164,
+      545,
+      196
+     ]
+    },
+    {
+     "field": "policy_number",
+     "label": "Policy number",
+     "kind": "code",
+     "value": "SMI-BOP-1656509",
+     "conf": 0.9993,
+     "unsure": false,
+     "box": [
+      696,
+      270,
+      840,
+      290
+     ]
+    },
+    {
+     "field": "policy_type",
+     "label": "Policy type",
+     "kind": "enum",
+     "value": "businessowners",
+     "conf": 0.9889,
+     "unsure": false,
+     "box": [
+      464,
+      213,
+      923,
+      246
+     ]
+    },
+    {
+     "field": "effective_date",
+     "label": "Effective",
+     "kind": "date",
+     "value": "2026-12-04",
+     "conf": 0.7367,
+     "unsure": false,
+     "box": [
+      694,
+      285,
+      1074,
+      312
+     ]
+    },
+    {
+     "field": "expiration_date",
+     "label": "Expires",
+     "kind": "date",
+     "value": "2027-12-04",
+     "conf": 0.9968,
+     "unsure": false,
+     "box": [
+      694,
+      285,
+      1074,
+      312
+     ]
+    },
+    {
+     "field": "total_premium",
+     "label": "Total premium",
+     "kind": "money",
+     "value": "7613.03",
+     "conf": 0.9975,
+     "unsure": false,
+     "box": [
+      781,
+      819,
+      856,
+      843
+     ]
+    },
+    {
+     "field": "property_limit",
+     "label": "Property limit",
+     "kind": "money",
+     "value": "1530000",
+     "conf": 0.9993,
+     "unsure": false,
+     "box": [
+      797,
+      593,
+      878,
+      614
+     ]
+    },
+    {
+     "field": "liability_limit",
+     "label": "Liability limit",
+     "kind": "money",
+     "value": "2000000",
+     "conf": 0.9972,
+     "unsure": false,
+     "box": [
+      790,
+      650,
+      875,
+      677
+     ]
+    },
+    {
+     "field": "deductible",
+     "label": "Deductible",
+     "kind": "money",
+     "value": "2500",
+     "conf": 0.999,
+     "unsure": false,
+     "box": null
+    }
+   ],
+   "warnings": [],
+   "title": "Riverstone Auto Body"
+  },
+  {
+   "id": "decl10-digital",
+   "doc_type": "declarations",
+   "type_label": "Policy declarations page",
+   "quality": "digital",
+   "image": "pages/decl10-digital.png",
+   "reader": "pdf",
+   "seconds": 0.7,
+   "fields": [
+    {
+     "field": "named_insured",
+     "label": "Named insured",
+     "kind": "text",
+     "value": "Ashgrove Dental Group",
+     "conf": 1.0,
+     "unsure": false,
+     "box": [
+      65,
+      214,
+      217,
+      234
+     ]
+    },
+    {
+     "field": "mailing_address",
+     "label": "Mailing address",
+     "kind": "address",
+     "value": "2078 Old Mill Rd, Oakmont Falls, TN 37995",
+     "conf": 0.9993,
+     "unsure": false,
+     "box": [
+      65,
+      236,
+      346,
+      256
+     ]
+    },
+    {
+     "field": "carrier",
+     "label": "Carrier",
+     "kind": "text",
+     "value": "Ironbridge Casualty Company",
+     "conf": 0.9998,
+     "unsure": false,
+     "box": [
+      65,
+      83,
+      530,
+      101
+     ]
+    },
+    {
+     "field": "policy_number",
+     "label": "Policy number",
+     "kind": "code",
+     "value": "IBC-CPP-0669814",
+     "conf": 0.999,
+     "unsure": false,
+     "box": [
+      65,
+      118,
+      307,
+      139
+     ]
+    },
+    {
+     "field": "policy_type",
+     "label": "Policy type",
+     "kind": "enum",
+     "value": "commercial package",
+     "conf": 0.9773,
+     "unsure": false,
+     "box": [
+      65,
+      52,
+      660,
+      79
+     ]
+    },
+    {
+     "field": "effective_date",
+     "label": "Effective",
+     "kind": "date",
+     "value": "2026-09-27",
+     "conf": 0.4934,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "expiration_date",
+     "label": "Expires",
+     "kind": "date",
+     "value": "2027-09-27",
+     "conf": 0.5,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "total_premium",
+     "label": "Total premium",
+     "kind": "money",
+     "value": "15922.21",
+     "conf": 0.9962,
+     "unsure": false,
+     "box": [
+      65,
+      430,
+      271,
+      451
+     ]
+    },
+    {
+     "field": "property_limit",
+     "label": "Property limit",
+     "kind": "money",
+     "value": "3770000",
+     "conf": 0.9993,
+     "unsure": false,
+     "box": [
+      65,
+      288,
+      262,
+      308
+     ]
+    },
+    {
+     "field": "liability_limit",
+     "label": "Liability limit",
+     "kind": "money",
+     "value": "2000000",
+     "conf": 0.9987,
+     "unsure": false,
+     "box": [
+      65,
+      331,
+      379,
+      351
+     ]
+    },
+    {
+     "field": "deductible",
+     "label": "Deductible",
+     "kind": "money",
+     "value": "1000",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      65,
+      374,
+      291,
+      394
+     ]
+    }
+   ],
+   "warnings": [],
+   "title": "Ashgrove Dental Group"
+  },
+  {
+   "id": "decl13-scan",
+   "doc_type": "declarations",
+   "type_label": "Policy declarations page",
+   "quality": "scan",
+   "image": "docs/decl13-scan.jpg",
+   "reader": "vision",
+   "seconds": 4.1,
+   "fields": [
+    {
+     "field": "named_insured",
+     "label": "Named insured",
+     "kind": "text",
+     "value": "Oakmont Falls Diner",
+     "conf": 0.9996,
+     "unsure": false,
+     "box": [
+      77,
+      327,
+      264,
+      358
+     ]
+    },
+    {
+     "field": "mailing_address",
+     "label": "Mailing address",
+     "kind": "address",
+     "value": "1033 Furnace Hill Ln, Harlow Springs, TN 37999",
+     "conf": 0.9998,
+     "unsure": false,
+     "box": [
+      78,
+      354,
+      511,
+      387
+     ]
+    },
+    {
+     "field": "carrier",
+     "label": "Carrier",
+     "kind": "text",
+     "value": "Stonecrop Mutual Insurance",
+     "conf": 0.9994,
+     "unsure": false,
+     "box": [
+      75,
+      111,
+      701,
+      148
+     ]
+    },
+    {
+     "field": "policy_number",
+     "label": "Policy number",
+     "kind": "code",
+     "value": "SMI-BOP-4680775",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      75,
+      164,
+      417,
+      198
+     ]
+    },
+    {
+     "field": "policy_type",
+     "label": "Policy type",
+     "kind": "enum",
+     "value": "businessowners",
+     "conf": 0.9974,
+     "unsure": false,
+     "box": [
+      77,
+      74,
+      672,
+      112
+     ]
+    },
+    {
+     "field": "effective_date",
+     "label": "Effective",
+     "kind": "date",
+     "value": "2026-11-16",
+     "conf": 0.9594,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "expiration_date",
+     "label": "Expires",
+     "kind": "date",
+     "value": "2027-11-16",
+     "conf": 0.9998,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "total_premium",
+     "label": "Total premium",
+     "kind": "money",
+     "value": "10393.81",
+     "conf": 0.9997,
+     "unsure": false,
+     "box": [
+      84,
+      622,
+      369,
+      653
+     ]
+    },
+    {
+     "field": "property_limit",
+     "label": "Property limit",
+     "kind": "money",
+     "value": "1560000",
+     "conf": 0.9993,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "liability_limit",
+     "label": "Liability limit",
+     "kind": "money",
+     "value": "2000000",
+     "conf": 0.9991,
+     "unsure": false,
+     "box": [
+      406,
+      480,
+      517,
+      515
+     ]
+    },
+    {
+     "field": "deductible",
+     "label": "Deductible",
+     "kind": "money",
+     "value": "2500",
+     "conf": 0.9985,
+     "unsure": false,
+     "box": [
+      83,
+      574,
+      747,
+      612
+     ]
+    }
+   ],
+   "warnings": [],
+   "title": "Oakmont Falls Diner"
+  },
+  {
+   "id": "decl19-photo",
+   "doc_type": "declarations",
+   "type_label": "Policy declarations page",
+   "quality": "photo",
+   "image": "docs/decl19-photo.jpg",
+   "reader": "vision",
+   "seconds": 4.3,
+   "fields": [
+    {
+     "field": "named_insured",
+     "label": "Named insured",
+     "kind": "text",
+     "value": "Ellen and Luis Garza",
+     "conf": 0.9993,
+     "unsure": false,
+     "box": [
+      154,
+      367,
+      311,
+      394
+     ]
+    },
+    {
+     "field": "mailing_address",
+     "label": "Mailing address",
+     "kind": "address",
+     "value": "3697 Furnace Hill Ln, Cedar Bend, TN 37998",
+     "conf": 0.9997,
+     "unsure": false,
+     "box": [
+      154,
+      392,
+      486,
+      421
+     ]
+    },
+    {
+     "field": "carrier",
+     "label": "Carrier",
+     "kind": "text",
+     "value": "Cumberland Wren Mutual",
+     "conf": 0.9981,
+     "unsure": false,
+     "box": [
+      153,
+      192,
+      653,
+      222
+     ]
+    },
+    {
+     "field": "policy_number",
+     "label": "Policy number",
+     "kind": "code",
+     "value": "CWM31300706",
+     "conf": 0.9996,
+     "unsure": false,
+     "box": [
+      153,
+      234,
+      404,
+      260
+     ]
+    },
+    {
+     "field": "policy_type",
+     "label": "Policy type",
+     "kind": "enum",
+     "value": "homeowners",
+     "conf": 0.9646,
+     "unsure": false,
+     "box": [
+      153,
+      159,
+      596,
+      190
+     ]
+    },
+    {
+     "field": "effective_date",
+     "label": "Effective",
+     "kind": "date",
+     "value": "2026-06-03",
+     "conf": 0.9974,
+     "unsure": false,
+     "box": [
+      154,
+      284,
+      482,
+      310
+     ]
+    },
+    {
+     "field": "expiration_date",
+     "label": "Expires",
+     "kind": "date",
+     "value": "2027-06-03",
+     "conf": 0.999,
+     "unsure": false,
+     "box": [
+      154,
+      284,
+      482,
+      310
+     ]
+    },
+    {
+     "field": "total_premium",
+     "label": "Total premium",
+     "kind": "money",
+     "value": "2714.70",
+     "conf": 0.8658,
+     "unsure": false,
+     "box": [
+      157,
+      640,
+      385,
+      674
+     ]
+    },
+    {
+     "field": "property_limit",
+     "label": "Property limit",
+     "kind": "money",
+     "value": "430000",
+     "conf": 0.999,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "liability_limit",
+     "label": "Liability limit",
+     "kind": "money",
+     "value": "500000",
+     "conf": 0.9998,
+     "unsure": false,
+     "box": [
+      514,
+      561,
+      592,
+      585
+     ]
+    },
+    {
+     "field": "deductible",
+     "label": "Deductible",
+     "kind": "money",
+     "value": "1000",
+     "conf": 0.9974,
+     "unsure": false,
+     "box": [
+      390,
+      584,
+      449,
+      608
+     ]
+    }
+   ],
+   "warnings": [],
+   "title": "Ellen and Luis Garza"
+  },
+  {
+   "id": "decl20-digital",
+   "doc_type": "declarations",
+   "type_label": "Policy declarations page",
+   "quality": "digital",
+   "image": "pages/decl20-digital.png",
+   "reader": "pdf",
+   "seconds": 0.7,
+   "fields": [
+    {
+     "field": "named_insured",
+     "label": "Named insured",
+     "kind": "text",
+     "value": "Hannah and Wes Lowe",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      65,
+      169,
+      354,
+      189
+     ]
+    },
+    {
+     "field": "mailing_address",
+     "label": "Mailing address",
+     "kind": "address",
+     "value": "813 Old Mill Rd, Harlow Springs, TN 37999",
+     "conf": 0.9991,
+     "unsure": false,
+     "box": [
+      65,
+      191,
+      462,
+      210
+     ]
+    },
+    {
+     "field": "carrier",
+     "label": "Carrier",
+     "kind": "text",
+     "value": "Cumberland Wren Mutual",
+     "conf": 0.9953,
+     "unsure": false,
+     "box": [
+      65,
+      52,
+      317,
+      75
+     ]
+    },
+    {
+     "field": "policy_number",
+     "label": "Policy number",
+     "kind": "code",
+     "value": "CWM27995301",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      65,
+      137,
+      155,
+      155
+     ]
+    },
+    {
+     "field": "policy_type",
+     "label": "Policy type",
+     "kind": "enum",
+     "value": "homeowners",
+     "conf": 0.959,
+     "unsure": false,
+     "box": [
+      65,
+      78,
+      396,
+      101
+     ]
+    },
+    {
+     "field": "effective_date",
+     "label": "Effective",
+     "kind": "date",
+     "value": "2026-10-13",
+     "conf": 0.9887,
+     "unsure": false,
+     "box": [
+      307,
+      137,
+      372,
+      155
+     ]
+    },
+    {
+     "field": "expiration_date",
+     "label": "Expires",
+     "kind": "date",
+     "value": "2027-10-13",
+     "conf": 0.999,
+     "unsure": false,
+     "box": [
+      498,
+      137,
+      563,
+      155
+     ]
+    },
+    {
+     "field": "total_premium",
+     "label": "Total premium",
+     "kind": "money",
+     "value": "415000",
+     "conf": 0.1351,
+     "unsure": true,
+     "box": [
+      455,
+      271,
+      509,
+      289
+     ]
+    },
+    {
+     "field": "property_limit",
+     "label": "Property limit",
+     "kind": "money",
+     "value": "415000",
+     "conf": 0.9975,
+     "unsure": false,
+     "box": [
+      455,
+      271,
+      509,
+      289
+     ]
+    },
+    {
+     "field": "liability_limit",
+     "label": "Liability limit",
+     "kind": "money",
+     "value": "300000",
+     "conf": 0.9997,
+     "unsure": false,
+     "box": [
+      455,
+      375,
+      509,
+      393
+     ]
+    },
+    {
+     "field": "deductible",
+     "label": "Deductible",
+     "kind": "money",
+     "value": "1000",
+     "conf": 0.9993,
+     "unsure": false,
+     "box": [
+      671,
+      271,
+      711,
+      289
+     ]
+    }
+   ],
+   "warnings": [],
+   "title": "Hannah and Wes Lowe"
+  },
+  {
+   "id": "decl25-scan",
+   "doc_type": "declarations",
+   "type_label": "Policy declarations page",
+   "quality": "scan",
+   "image": "docs/decl25-scan.jpg",
+   "reader": "vision",
+   "seconds": 4.7,
+   "fields": [
+    {
+     "field": "named_insured",
+     "label": "Named insured",
+     "kind": "text",
+     "value": "Tallow Creek Builders",
+     "conf": 0.9991,
+     "unsure": false,
+     "box": [
+      97,
+      221,
+      488,
+      252
+     ]
+    },
+    {
+     "field": "mailing_address",
+     "label": "Mailing address",
+     "kind": "address",
+     "value": "620 Foundry St, Stonebridge, TN 37997",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      95,
+      251,
+      619,
+      287
+     ]
+    },
+    {
+     "field": "carrier",
+     "label": "Carrier",
+     "kind": "text",
+     "value": "Stonecrop Mutual Insurance",
+     "conf": 0.9954,
+     "unsure": false,
+     "box": [
+      100,
+      62,
+      496,
+      95
+     ]
+    },
+    {
+     "field": "policy_number",
+     "label": "Policy number",
+     "kind": "code",
+     "value": "SMI-BOP-3734743",
+     "conf": 0.9947,
+     "unsure": false,
+     "box": [
+      96,
+      177,
+      253,
+      204
+     ]
+    },
+    {
+     "field": "policy_type",
+     "label": "Policy type",
+     "kind": "enum",
+     "value": "businessowners",
+     "conf": 0.9616,
+     "unsure": false,
+     "box": [
+      98,
+      97,
+      608,
+      135
+     ]
+    },
+    {
+     "field": "effective_date",
+     "label": "Effective",
+     "kind": "date",
+     "value": "2026-09-02",
+     "conf": 0.9693,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "expiration_date",
+     "label": "Expires",
+     "kind": "date",
+     "value": "2027-09-02",
+     "conf": 0.9995,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "total_premium",
+     "label": "Total premium",
+     "kind": "money",
+     "value": "10075.18",
+     "conf": 0.9977,
+     "unsure": false,
+     "box": [
+      796,
+      656,
+      894,
+      684
+     ]
+    },
+    {
+     "field": "property_limit",
+     "label": "Property limit",
+     "kind": "money",
+     "value": "1550000",
+     "conf": 0.9993,
+     "unsure": false,
+     "box": [
+      623,
+      399,
+      720,
+      427
+     ]
+    },
+    {
+     "field": "liability_limit",
+     "label": "Liability limit",
+     "kind": "money",
+     "value": "2000000",
+     "conf": 0.9513,
+     "unsure": false,
+     "box": [
+      620,
+      469,
+      719,
+      498
+     ]
+    },
+    {
+     "field": "deductible",
+     "label": "Deductible",
+     "kind": "money",
+     "value": "2500",
+     "conf": 0.9977,
+     "unsure": false,
+     "box": [
+      919,
+      405,
+      982,
+      432
+     ]
+    }
+   ],
+   "warnings": [],
+   "title": "Tallow Creek Builders"
+  },
+  {
+   "id": "decl27-photo",
+   "doc_type": "declarations",
+   "type_label": "Policy declarations page",
+   "quality": "photo",
+   "image": "docs/decl27-photo.jpg",
+   "reader": "vision",
+   "seconds": 4.4,
+   "fields": [
+    {
+     "field": "named_insured",
+     "label": "Named insured",
+     "kind": "text",
+     "value": "Beth Kerr",
+     "conf": 0.9996,
+     "unsure": false,
+     "box": [
+      207,
+      279,
+      425,
+      308
+     ]
+    },
+    {
+     "field": "mailing_address",
+     "label": "Mailing address",
+     "kind": "address",
+     "value": "5927 Hickory St, Oakmont Falls, TN 37995",
+     "conf": 0.9922,
+     "unsure": false,
+     "box": [
+      207,
+      302,
+      638,
+      337
+     ]
+    },
+    {
+     "field": "carrier",
+     "label": "Carrier",
+     "kind": "text",
+     "value": "Cumberland Wren Mutual",
+     "conf": 0.9862,
+     "unsure": false,
+     "box": [
+      213,
+      163,
+      483,
+      192
+     ]
+    },
+    {
+     "field": "policy_number",
+     "label": "Policy number",
+     "kind": "code",
+     "value": "CWM96179759",
+     "conf": 0.9994,
+     "unsure": false,
+     "box": [
+      208,
+      247,
+      312,
+      270
+     ]
+    },
+    {
+     "field": "policy_type",
+     "label": "Policy type",
+     "kind": "enum",
+     "value": "homeowners",
+     "conf": 0.9367,
+     "unsure": false,
+     "box": [
+      210,
+      187,
+      568,
+      222
+     ]
+    },
+    {
+     "field": "effective_date",
+     "label": "Effective",
+     "kind": "date",
+     "value": "2026-08-12",
+     "conf": 0.2614,
+     "unsure": true,
+     "box": null
+    },
+    {
+     "field": "expiration_date",
+     "label": "Expires",
+     "kind": "date",
+     "value": "2027-08-12",
+     "conf": 0.4996,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "total_premium",
+     "label": "Total premium",
+     "kind": "money",
+     "value": "1973.99",
+     "conf": 0.9982,
+     "unsure": false,
+     "box": [
+      771,
+      656,
+      842,
+      680
+     ]
+    },
+    {
+     "field": "property_limit",
+     "label": "Property limit",
+     "kind": "money",
+     "value": "350000",
+     "conf": 0.9997,
+     "unsure": false,
+     "box": [
+      625,
+      422,
+      691,
+      446
+     ]
+    },
+    {
+     "field": "liability_limit",
+     "label": "Liability limit",
+     "kind": "money",
+     "value": "100000",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      626,
+      533,
+      693,
+      558
+     ]
+    },
+    {
+     "field": "deductible",
+     "label": "Deductible",
+     "kind": "money",
+     "value": "500",
+     "conf": 0.9993,
+     "unsure": false,
+     "box": [
+      860,
+      430,
+      900,
+      453
+     ]
+    }
+   ],
+   "warnings": [],
+   "title": "Beth Kerr"
+  },
+  {
+   "id": "decl30-digital",
+   "doc_type": "declarations",
+   "type_label": "Policy declarations page",
+   "quality": "digital",
+   "image": "pages/decl30-digital.png",
+   "reader": "pdf",
+   "seconds": 0.7,
+   "fields": [
+    {
+     "field": "named_insured",
+     "label": "Named insured",
+     "kind": "text",
+     "value": "Brightkettle Coffee Co.",
+     "conf": 0.9989,
+     "unsure": false,
+     "box": [
+      65,
+      118,
+      870,
+      138
+     ]
+    },
+    {
+     "field": "mailing_address",
+     "label": "Mailing address",
+     "kind": "address",
+     "value": "7566 Old Mill Rd, Harlow Springs, TN 37999",
+     "conf": 0.9985,
+     "unsure": false,
+     "box": [
+      65,
+      139,
+      816,
+      159
+     ]
+    },
+    {
+     "field": "carrier",
+     "label": "Carrier",
+     "kind": "text",
+     "value": "Stonecrop Mutual Insurance",
+     "conf": 0.9717,
+     "unsure": false,
+     "box": [
+      65,
+      53,
+      311,
+      78
+     ]
+    },
+    {
+     "field": "policy_number",
+     "label": "Policy number",
+     "kind": "code",
+     "value": "SMI-BOP-6587590",
+     "conf": 0.9951,
+     "unsure": false,
+     "box": [
+      65,
+      118,
+      870,
+      138
+     ]
+    },
+    {
+     "field": "policy_type",
+     "label": "Policy type",
+     "kind": "enum",
+     "value": "businessowners",
+     "conf": 0.9951,
+     "unsure": false,
+     "box": [
+      65,
+      118,
+      870,
+      138
+     ]
+    },
+    {
+     "field": "effective_date",
+     "label": "Effective",
+     "kind": "date",
+     "value": "2027-01-14",
+     "conf": 0.9998,
+     "unsure": false,
+     "box": [
+      65,
+      139,
+      816,
+      159
+     ]
+    },
+    {
+     "field": "expiration_date",
+     "label": "Expires",
+     "kind": "date",
+     "value": "2028-01-14",
+     "conf": 1.0,
+     "unsure": false,
+     "box": [
+      65,
+      139,
+      816,
+      159
+     ]
+    },
+    {
+     "field": "total_premium",
+     "label": "Total premium",
+     "kind": "money",
+     "value": "3190.50",
+     "conf": 0.746,
+     "unsure": false,
+     "box": [
+      65,
+      265,
+      475,
+      285
+     ]
+    },
+    {
+     "field": "property_limit",
+     "label": "Property limit",
+     "kind": "money",
+     "value": "420000",
+     "conf": 0.9994,
+     "unsure": false,
+     "box": [
+      65,
+      194,
+      870,
+      214
+     ]
+    },
+    {
+     "field": "liability_limit",
+     "label": "Liability limit",
+     "kind": "money",
+     "value": "1000000",
+     "conf": 0.9982,
+     "unsure": false,
+     "box": [
+      65,
+      194,
+      870,
+      214
+     ]
+    },
+    {
+     "field": "deductible",
+     "label": "Deductible",
+     "kind": "money",
+     "value": "5000",
+     "conf": 0.9997,
+     "unsure": false,
+     "box": [
+      65,
+      214,
+      376,
+      234
+     ]
+    }
+   ],
+   "warnings": [],
+   "title": "Brightkettle Coffee Co."
+  },
+  {
+   "id": "decl31-scan",
+   "doc_type": "declarations",
+   "type_label": "Policy declarations page",
+   "quality": "scan",
+   "image": "docs/decl31-scan.jpg",
+   "reader": "vision",
+   "seconds": 4.2,
+   "fields": [
+    {
+     "field": "named_insured",
+     "label": "Named insured",
+     "kind": "text",
+     "value": "Brightkettle Coffee Co.",
+     "conf": 0.9991,
+     "unsure": false,
+     "box": [
+      96,
+      157,
+      1196,
+      196
+     ]
+    },
+    {
+     "field": "mailing_address",
+     "label": "Mailing address",
+     "kind": "address",
+     "value": "553 Pine Bluff Ave, Cedar Bend, TN 37998",
+     "conf": 0.9922,
+     "unsure": false,
+     "box": [
+      93,
+      185,
+      1197,
+      224
+     ]
+    },
+    {
+     "field": "carrier",
+     "label": "Carrier",
+     "kind": "text",
+     "value": "Stonecrop Mutual Insurance",
+     "conf": 0.9979,
+     "unsure": false,
+     "box": [
+      96,
+      69,
+      436,
+      103
+     ]
+    },
+    {
+     "field": "policy_number",
+     "label": "Policy number",
+     "kind": "code",
+     "value": "SMI-BOP-3237185",
+     "conf": 0.9957,
+     "unsure": false,
+     "box": [
+      96,
+      157,
+      1196,
+      196
+     ]
+    },
+    {
+     "field": "policy_type",
+     "label": "Policy type",
+     "kind": "enum",
+     "value": "businessowners",
+     "conf": 0.994,
+     "unsure": false,
+     "box": [
+      96,
+      157,
+      1196,
+      196
+     ]
+    },
+    {
+     "field": "effective_date",
+     "label": "Effective",
+     "kind": "date",
+     "value": "2026-12-02",
+     "conf": 0.9811,
+     "unsure": false,
+     "box": [
+      93,
+      185,
+      1197,
+      224
+     ]
+    },
+    {
+     "field": "expiration_date",
+     "label": "Expires",
+     "kind": "date",
+     "value": "2027-12-02",
+     "conf": 0.9493,
+     "unsure": false,
+     "box": [
+      93,
+      185,
+      1197,
+      224
+     ]
+    },
+    {
+     "field": "total_premium",
+     "label": "Total premium",
+     "kind": "money",
+     "value": "6005.79",
+     "conf": 0.9995,
+     "unsure": false,
+     "box": [
+      92,
+      356,
+      653,
+      390
+     ]
+    },
+    {
+     "field": "property_limit",
+     "label": "Property limit",
+     "kind": "money",
+     "value": "820000",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      92,
+      257,
+      1196,
+      300
+     ]
+    },
+    {
+     "field": "liability_limit",
+     "label": "Liability limit",
+     "kind": "money",
+     "value": "1000000",
+     "conf": 0.9959,
+     "unsure": false,
+     "box": [
+      92,
+      257,
+      1196,
+      300
+     ]
+    },
+    {
+     "field": "deductible",
+     "label": "Deductible",
+     "kind": "money",
+     "value": "5000",
+     "conf": 0.9971,
+     "unsure": false,
+     "box": [
+      92,
+      321,
+      759,
+      356
+     ]
+    }
+   ],
+   "warnings": [],
+   "title": "Brightkettle Coffee Co."
+  },
+  {
+   "id": "decl32-photo",
+   "doc_type": "declarations",
+   "type_label": "Policy declarations page",
+   "quality": "photo",
+   "image": "docs/decl32-photo.jpg",
+   "reader": "vision",
+   "seconds": 4.1,
+   "fields": [
+    {
+     "field": "named_insured",
+     "label": "Named insured",
+     "kind": "text",
+     "value": "Tallow Creek Builders",
+     "conf": 0.9992,
+     "unsure": false,
+     "box": [
+      170,
+      229,
+      1161,
+      284
+     ]
+    },
+    {
+     "field": "mailing_address",
+     "label": "Mailing address",
+     "kind": "address",
+     "value": "3608 Kettle Pond Way, Millbrook, TN 37996",
+     "conf": 0.9837,
+     "unsure": false,
+     "box": [
+      171,
+      255,
+      1160,
+      307
+     ]
+    },
+    {
+     "field": "carrier",
+     "label": "Carrier",
+     "kind": "text",
+     "value": "Ironbridge Casualty Company",
+     "conf": 0.9997,
+     "unsure": false,
+     "box": [
+      169,
+      154,
+      495,
+      195
+     ]
+    },
+    {
+     "field": "policy_number",
+     "label": "Policy number",
+     "kind": "code",
+     "value": "IBC-CPP-2808757",
+     "conf": 0.994,
+     "unsure": false,
+     "box": [
+      170,
+      229,
+      1161,
+      284
+     ]
+    },
+    {
+     "field": "policy_type",
+     "label": "Policy type",
+     "kind": "enum",
+     "value": "commercial package",
+     "conf": 0.9926,
+     "unsure": false,
+     "box": [
+      170,
+      229,
+      1161,
+      284
+     ]
+    },
+    {
+     "field": "effective_date",
+     "label": "Effective",
+     "kind": "date",
+     "value": "2026-10-25",
+     "conf": 0.9976,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "expiration_date",
+     "label": "Expires",
+     "kind": "date",
+     "value": "2027-10-25",
+     "conf": 0.9997,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "total_premium",
+     "label": "Total premium",
+     "kind": "money",
+     "value": "22389.97",
+     "conf": 0.9997,
+     "unsure": false,
+     "box": [
+      171,
+      425,
+      697,
+      467
+     ]
+    },
+    {
+     "field": "property_limit",
+     "label": "Property limit",
+     "kind": "money",
+     "value": "3680000",
+     "conf": 0.9997,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "liability_limit",
+     "label": "Liability limit",
+     "kind": "money",
+     "value": "1000000",
+     "conf": 0.9989,
+     "unsure": false,
+     "box": [
+      169,
+      341,
+      1156,
+      397
+     ]
+    },
+    {
+     "field": "deductible",
+     "label": "Deductible",
+     "kind": "money",
+     "value": "2500",
+     "conf": 0.9976,
+     "unsure": false,
+     "box": [
+      170,
+      395,
+      769,
+      439
+     ]
+    }
+   ],
+   "warnings": [],
+   "title": "Tallow Creek Builders"
+  },
+  {
+   "id": "decl33-digital",
+   "doc_type": "declarations",
+   "type_label": "Policy declarations page",
+   "quality": "digital",
+   "image": "pages/decl33-digital.png",
+   "reader": "pdf",
+   "seconds": 0.7,
+   "fields": [
+    {
+     "field": "named_insured",
+     "label": "Named insured",
+     "kind": "text",
+     "value": "Jorge and Nina Ortiz",
+     "conf": 0.9334,
+     "unsure": false,
+     "box": [
+      65,
+      118,
+      870,
+      138
+     ]
+    },
+    {
+     "field": "mailing_address",
+     "label": "Mailing address",
+     "kind": "address",
+     "value": "5044 Hickory St, Stonebridge, TN 37997",
+     "conf": 0.9968,
+     "unsure": false,
+     "box": [
+      65,
+      139,
+      870,
+      159
+     ]
+    },
+    {
+     "field": "carrier",
+     "label": "Carrier",
+     "kind": "text",
+     "value": "Marlow & Finch Insurance Agency",
+     "conf": 0.9927,
+     "unsure": false,
+     "box": [
+      65,
+      299,
+      462,
+      318
+     ]
+    },
+    {
+     "field": "policy_number",
+     "label": "Policy number",
+     "kind": "code",
+     "value": "CWM35626163",
+     "conf": 0.9967,
+     "unsure": false,
+     "box": [
+      65,
+      118,
+      870,
+      138
+     ]
+    },
+    {
+     "field": "policy_type",
+     "label": "Policy type",
+     "kind": "enum",
+     "value": "homeowners",
+     "conf": 0.9926,
+     "unsure": false,
+     "box": [
+      65,
+      118,
+      870,
+      138
+     ]
+    },
+    {
+     "field": "effective_date",
+     "label": "Effective",
+     "kind": "date",
+     "value": "2026-06-13",
+     "conf": 0.9991,
+     "unsure": false,
+     "box": [
+      65,
+      139,
+      870,
+      159
+     ]
+    },
+    {
+     "field": "expiration_date",
+     "label": "Expires",
+     "kind": "date",
+     "value": "2027-06-13",
+     "conf": 0.9975,
+     "unsure": false,
+     "box": [
+      65,
+      139,
+      870,
+      159
+     ]
+    },
+    {
+     "field": "total_premium",
+     "label": "Total premium",
+     "kind": "money",
+     "value": "2454.34",
+     "conf": 0.9964,
+     "unsure": false,
+     "box": [
+      65,
+      265,
+      594,
+      285
+     ]
+    },
+    {
+     "field": "property_limit",
+     "label": "Property limit",
+     "kind": "money",
+     "value": "505000",
+     "conf": 0.9993,
+     "unsure": false,
+     "box": [
+      65,
+      194,
+      870,
+      214
+     ]
+    },
+    {
+     "field": "liability_limit",
+     "label": "Liability limit",
+     "kind": "money",
+     "value": "500000",
+     "conf": 0.9997,
+     "unsure": false,
+     "box": [
+      65,
+      214,
+      555,
+      234
+     ]
+    },
+    {
+     "field": "deductible",
+     "label": "Deductible",
+     "kind": "money",
+     "value": "1000",
+     "conf": 0.9997,
+     "unsure": false,
+     "box": [
+      65,
+      240,
+      284,
+      259
+     ]
+    }
+   ],
+   "warnings": [],
+   "title": "Jorge and Nina Ortiz"
+  },
+  {
+   "id": "decl34-scan",
+   "doc_type": "declarations",
+   "type_label": "Policy declarations page",
+   "quality": "scan",
+   "image": "docs/decl34-scan.jpg",
+   "reader": "vision",
+   "seconds": 4.4,
+   "fields": [
+    {
+     "field": "named_insured",
+     "label": "Named insured",
+     "kind": "text",
+     "value": "Riverstone Auto Body",
+     "conf": 0.9983,
+     "unsure": false,
+     "box": [
+      98,
+      154,
+      1202,
+      199
+     ]
+    },
+    {
+     "field": "mailing_address",
+     "label": "Mailing address",
+     "kind": "address",
+     "value": "1240 Tanyard Rd, Harlow Springs, TN 37999",
+     "conf": 0.9964,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "carrier",
+     "label": "Carrier",
+     "kind": "text",
+     "value": "Ironbridge Casualty Company",
+     "conf": 0.9996,
+     "unsure": false,
+     "box": [
+      100,
+      64,
+      459,
+      105
+     ]
+    },
+    {
+     "field": "policy_number",
+     "label": "Policy number",
+     "kind": "code",
+     "value": "IBC-CPP-4680707",
+     "conf": 0.9972,
+     "unsure": false,
+     "box": [
+      98,
+      154,
+      1202,
+      199
+     ]
+    },
+    {
+     "field": "policy_type",
+     "label": "Policy type",
+     "kind": "enum",
+     "value": "commercial package",
+     "conf": 0.9925,
+     "unsure": false,
+     "box": [
+      98,
+      154,
+      1202,
+      199
+     ]
+    },
+    {
+     "field": "effective_date",
+     "label": "Effective",
+     "kind": "date",
+     "value": "2026-09-02",
+     "conf": 0.4967,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "expiration_date",
+     "label": "Expires",
+     "kind": "date",
+     "value": "2027-09-02",
+     "conf": 0.4998,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "total_premium",
+     "label": "Total premium",
+     "kind": "money",
+     "value": "9677.54",
+     "conf": 0.9977,
+     "unsure": false,
+     "box": [
+      96,
+      381,
+      1183,
+      428
+     ]
+    },
+    {
+     "field": "property_limit",
+     "label": "Property limit",
+     "kind": "money",
+     "value": "1280000",
+     "conf": 0.9998,
+     "unsure": false,
+     "box": [
+      94,
+      283,
+      1200,
+      333
+     ]
+    },
+    {
+     "field": "liability_limit",
+     "label": "Liability limit",
+     "kind": "money",
+     "value": "2000000",
+     "conf": 0.9966,
+     "unsure": false,
+     "box": [
+      94,
+      283,
+      1200,
+      333
+     ]
+    },
+    {
+     "field": "deductible",
+     "label": "Deductible",
+     "kind": "money",
+     "value": "5000",
+     "conf": 0.9995,
+     "unsure": false,
+     "box": [
+      95,
+      346,
+      401,
+      379
+     ]
+    }
+   ],
+   "warnings": [],
+   "title": "Riverstone Auto Body"
+  },
+  {
+   "id": "decl35-photo",
+   "doc_type": "declarations",
+   "type_label": "Policy declarations page",
+   "quality": "photo",
+   "image": "docs/decl35-photo.jpg",
+   "reader": "vision",
+   "seconds": 3.8,
+   "fields": [
+    {
+     "field": "named_insured",
+     "label": "Named insured",
+     "kind": "text",
+     "value": "Foxglove Veterinary Clinic",
+     "conf": 0.9987,
+     "unsure": false,
+     "box": [
+      238,
+      202,
+      1128,
+      285
+     ]
+    },
+    {
+     "field": "mailing_address",
+     "label": "Mailing address",
+     "kind": "address",
+     "value": "2663 Tanyard Rd, Stonebridge, TN 37997",
+     "conf": 0.9843,
+     "unsure": false,
+     "box": [
+      235,
+      226,
+      1014,
+      299
+     ]
+    },
+    {
+     "field": "carrier",
+     "label": "Carrier",
+     "kind": "text",
+     "value": "Stonecrop Mutual Insurance",
+     "conf": 0.9981,
+     "unsure": false,
+     "box": [
+      242,
+      134,
+      524,
+      181
+     ]
+    },
+    {
+     "field": "policy_number",
+     "label": "Policy number",
+     "kind": "code",
+     "value": "SMI-BOP-0758669",
+     "conf": 0.9977,
+     "unsure": false,
+     "box": [
+      238,
+      202,
+      1128,
+      285
+     ]
+    },
+    {
+     "field": "policy_type",
+     "label": "Policy type",
+     "kind": "enum",
+     "value": "businessowners",
+     "conf": 0.9933,
+     "unsure": false,
+     "box": [
+      238,
+      202,
+      1128,
+      285
+     ]
+    },
+    {
+     "field": "effective_date",
+     "label": "Effective",
+     "kind": "date",
+     "value": "2026-05-18",
+     "conf": 0.9807,
+     "unsure": false,
+     "box": [
+      235,
+      226,
+      1014,
+      299
+     ]
+    },
+    {
+     "field": "expiration_date",
+     "label": "Expires",
+     "kind": "date",
+     "value": "2027-05-18",
+     "conf": 0.9976,
+     "unsure": false,
+     "box": [
+      235,
+      226,
+      1014,
+      299
+     ]
+    },
+    {
+     "field": "total_premium",
+     "label": "Total premium",
+     "kind": "money",
+     "value": "12330.12",
+     "conf": 0.0749,
+     "unsure": true,
+     "box": [
+      229,
+      339,
+      1004,
+      409
+     ]
+    },
+    {
+     "field": "property_limit",
+     "label": "Property limit",
+     "kind": "money",
+     "value": "1900000",
+     "conf": 0.9989,
+     "unsure": false,
+     "box": [
+      232,
+      261,
+      1126,
+      343
+     ]
+    },
+    {
+     "field": "liability_limit",
+     "label": "Liability limit",
+     "kind": "money",
+     "value": "1000000",
+     "conf": 0.999,
+     "unsure": false,
+     "box": [
+      232,
+      261,
+      1126,
+      343
+     ]
+    },
+    {
+     "field": "deductible",
+     "label": "Deductible",
+     "kind": "money",
+     "value": "2500",
+     "conf": 0.9972,
+     "unsure": false,
+     "box": [
+      230,
+      311,
+      781,
+      369
+     ]
+    }
+   ],
+   "warnings": [],
+   "title": "Foxglove Veterinary Clinic"
+  },
+  {
+   "id": "decl36-digital",
+   "doc_type": "declarations",
+   "type_label": "Policy declarations page",
+   "quality": "digital",
+   "image": "pages/decl36-digital.png",
+   "reader": "pdf",
+   "seconds": 0.7,
+   "fields": [
+    {
+     "field": "named_insured",
+     "label": "Named insured",
+     "kind": "text",
+     "value": "Foxglove Veterinary Clinic",
+     "conf": 0.9994,
+     "unsure": false,
+     "box": [
+      65,
+      118,
+      870,
+      138
+     ]
+    },
+    {
+     "field": "mailing_address",
+     "label": "Mailing address",
+     "kind": "address",
+     "value": "1074 Kettle Pond Way, Cedar Bend, TN 37998",
+     "conf": 0.9786,
+     "unsure": false,
+     "box": [
+      65,
+      139,
+      870,
+      159
+     ]
+    },
+    {
+     "field": "carrier",
+     "label": "Carrier",
+     "kind": "text",
+     "value": "Stonecrop Mutual Insurance",
+     "conf": 0.9424,
+     "unsure": false,
+     "box": [
+      65,
+      53,
+      311,
+      78
+     ]
+    },
+    {
+     "field": "policy_number",
+     "label": "Policy number",
+     "kind": "code",
+     "value": "SMI-BOP-4726013",
+     "conf": 0.9966,
+     "unsure": false,
+     "box": [
+      65,
+      118,
+      870,
+      138
+     ]
+    },
+    {
+     "field": "policy_type",
+     "label": "Policy type",
+     "kind": "enum",
+     "value": "businessowners",
+     "conf": 0.9964,
+     "unsure": false,
+     "box": [
+      65,
+      118,
+      870,
+      138
+     ]
+    },
+    {
+     "field": "effective_date",
+     "label": "Effective",
+     "kind": "date",
+     "value": "2026-11-01",
+     "conf": 0.9966,
+     "unsure": false,
+     "box": [
+      65,
+      139,
+      870,
+      159
+     ]
+    },
+    {
+     "field": "expiration_date",
+     "label": "Expires",
+     "kind": "date",
+     "value": "2027-11-01",
+     "conf": 0.9964,
+     "unsure": false,
+     "box": [
+      65,
+      160,
+      196,
+      180
+     ]
+    },
+    {
+     "field": "total_premium",
+     "label": "Total premium",
+     "kind": "money",
+     "value": "3079.18",
+     "conf": 0.999,
+     "unsure": false,
+     "box": [
+      65,
+      285,
+      594,
+      305
+     ]
+    },
+    {
+     "field": "property_limit",
+     "label": "Property limit",
+     "kind": "money",
+     "value": "420000",
+     "conf": 0.9987,
+     "unsure": false,
+     "box": [
+      65,
+      214,
+      870,
+      234
+     ]
+    },
+    {
+     "field": "liability_limit",
+     "label": "Liability limit",
+     "kind": "money",
+     "value": "1000000",
+     "conf": 0.999,
+     "unsure": false,
+     "box": [
+      65,
+      214,
+      870,
+      234
+     ]
+    },
+    {
+     "field": "deductible",
+     "label": "Deductible",
+     "kind": "money",
+     "value": "5000",
+     "conf": 0.9992,
+     "unsure": false,
+     "box": [
+      65,
+      260,
+      284,
+      280
+     ]
+    }
+   ],
+   "warnings": [],
+   "title": "Foxglove Veterinary Clinic"
+  },
+  {
+   "id": "decl37-scan",
+   "doc_type": "declarations",
+   "type_label": "Policy declarations page",
+   "quality": "scan",
+   "image": "docs/decl37-scan.jpg",
+   "reader": "vision",
+   "seconds": 4.2,
+   "fields": [
+    {
+     "field": "named_insured",
+     "label": "Named insured",
+     "kind": "text",
+     "value": "Pine Hollow Landscaping",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      89,
+      159,
+      1193,
+      193
+     ]
+    },
+    {
+     "field": "mailing_address",
+     "label": "Mailing address",
+     "kind": "address",
+     "value": "649 Ashgrove Pkwy, Oakmont Falls, TN 37995",
+     "conf": 0.9967,
+     "unsure": false,
+     "box": [
+      90,
+      188,
+      1192,
+      220
+     ]
+    },
+    {
+     "field": "carrier",
+     "label": "Carrier",
+     "kind": "text",
+     "value": "Stonecrop Mutual Insurance",
+     "conf": 0.9965,
+     "unsure": false,
+     "box": [
+      91,
+      73,
+      433,
+      104
+     ]
+    },
+    {
+     "field": "policy_number",
+     "label": "Policy number",
+     "kind": "code",
+     "value": "SMI-BOP-2225078",
+     "conf": 0.9972,
+     "unsure": false,
+     "box": [
+      89,
+      159,
+      1193,
+      193
+     ]
+    },
+    {
+     "field": "policy_type",
+     "label": "Policy type",
+     "kind": "enum",
+     "value": "businessowners",
+     "conf": 0.9958,
+     "unsure": false,
+     "box": [
+      89,
+      159,
+      1193,
+      193
+     ]
+    },
+    {
+     "field": "effective_date",
+     "label": "Effective",
+     "kind": "date",
+     "value": "2026-08-12",
+     "conf": 0.9425,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "expiration_date",
+     "label": "Expires",
+     "kind": "date",
+     "value": "2027-08-12",
+     "conf": 0.9998,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "total_premium",
+     "label": "Total premium",
+     "kind": "money",
+     "value": "9983.15",
+     "conf": 0.9957,
+     "unsure": false,
+     "box": [
+      87,
+      359,
+      826,
+      392
+     ]
+    },
+    {
+     "field": "property_limit",
+     "label": "Property limit",
+     "kind": "money",
+     "value": "1390000",
+     "conf": 0.9992,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "liability_limit",
+     "label": "Liability limit",
+     "kind": "money",
+     "value": "1000000",
+     "conf": 0.9988,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "deductible",
+     "label": "Deductible",
+     "kind": "money",
+     "value": "2500",
+     "conf": 0.9996,
+     "unsure": false,
+     "box": [
+      90,
+      325,
+      392,
+      355
+     ]
+    }
+   ],
+   "warnings": [],
+   "title": "Pine Hollow Landscaping"
+  },
+  {
+   "id": "decl38-photo",
+   "doc_type": "declarations",
+   "type_label": "Policy declarations page",
+   "quality": "photo",
+   "image": "docs/decl38-photo.jpg",
+   "reader": "vision",
+   "seconds": 3.8,
+   "fields": [
+    {
+     "field": "named_insured",
+     "label": "Named insured",
+     "kind": "text",
+     "value": "Oakmont Falls Diner",
+     "conf": 0.9987,
+     "unsure": false,
+     "box": [
+      224,
+      187,
+      1139,
+      229
+     ]
+    },
+    {
+     "field": "mailing_address",
+     "label": "Mailing address",
+     "kind": "address",
+     "value": "1785 Foundry St, Cedar Bend, TN 37998",
+     "conf": 0.9969,
+     "unsure": false,
+     "box": [
+      223,
+      212,
+      1139,
+      251
+     ]
+    },
+    {
+     "field": "carrier",
+     "label": "Carrier",
+     "kind": "text",
+     "value": "Stonecrop Mutual Insurance",
+     "conf": 0.9928,
+     "unsure": false,
+     "box": [
+      226,
+      118,
+      507,
+      149
+     ]
+    },
+    {
+     "field": "policy_number",
+     "label": "Policy number",
+     "kind": "code",
+     "value": "SMI-BOP-4986019",
+     "conf": 0.9954,
+     "unsure": false,
+     "box": [
+      224,
+      187,
+      1139,
+      229
+     ]
+    },
+    {
+     "field": "policy_type",
+     "label": "Policy type",
+     "kind": "enum",
+     "value": "businessowners",
+     "conf": 0.9944,
+     "unsure": false,
+     "box": [
+      224,
+      187,
+      1139,
+      229
+     ]
+    },
+    {
+     "field": "effective_date",
+     "label": "Effective",
+     "kind": "date",
+     "value": "2026-12-13",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      223,
+      212,
+      1139,
+      251
+     ]
+    },
+    {
+     "field": "expiration_date",
+     "label": "Expires",
+     "kind": "date",
+     "value": "2027-12-13",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      223,
+      212,
+      1139,
+      251
+     ]
+    },
+    {
+     "field": "total_premium",
+     "label": "Total premium",
+     "kind": "money",
+     "value": "7785.64",
+     "conf": 0.9992,
+     "unsure": false,
+     "box": [
+      219,
+      350,
+      686,
+      385
+     ]
+    },
+    {
+     "field": "property_limit",
+     "label": "Property limit",
+     "kind": "money",
+     "value": "1500000",
+     "conf": 0.9995,
+     "unsure": false,
+     "box": null
+    },
+    {
+     "field": "liability_limit",
+     "label": "Liability limit",
+     "kind": "money",
+     "value": "1000000",
+     "conf": 0.8726,
+     "unsure": false,
+     "box": [
+      220,
+      270,
+      1138,
+      315
+     ]
+    },
+    {
+     "field": "deductible",
+     "label": "Deductible",
+     "kind": "money",
+     "value": "1000",
+     "conf": 0.9998,
+     "unsure": false,
+     "box": [
+      219,
+      323,
+      470,
+      351
+     ]
+    }
+   ],
+   "warnings": [],
+   "title": "Oakmont Falls Diner"
+  },
+  {
+   "id": "decl39-digital",
+   "doc_type": "declarations",
+   "type_label": "Policy declarations page",
+   "quality": "digital",
+   "image": "pages/decl39-digital.png",
+   "reader": "pdf",
+   "seconds": 0.7,
+   "fields": [
+    {
+     "field": "named_insured",
+     "label": "Named insured",
+     "kind": "text",
+     "value": "Priya and Sam Castillo",
+     "conf": 0.9983,
+     "unsure": false,
+     "box": [
+      65,
+      118,
+      870,
+      138
+     ]
+    },
+    {
+     "field": "mailing_address",
+     "label": "Mailing address",
+     "kind": "address",
+     "value": "2338 Furnace Hill Ln, Cedar Bend, TN 37998",
+     "conf": 0.992,
+     "unsure": false,
+     "box": [
+      65,
+      139,
+      772,
+      159
+     ]
+    },
+    {
+     "field": "carrier",
+     "label": "Carrier",
+     "kind": "text",
+     "value": "Cumberland Wren Mutual",
+     "conf": 0.8431,
+     "unsure": false,
+     "box": [
+      65,
+      53,
+      287,
+      78
+     ]
+    },
+    {
+     "field": "policy_number",
+     "label": "Policy number",
+     "kind": "code",
+     "value": "CWM37971459",
+     "conf": 0.9996,
+     "unsure": false,
+     "box": [
+      65,
+      118,
+      870,
+      138
+     ]
+    },
+    {
+     "field": "policy_type",
+     "label": "Policy type",
+     "kind": "enum",
+     "value": "homeowners",
+     "conf": 0.9928,
+     "unsure": false,
+     "box": [
+      65,
+      118,
+      870,
+      138
+     ]
+    },
+    {
+     "field": "effective_date",
+     "label": "Effective",
+     "kind": "date",
+     "value": "2026-06-01",
+     "conf": 0.9999,
+     "unsure": false,
+     "box": [
+      65,
+      139,
+      772,
+      159
+     ]
+    },
+    {
+     "field": "expiration_date",
+     "label": "Expires",
+     "kind": "date",
+     "value": "2027-06-01",
+     "conf": 1.0,
+     "unsure": false,
+     "box": [
+      65,
+      139,
+      772,
+      159
+     ]
+    },
+    {
+     "field": "total_premium",
+     "label": "Total premium",
+     "kind": "money",
+     "value": "2180.14",
+     "conf": 0.9972,
+     "unsure": false,
+     "box": [
+      65,
+      265,
+      594,
+      285
+     ]
+    },
+    {
+     "field": "property_limit",
+     "label": "Property limit",
+     "kind": "money",
+     "value": "485000",
+     "conf": 0.9992,
+     "unsure": false,
+     "box": [
+      65,
+      194,
+      870,
+      214
+     ]
+    },
+    {
+     "field": "liability_limit",
+     "label": "Liability limit",
+     "kind": "money",
+     "value": "100000",
+     "conf": 0.9994,
+     "unsure": false,
+     "box": [
+      65,
+      214,
+      555,
+      234
+     ]
+    },
+    {
+     "field": "deductible",
+     "label": "Deductible",
+     "kind": "money",
+     "value": "500",
+     "conf": 0.9993,
+     "unsure": false,
+     "box": [
+      65,
+      240,
+      271,
+      259
+     ]
+    }
+   ],
+   "warnings": [],
+   "title": "Priya and Sam Castillo"
+  }
+ ]
+}

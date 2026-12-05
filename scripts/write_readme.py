@@ -21,8 +21,10 @@ def values():
     for s, b in sysd.items():
         for k in ("no_touch", "all_right", "field_accuracy", "escaped_errors", "escaped_per_100_docs",
                   "fields_sent_to_review", "median_seconds", "cost_per_1000", "documents", "threshold",
-                  "unseen_layout_all_right", "classified_right", "fields_reviewed_per_doc"):
-            v[f"{s}.{k}"] = b[k]
+                  "unseen_layout_all_right", "classified_right", "fields_reviewed_per_doc",
+                  "accepted_wrong_pct", "accepted_wrong_pct_val", "documents_val"):
+            if b.get(k) is not None:
+                v[f"{s}.{k}"] = b[k]
         for q, x in b["all_right_by_quality"].items():
             v[f"{s}.all_right.{q}"] = x
         for q, x in b["no_touch_by_quality"].items():

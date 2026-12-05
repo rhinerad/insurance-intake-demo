@@ -1,0 +1,10 @@
+{
+  "base": "Qwen/Qwen2.5-1.5B-Instruct",
+  "examples": 396,
+  "epochs": 3,
+  "rank": 16,
+  "lr": 0.0002,
+  "train_loss": 0.024082477343811963,
+  "runtime_s": 148.2084,
+  "ollama_model": "insurance-intake-lora"
+}

@@ -59,6 +59,11 @@ def threshold_for(system):
     return (choose_threshold(val), "validation") if val else (1.01, "none")
 
 
+def accepted_wrong_pct(preds, t):
+    acc = [fv for r in preds if doc_conf_ok(r, t) for fv in r["fields"].values() if fv["conf"] >= t]
+    return round(100 * sum(not fv["correct"] for fv in acc) / len(acc), 2) if acc else None
+
+
 def summarize(system, local_watts=320.0, usd_per_kwh=0.13, price=None):
     test = load(system, "test")
     if not test:
@@ -89,6 +94,12 @@ def summarize(system, local_watts=320.0, usd_per_kwh=0.13, price=None):
     out["escaped_per_100_docs"] = round(100 * len(escaped) / len(test), 1)
     out["docs_with_escaped_error"] = pct(len({i for i, _ in escaped}), len(test))
     out["escaped_examples"] = escaped[:10]
+    # Share of fields accepted without review that were wrong: the cut-off aims for at most the review target on
+    # validation; the test figure shows whether that held on new documents.
+    out["accepted_wrong_pct"] = accepted_wrong_pct(test, t)
+    val = load(system, "val")
+    out["accepted_wrong_pct_val"] = accepted_wrong_pct(val, t) if val else None
+    out["documents_val"] = len(val) if val else None
     reviewed = sum(1 for r in test for fv in r["fields"].values() if fv["conf"] < t or not doc_conf_ok(r, t))
     out["fields_sent_to_review"] = pct(reviewed, nf)
     out["fields_reviewed_per_doc"] = round(reviewed / len(test), 2)

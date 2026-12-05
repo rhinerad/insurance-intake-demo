@@ -7,6 +7,7 @@ import shutil
 import subprocess
 import sys
 import time
+import urllib.error
 import urllib.request
 
 from . import config
@@ -24,9 +25,16 @@ def chat(model, messages, temperature=0.0, num_predict=900, fmt=None, think=Fals
         body["logprobs"] = True
     req = urllib.request.Request(config.OLLAMA_URL + "/api/chat", data=json.dumps(body).encode(),
                                  headers={"Content-Type": "application/json"})
-    t0 = time.perf_counter()
-    with urllib.request.urlopen(req, timeout=900) as r:
-        out = json.load(r)
+    for attempt in range(3):          # a server hiccup (HTTP 5xx, dropped connection) is retried, not scored
+        t0 = time.perf_counter()
+        try:
+            with urllib.request.urlopen(req, timeout=900) as r:
+                out = json.load(r)
+            break
+        except (urllib.error.HTTPError, urllib.error.URLError, ConnectionError) as e:
+            if attempt == 2 or (isinstance(e, urllib.error.HTTPError) and e.code < 500):
+                raise
+            time.sleep(5)
     secs = time.perf_counter() - t0
     text = out["message"]["content"]
     if logprobs:
@@ -67,6 +75,8 @@ def gpu_check(take_lock=True):
             held = json.load(open(LOCK, encoding="utf-8"))
         except (OSError, ValueError):
             held = {}
+        if held.get("pid") == os.getpid():        # this job already holds it (a second step of the same job)
+            return
         if held.get("pid") != os.getpid():        # held by someone else (even if stale): wait, never take over
             print(f"GPU lock is held ({held}). Do CPU work and try again later.", file=sys.stderr)
             sys.exit(BUSY)
@@ -87,8 +97,19 @@ def gpu_check(take_lock=True):
             sys.exit(BUSY)
         with os.fdopen(fd, "w", encoding="utf-8") as f:
             json.dump({"plan": 1, "project": "insurance-intake-demo", "pid": os.getpid(),
-                       "started": dt.datetime.now().isoformat(timespec="seconds"), "job": " ".join(sys.argv)}, f)
+                       "started": dt.datetime.now().isoformat(timespec="seconds"),
+                       "job": " ".join(sys.argv) + _expected_finish()}, f)
         atexit.register(_release)
+
+
+def _expected_finish():
+    """GPU_JOB_MINUTES=N (set by whoever starts a long job) adds the expected finish time to the lock."""
+    try:
+        mins = float(os.environ.get("GPU_JOB_MINUTES", ""))
+    except ValueError:
+        return ""
+    end = dt.datetime.now() + dt.timedelta(minutes=mins)
+    return f" (~{mins:.0f} min, expected to finish {end:%H:%M})"
 
 
 def unload_models():

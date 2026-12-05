@@ -89,7 +89,34 @@ def _field_spans(completion, names):
     return spans
 
 
-def token_confidence(completion, tokens, names):
+_JSON_PAIR = re.compile(r'"(\w+)"\s*:\s*(?:"((?:[^"\\]|\\.)*)"|(null|true|false|-?[\d.,]+))')
+
+
+def _json_spans(completion, names):
+    """The same as _field_spans, for an answer written as JSON: span of each field's value."""
+    spans = {}
+    for m in _JSON_PAIR.finditer(completion):
+        if m.group(1) in names and m.group(1) not in spans:
+            g = 2 if m.group(2) is not None else 3
+            spans[m.group(1)] = (m.start(g), m.end(g))
+    return spans
+
+
+def _parse_json_answer(completion, names):
+    """DSPy's ChatAdapter falls back to JSON when an answer is not in [[ ## field ## ]] form, and GEPA was scored
+    that way; do the same here so tuned instructions are judged as they were tuned."""
+    out = {}
+    for name, (a, b) in _json_spans(completion, names).items():
+        v = completion[a:b]
+        try:
+            v = json.loads('"' + v + '"')
+        except ValueError:
+            pass
+        out[name] = "" if v == "null" else v
+    return out
+
+
+def token_confidence(completion, tokens, names, spans=None):
     """Lowest token probability inside each field's answer: the model's own doubt about that value."""
     if not tokens:
         return {}
@@ -98,7 +125,7 @@ def token_confidence(completion, tokens, names):
         starts.append((pos, pos + len(tok), lp))
         pos += len(tok)
     out = {}
-    for name, (s, e) in _field_spans(completion, names).items():
+    for name, (s, e) in (spans if spans is not None else _field_spans(completion, names)).items():
         lps = [lp for a, b, lp in starts if b > s and a < e and completion[max(a, s):min(b, e)].strip()]
         out[name] = round(math.exp(min(lps)), 4) if lps else None
     return out
@@ -144,14 +171,19 @@ def run(model, text, doc_type=None, instructions=None, classify_with=None):
     names = schema.fields(doc_type)
     out, s, toks = llm.chat(model, messages_for(sig, text), logprobs=True)
     secs += s
+    spans = None
     try:
         parsed = adapter().parse(sig, out)
         ok = True
     except Exception:
-        parsed, ok = {}, False
-        for name, (a, b) in _field_spans(out, names).items():      # salvage what can be read
-            parsed[name] = out[a:b].strip()
-    tconf = token_confidence(out, toks, names)
+        parsed = _parse_json_answer(out, names)
+        if parsed:                                                  # answered in JSON (as DSPy accepts)
+            ok, spans = True, _json_spans(out, names)
+        else:
+            ok = False
+            for name, (a, b) in _field_spans(out, names).items():  # salvage what can be read
+                parsed[name] = out[a:b].strip()
+    tconf = token_confidence(out, toks, names, spans)
     fields = {}
     for f in names:
         v = str(parsed.get(f) or "").strip()

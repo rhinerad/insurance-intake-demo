@@ -1,0 +1,1177 @@
+{
+ "system": "lora",
+ "threshold": 0.4051,
+ "as_of": "2026-12-01",
+ "sample_data": true,
+ "note": "Real outputs recorded from the pipeline on held-out SAMPLE documents.",
+ "documents": [
+  {
+   "id": "appl03-digital",
+   "doc_type": "application",
+   "type_label": "New-business application",
+   "quality": "digital",
+   "image": "appl03-digital.png",
+   "why_chosen": "went straight through: nothing flagged, every field right",
+   "seconds": 0.74,
+   "reader": "pdf",
+   "fields": [
+    {
+     "field": "applicant_name",
+     "label": "Applicant",
+     "model_value": "Bellwether Daycare LLC",
+     "confidence": 0.9991,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "Bellwether Daycare LLC",
+     "box": [
+      69,
+      157,
+      226,
+      177
+     ]
+    },
+    {
+     "field": "business_type",
+     "label": "Business type",
+     "model_value": "Child day care center",
+     "confidence": 0.979,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "Child day care center",
+     "box": [
+      69,
+      261,
+      206,
+      281
+     ]
+    },
+    {
+     "field": "mailing_address",
+     "label": "Mailing address",
+     "model_value": "1254 Maple Ridge Dr, Harlow Springs, TN 37999",
+     "confidence": 0.999,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "1254 Maple Ridge Dr, Harlow Springs, TN 37999",
+     "box": [
+      69,
+      209,
+      385,
+      229
+     ]
+    },
+    {
+     "field": "years_in_business",
+     "label": "Years in business",
+     "model_value": "17",
+     "confidence": 0.9997,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "17",
+     "box": [
+      372,
+      261,
+      389,
+      281
+     ]
+    },
+    {
+     "field": "number_of_employees",
+     "label": "Employees",
+     "model_value": "25",
+     "confidence": 1.0,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "25",
+     "box": [
+      589,
+      261,
+      605,
+      281
+     ]
+    },
+    {
+     "field": "annual_revenue",
+     "label": "Annual revenue",
+     "model_value": "1060000",
+     "confidence": 0.9996,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "1060000",
+     "box": [
+      69,
+      313,
+      142,
+      333
+     ]
+    },
+    {
+     "field": "requested_effective_date",
+     "label": "Requested start",
+     "model_value": "2027-01-20",
+     "confidence": 0.9974,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "2027-01-20",
+     "box": [
+      589,
+      157,
+      645,
+      177
+     ]
+    },
+    {
+     "field": "requested_coverages",
+     "label": "Coverages requested",
+     "model_value": "general liability; commercial property",
+     "confidence": 0.9568,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "general liability; commercial property",
+     "box": [
+      73,
+      451,
+      222,
+      469
+     ]
+    },
+    {
+     "field": "prior_carrier",
+     "label": "Prior carrier",
+     "model_value": "none",
+     "confidence": 0.9864,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "none",
+     "box": null
+    },
+    {
+     "field": "prior_losses",
+     "label": "Losses in last 5 years",
+     "model_value": "yes",
+     "confidence": 0.9998,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "yes",
+     "box": [
+      65,
+      567,
+      425,
+      587
+     ]
+    },
+    {
+     "field": "contact_name",
+     "label": "Contact",
+     "model_value": "Grace Ibarra",
+     "confidence": 0.9998,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "Grace Ibarra",
+     "box": [
+      372,
+      313,
+      565,
+      333
+     ]
+    },
+    {
+     "field": "contact_phone",
+     "label": "Contact phone",
+     "model_value": "(615) 555-0112",
+     "confidence": 0.9989,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "(615) 555-0112",
+     "box": [
+      372,
+      313,
+      565,
+      333
+     ]
+    }
+   ],
+   "caught_by_review": [],
+   "escaped_errors": [],
+   "warnings": []
+  },
+  {
+   "id": "appl17-digital",
+   "doc_type": "application",
+   "type_label": "New-business application",
+   "quality": "digital",
+   "image": "appl17-digital.png",
+   "why_chosen": "the model got a field wrong; it was flagged as unsure and a person fixed it",
+   "seconds": 0.7,
+   "reader": "pdf",
+   "fields": [
+    {
+     "field": "applicant_name",
+     "label": "Applicant",
+     "model_value": "Ember & Oak Cabinetry",
+     "confidence": 0.9173,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "Ember & Oak Cabinetry",
+     "box": [
+      65,
+      119,
+      325,
+      139
+     ]
+    },
+    {
+     "field": "business_type",
+     "label": "Business type",
+     "model_value": "Cabinet maker",
+     "confidence": 0.995,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "Cabinet maker",
+     "box": [
+      65,
+      162,
+      351,
+      182
+     ]
+    },
+    {
+     "field": "mailing_address",
+     "label": "Mailing address",
+     "model_value": "5631 Tanyard Rd, Oakmont Falls, TN 37995",
+     "confidence": 0.998,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "5631 Tanyard Rd, Oakmont Falls, TN 37995",
+     "box": [
+      65,
+      140,
+      460,
+      160
+     ]
+    },
+    {
+     "field": "years_in_business",
+     "label": "Years in business",
+     "model_value": "18",
+     "confidence": 0.1572,
+     "unsure": true,
+     "model_was_right": false,
+     "after_review": "17",
+     "box": [
+      65,
+      357,
+      214,
+      377
+     ]
+    },
+    {
+     "field": "number_of_employees",
+     "label": "Employees",
+     "model_value": "18",
+     "confidence": 0.9996,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "18",
+     "box": [
+      65,
+      357,
+      214,
+      377
+     ]
+    },
+    {
+     "field": "annual_revenue",
+     "label": "Annual revenue",
+     "model_value": "265000",
+     "confidence": 0.9995,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "265000",
+     "box": [
+      65,
+      227,
+      302,
+      247
+     ]
+    },
+    {
+     "field": "requested_effective_date",
+     "label": "Requested start",
+     "model_value": "2026-12-22",
+     "confidence": 0.992,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "2026-12-22",
+     "box": [
+      65,
+      270,
+      257,
+      290
+     ]
+    },
+    {
+     "field": "requested_coverages",
+     "label": "Coverages requested",
+     "model_value": "general liability",
+     "confidence": 0.9996,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "general liability",
+     "box": [
+      65,
+      249,
+      283,
+      269
+     ]
+    },
+    {
+     "field": "prior_carrier",
+     "label": "Prior carrier",
+     "model_value": "none",
+     "confidence": 0.9702,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "none",
+     "box": null
+    },
+    {
+     "field": "prior_losses",
+     "label": "Losses in last 5 years",
+     "model_value": "no",
+     "confidence": 0.9997,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "no",
+     "box": [
+      65,
+      409,
+      191,
+      429
+     ]
+    },
+    {
+     "field": "contact_name",
+     "label": "Contact",
+     "model_value": "Priya Castillo",
+     "confidence": 1.0,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "Priya Castillo",
+     "box": [
+      65,
+      335,
+      238,
+      355
+     ]
+    },
+    {
+     "field": "contact_phone",
+     "label": "Contact phone",
+     "model_value": "(865) 555-0187",
+     "confidence": 1.0,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "(865) 555-0187",
+     "box": [
+      65,
+      357,
+      214,
+      377
+     ]
+    }
+   ],
+   "caught_by_review": [
+    "years_in_business"
+   ],
+   "escaped_errors": [],
+   "warnings": []
+  },
+  {
+   "id": "cert01-scan",
+   "doc_type": "certificate",
+   "type_label": "Certificate of insurance",
+   "quality": "scan",
+   "image": "cert01-scan.jpg",
+   "why_chosen": "went straight through: nothing flagged, every field right",
+   "seconds": 5.31,
+   "reader": "vision",
+   "fields": [
+    {
+     "field": "insured",
+     "label": "Insured",
+     "model_value": "Kettlebottom Paving",
+     "confidence": 0.9991,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "Kettlebottom Paving",
+     "box": [
+      630,
+      171,
+      814,
+      198
+     ]
+    },
+    {
+     "field": "certificate_holder",
+     "label": "Certificate holder",
+     "model_value": "Brightkettle Coffee Co.",
+     "confidence": 0.9966,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "Brightkettle Coffee Co.",
+     "box": [
+      90,
+      727,
+      292,
+      758
+     ]
+    },
+    {
+     "field": "producer",
+     "label": "Producer (issuing agency)",
+     "model_value": "Marlow & Finch Insurance Agency",
+     "confidence": 1.0,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "Marlow & Finch Insurance Agency",
+     "box": [
+      75,
+      180,
+      381,
+      213
+     ]
+    },
+    {
+     "field": "gl_carrier",
+     "label": "GL carrier",
+     "model_value": "Stonecrop Mutual Insurance",
+     "confidence": 0.9997,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "Stonecrop Mutual Insurance",
+     "box": [
+      299,
+      352,
+      501,
+      380
+     ]
+    },
+    {
+     "field": "gl_policy_number",
+     "label": "GL policy number",
+     "model_value": "SMI-BOP-5632122",
+     "confidence": 0.9992,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "SMI-BOP-5632122",
+     "box": [
+      570,
+      346,
+      709,
+      372
+     ]
+    },
+    {
+     "field": "gl_effective_date",
+     "label": "GL effective",
+     "model_value": "2026-09-12",
+     "confidence": 0.966,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "2026-09-12",
+     "box": [
+      744,
+      343,
+      833,
+      369
+     ]
+    },
+    {
+     "field": "gl_expiration_date",
+     "label": "GL expires",
+     "model_value": "2027-09-12",
+     "confidence": 0.9998,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "2027-09-12",
+     "box": [
+      875,
+      339,
+      962,
+      365
+     ]
+    },
+    {
+     "field": "gl_each_occurrence",
+     "label": "GL each occurrence",
+     "model_value": "300000",
+     "confidence": 0.9992,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "300000",
+     "box": [
+      84,
+      451,
+      644,
+      490
+     ]
+    },
+    {
+     "field": "gl_aggregate",
+     "label": "GL aggregate",
+     "model_value": "600000",
+     "confidence": 1.0,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "600000",
+     "box": [
+      84,
+      451,
+      644,
+      490
+     ]
+    },
+    {
+     "field": "auto_carrier",
+     "label": "Auto carrier",
+     "model_value": "Ironbridge Casualty Company",
+     "confidence": 0.9994,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "Ironbridge Casualty Company",
+     "box": [
+      298,
+      387,
+      513,
+      417
+     ]
+    },
+    {
+     "field": "auto_policy_number",
+     "label": "Auto policy number",
+     "model_value": "IBC-GL-3307924",
+     "confidence": 0.998,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "IBC-GL-3307924",
+     "box": [
+      568,
+      381,
+      696,
+      408
+     ]
+    },
+    {
+     "field": "auto_expiration_date",
+     "label": "Auto expires",
+     "model_value": "2027-10-27",
+     "confidence": 0.9013,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "2027-10-27",
+     "box": [
+      877,
+      374,
+      962,
+      400
+     ]
+    },
+    {
+     "field": "auto_combined_single_limit",
+     "label": "Auto combined single limit",
+     "model_value": "300000",
+     "confidence": 0.9999,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "300000",
+     "box": [
+      84,
+      451,
+      644,
+      490
+     ]
+    },
+    {
+     "field": "additional_insured",
+     "label": "Additional insured",
+     "model_value": "yes",
+     "confidence": 0.9998,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "yes",
+     "box": [
+      84,
+      559,
+      315,
+      584
+     ]
+    }
+   ],
+   "caught_by_review": [],
+   "escaped_errors": [],
+   "warnings": [
+    {
+     "check": "low_limit",
+     "message": "GL each occurrence $300,000 is below the required $1,000,000",
+     "fields": [
+      "gl_each_occurrence"
+     ]
+    },
+    {
+     "check": "low_limit",
+     "message": "GL aggregate $600,000 is below the required $2,000,000",
+     "fields": [
+      "gl_aggregate"
+     ]
+    },
+    {
+     "check": "low_limit",
+     "message": "Auto combined single limit $300,000 is below the required $1,000,000",
+     "fields": [
+      "auto_combined_single_limit"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cert31-scan",
+   "doc_type": "certificate",
+   "type_label": "Certificate of insurance",
+   "quality": "scan",
+   "image": "cert31-scan.jpg",
+   "why_chosen": "the model got a field wrong; it was flagged as unsure and a person fixed it",
+   "seconds": 4.02,
+   "reader": "vision",
+   "fields": [
+    {
+     "field": "insured",
+     "label": "Insured",
+     "model_value": "Redfern Plumbing LLC",
+     "confidence": 0.9998,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "Redfern Plumbing LLC",
+     "box": [
+      101,
+      266,
+      590,
+      310
+     ]
+    },
+    {
+     "field": "certificate_holder",
+     "label": "Certificate holder",
+     "model_value": "You are an additional insured under the general liability policy, as your contract requires.",
+     "confidence": 0.1453,
+     "unsure": true,
+     "model_was_right": false,
+     "after_review": "Riverstone Auto Body",
+     "box": [
+      95,
+      446,
+      875,
+      497
+     ]
+    },
+    {
+     "field": "producer",
+     "label": "Producer (issuing agency)",
+     "model_value": "Thistledown Insurance Group",
+     "confidence": 0.7912,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "Thistledown Insurance Group",
+     "box": [
+      105,
+      59,
+      464,
+      101
+     ]
+    },
+    {
+     "field": "gl_carrier",
+     "label": "GL carrier",
+     "model_value": "Stonecrop Mutual Insurance",
+     "confidence": 0.9998,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "Stonecrop Mutual Insurance",
+     "box": [
+      96,
+      377,
+      1204,
+      437
+     ]
+    },
+    {
+     "field": "gl_policy_number",
+     "label": "GL policy number",
+     "model_value": "SMI-BOP-0480461",
+     "confidence": 0.9971,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "SMI-BOP-0480461",
+     "box": [
+      96,
+      377,
+      1204,
+      437
+     ]
+    },
+    {
+     "field": "gl_effective_date",
+     "label": "GL effective",
+     "model_value": "2026-01-31",
+     "confidence": 0.9942,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "2026-01-31",
+     "box": null
+    },
+    {
+     "field": "gl_expiration_date",
+     "label": "GL expires",
+     "model_value": "2027-01-31",
+     "confidence": 0.9993,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "2027-01-31",
+     "box": null
+    },
+    {
+     "field": "gl_each_occurrence",
+     "label": "GL each occurrence",
+     "model_value": "1000000",
+     "confidence": 0.9978,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "1000000",
+     "box": [
+      95,
+      407,
+      644,
+      450
+     ]
+    },
+    {
+     "field": "gl_aggregate",
+     "label": "GL aggregate",
+     "model_value": "2000000",
+     "confidence": 0.9999,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "2000000",
+     "box": [
+      95,
+      407,
+      644,
+      450
+     ]
+    },
+    {
+     "field": "auto_carrier",
+     "label": "Auto carrier",
+     "model_value": "",
+     "confidence": 0.9,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "",
+     "box": null
+    },
+    {
+     "field": "auto_policy_number",
+     "label": "Auto policy number",
+     "model_value": "",
+     "confidence": 0.9,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "",
+     "box": null
+    },
+    {
+     "field": "auto_expiration_date",
+     "label": "Auto expires",
+     "model_value": "",
+     "confidence": 0.9,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "",
+     "box": null
+    },
+    {
+     "field": "auto_combined_single_limit",
+     "label": "Auto combined single limit",
+     "model_value": "",
+     "confidence": 0.9,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "",
+     "box": null
+    },
+    {
+     "field": "additional_insured",
+     "label": "Additional insured",
+     "model_value": "yes",
+     "confidence": 0.9983,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "yes",
+     "box": [
+      95,
+      446,
+      875,
+      497
+     ]
+    }
+   ],
+   "caught_by_review": [
+    "certificate_holder"
+   ],
+   "escaped_errors": [],
+   "warnings": []
+  },
+  {
+   "id": "decl01-photo",
+   "doc_type": "declarations",
+   "type_label": "Policy declarations page",
+   "quality": "photo",
+   "image": "decl01-photo.jpg",
+   "why_chosen": "went straight through: nothing flagged, every field right",
+   "seconds": 3.92,
+   "reader": "vision",
+   "fields": [
+    {
+     "field": "named_insured",
+     "label": "Named insured",
+     "model_value": "Cedar Bend Apartments LLC",
+     "confidence": 0.9999,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "Cedar Bend Apartments LLC",
+     "box": [
+      244,
+      258,
+      460,
+      294
+     ]
+    },
+    {
+     "field": "mailing_address",
+     "label": "Mailing address",
+     "model_value": "603 Pine Bluff Ave, Cedar Bend, TN 37998",
+     "confidence": 0.9992,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "603 Pine Bluff Ave, Cedar Bend, TN 37998",
+     "box": [
+      243,
+      279,
+      560,
+      321
+     ]
+    },
+    {
+     "field": "carrier",
+     "label": "Carrier",
+     "model_value": "Stonecrop Mutual Insurance",
+     "confidence": 0.9773,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "Stonecrop Mutual Insurance",
+     "box": [
+      243,
+      142,
+      548,
+      188
+     ]
+    },
+    {
+     "field": "policy_number",
+     "label": "Policy number",
+     "model_value": "SMI-BOP-5039666",
+     "confidence": 0.998,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "SMI-BOP-5039666",
+     "box": [
+      699,
+      285,
+      844,
+      317
+     ]
+    },
+    {
+     "field": "policy_type",
+     "label": "Policy type",
+     "model_value": "businessowners",
+     "confidence": 0.9862,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "businessowners",
+     "box": [
+      468,
+      216,
+      920,
+      270
+     ]
+    },
+    {
+     "field": "effective_date",
+     "label": "Effective",
+     "model_value": "2026-12-06",
+     "confidence": 0.8915,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "2026-12-06",
+     "box": null
+    },
+    {
+     "field": "expiration_date",
+     "label": "Expires",
+     "model_value": "2027-12-06",
+     "confidence": 0.9982,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "2027-12-06",
+     "box": null
+    },
+    {
+     "field": "total_premium",
+     "label": "Total premium",
+     "model_value": "4731.67",
+     "confidence": 0.9991,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "4731.67",
+     "box": [
+      802,
+      825,
+      877,
+      855
+     ]
+    },
+    {
+     "field": "property_limit",
+     "label": "Property limit",
+     "model_value": "520000",
+     "confidence": 0.9996,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "520000",
+     "box": [
+      808,
+      597,
+      880,
+      628
+     ]
+    },
+    {
+     "field": "liability_limit",
+     "label": "Liability limit",
+     "model_value": "2000000",
+     "confidence": 0.9917,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "2000000",
+     "box": null
+    },
+    {
+     "field": "deductible",
+     "label": "Deductible",
+     "model_value": "5000",
+     "confidence": 0.9975,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "5000",
+     "box": [
+      805,
+      719,
+      859,
+      747
+     ]
+    }
+   ],
+   "caught_by_review": [],
+   "escaped_errors": [],
+   "warnings": []
+  },
+  {
+   "id": "decl20-photo",
+   "doc_type": "declarations",
+   "type_label": "Policy declarations page",
+   "quality": "photo",
+   "image": "decl20-photo.jpg",
+   "why_chosen": "the model got a field wrong; it was flagged as unsure and a person fixed it",
+   "seconds": 4.07,
+   "reader": "vision",
+   "fields": [
+    {
+     "field": "named_insured",
+     "label": "Named insured",
+     "model_value": "Hannah and Wes Lowe",
+     "confidence": 0.9998,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "Hannah and Wes Lowe",
+     "box": [
+      181,
+      259,
+      513,
+      293
+     ]
+    },
+    {
+     "field": "mailing_address",
+     "label": "Mailing address",
+     "model_value": "813 Old Mill Rd, Harlow Springs, TN 37999",
+     "confidence": 0.9995,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "813 Old Mill Rd, Harlow Springs, TN 37999",
+     "box": [
+      182,
+      284,
+      634,
+      321
+     ]
+    },
+    {
+     "field": "carrier",
+     "label": "Carrier",
+     "model_value": "Cumberland Wren Mutual",
+     "confidence": 0.905,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "Cumberland Wren Mutual",
+     "box": [
+      182,
+      131,
+      465,
+      164
+     ]
+    },
+    {
+     "field": "policy_number",
+     "label": "Policy number",
+     "model_value": "CWM27995301",
+     "confidence": 0.9994,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "CWM27995301",
+     "box": [
+      180,
+      223,
+      289,
+      251
+     ]
+    },
+    {
+     "field": "policy_type",
+     "label": "Policy type",
+     "model_value": "homeowners",
+     "confidence": 0.9638,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "homeowners",
+     "box": [
+      181,
+      160,
+      556,
+      195
+     ]
+    },
+    {
+     "field": "effective_date",
+     "label": "Effective",
+     "model_value": "2026-10-13",
+     "confidence": 0.9936,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "2026-10-13",
+     "box": [
+      454,
+      231,
+      534,
+      258
+     ]
+    },
+    {
+     "field": "expiration_date",
+     "label": "Expires",
+     "model_value": "2027-10-13",
+     "confidence": 0.9994,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "2027-10-13",
+     "box": [
+      663,
+      239,
+      744,
+      264
+     ]
+    },
+    {
+     "field": "total_premium",
+     "label": "Total premium",
+     "model_value": "415000",
+     "confidence": 0.1753,
+     "unsure": true,
+     "model_was_right": false,
+     "after_review": "2196.64",
+     "box": [
+      621,
+      386,
+      692,
+      413
+     ]
+    },
+    {
+     "field": "property_limit",
+     "label": "Property limit",
+     "model_value": "415000",
+     "confidence": 0.9958,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "415000",
+     "box": [
+      621,
+      386,
+      692,
+      413
+     ]
+    },
+    {
+     "field": "liability_limit",
+     "label": "Liability limit",
+     "model_value": "300000",
+     "confidence": 0.9995,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "300000",
+     "box": null
+    },
+    {
+     "field": "deductible",
+     "label": "Deductible",
+     "model_value": "1000",
+     "confidence": 0.9983,
+     "unsure": false,
+     "model_was_right": true,
+     "after_review": "1000",
+     "box": [
+      861,
+      391,
+      917,
+      421
+     ]
+    }
+   ],
+   "caught_by_review": [
+    "total_premium"
+   ],
+   "escaped_errors": [],
+   "warnings": []
+  }
+ ]
+}

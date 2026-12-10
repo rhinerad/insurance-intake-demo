@@ -1,0 +1,14 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+finetune/
+unsloth_compiled_cache/
+*.gguf
+*.safetensors
+*.log
+review/
+results/predictions-devfake-*
+rows.csv
+tracking-sheet.*

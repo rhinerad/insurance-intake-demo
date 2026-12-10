@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Document intake - review</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <strong>Marlow &amp; Finch</strong> <span class="muted">document intake</span>
+    <span class="sample">sample data</span>
+  </div>
+  <nav class="tabs">
+    <button data-tab="tray" class="on">In-tray</button>
+    <button data-tab="dash">Dashboard</button>
+    <button data-tab="log">Who changed what</button>
+  </nav>
+  <div class="me">
+    <label for="user">Checking as</label>
+    <input id="user" placeholder="your name" autocomplete="off">
+    <a class="btn ghost" href="/export.xlsx">Excel</a>
+    <a class="btn ghost" href="/export.csv">CSV</a>
+  </div>
+</header>
+
+<section id="tray" class="view on">
+  <aside class="list">
+    <div class="filters">
+      <button data-f="needs review" class="on">Needs a person <span id="n-needs"></span></button>
+      <button data-f="all">All <span id="n-all"></span></button>
+    </div>
+    <ul id="docs"></ul>
+  </aside>
+  <main class="doc" id="doc">
+    <div class="empty">Pick a document on the left.</div>
+  </main>
+</section>
+
+<section id="dash" class="view">
+  <p class="lead" id="dash-lead"></p>
+  <div class="cards">
+    <div class="card"><h3>Certificates expiring or expired</h3><ul id="d-exp"></ul></div>
+    <div class="card"><h3>Limits below what you require</h3><ul id="d-low"></ul></div>
+    <div class="card"><h3>Waiting for a person</h3><ul id="d-wait"></ul></div>
+  </div>
+  <div class="card wide"><h3>Other warnings</h3><ul id="d-other"></ul></div>
+</section>
+
+<section id="log" class="view">
+  <p class="lead">Every accept, change and approval, newest first. This is also the "Audit log" tab of the Excel export.</p>
+  <table class="log"><thead><tr><th>When</th><th>Who</th><th>Document</th><th>Field</th><th>Action</th><th>Was</th><th>Now</th></tr></thead>
+  <tbody id="log-rows"></tbody></table>
+</section>
+
+<div id="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>
